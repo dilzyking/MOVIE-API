@@ -13,7 +13,7 @@
         "date": "2026-12-15",
         "year": "2026",
         "rating": 6.7,
-        "votes": 487,
+        "votes": 524,
         "popularity": 1623.595,
         "genreIds": [
           878,
@@ -34,7 +34,7 @@
         "date": "2026-12-15",
         "year": "2026",
         "rating": 7.3,
-        "votes": 259,
+        "votes": 269,
         "popularity": 384.7677,
         "genreIds": [
           878,
@@ -54,7 +54,7 @@
         "date": "2026-12-02",
         "year": "2026",
         "rating": 7.7,
-        "votes": 32,
+        "votes": 42,
         "popularity": 19.2637,
         "genreIds": [
           16,
@@ -76,7 +76,7 @@
         "date": "2026-07-29",
         "year": "2026",
         "rating": 8.4,
-        "votes": 7681,
+        "votes": 7683,
         "popularity": 227.732,
         "genreIds": [
           878,
@@ -85,6 +85,27 @@
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/movie/969681?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 259909,
+        "type": "tv",
+        "title": "Dexter: Resurrection",
+        "originalTitle": "Dexter: Resurrection",
+        "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
+        "poster": "/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+        "backdrop": "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+        "date": "2025-07-13",
+        "year": "2025",
+        "rating": 8.5,
+        "votes": 826,
+        "popularity": 93.2823,
+        "genreIds": [
+          80,
+          18,
+          9648
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/tv/259909?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 1286656,
@@ -97,7 +118,7 @@
         "date": "2026-11-06",
         "year": "2026",
         "rating": 8.1,
-        "votes": 208,
+        "votes": 210,
         "popularity": 89.2159,
         "genreIds": [
           18,
@@ -105,6 +126,23 @@
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/movie/1286656?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 1870711,
+        "type": "movie",
+        "title": "Avengers: Doomsday World Premiere",
+        "originalTitle": "Avengers: Doomsday World Premiere",
+        "overview": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, additional members of the all-star cast, and special guests as they assemble to celebrate the highly anticipated film. Tune in for epic arrivals, big surprises, and special moments that Marvel fans will be talking about as the Countdown to Doomsday continues.",
+        "poster": "/fayItKZbAVYe5hU0K3nza6RcKHO.jpg",
+        "backdrop": "/yFTlywWh3qYy3HiFajlKfUUJUWw.jpg",
+        "date": "2026-12-14",
+        "year": "2026",
+        "rating": 5.8,
+        "votes": 9,
+        "popularity": 38.036,
+        "genreIds": [],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/1870711?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 1515392,
@@ -117,53 +155,13 @@
         "date": "2026-12-11",
         "year": "2026",
         "rating": 6.1,
-        "votes": 178,
+        "votes": 182,
         "popularity": 164.6193,
         "genreIds": [
           35
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/movie/1515392?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 1623160,
-        "type": "movie",
-        "title": "Proxies",
-        "originalTitle": "En nombre de otro",
-        "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
-        "poster": "/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-        "backdrop": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
-        "date": "2026-12-11",
-        "year": "2026",
-        "rating": 7.9,
-        "votes": 191,
-        "popularity": 165.5627,
-        "genreIds": [
-          9648,
-          53,
-          80
-        ],
-        "lang": "es",
-        "iframe": "https://peachify.top/embed/movie/1623160?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 337372,
-        "type": "tv",
-        "title": "Eshref Tek",
-        "originalTitle": "Eşref Tek",
-        "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
-        "poster": "/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
-        "backdrop": "/5cVCYkEhGyRCO7VuBttPY1q8BVl.jpg",
-        "date": "2026-12-15",
-        "year": "2026",
-        "rating": 8.7,
-        "votes": 34,
-        "popularity": 1729.527,
-        "genreIds": [
-          18
-        ],
-        "lang": "tr",
-        "iframe": "https://peachify.top/embed/tv/337372?accent=7c5cff&dub=Hindi&quality=1080"
       }
     ],
     "trending": [
@@ -178,7 +176,7 @@
         "date": "2026-12-15",
         "year": "2026",
         "rating": 6.7,
-        "votes": 489,
+        "votes": 525,
         "popularity": 1623.595,
         "genreIds": [
           878,
@@ -199,7 +197,7 @@
         "date": "2026-12-15",
         "year": "2026",
         "rating": 7.3,
-        "votes": 259,
+        "votes": 271,
         "popularity": 384.7677,
         "genreIds": [
           878,
@@ -219,7 +217,7 @@
         "date": "2026-12-02",
         "year": "2026",
         "rating": 7.7,
-        "votes": 33,
+        "votes": 42,
         "popularity": 19.2637,
         "genreIds": [
           16,
@@ -262,7 +260,7 @@
         "date": "2026-07-29",
         "year": "2026",
         "rating": 8.4,
-        "votes": 7681,
+        "votes": 7683,
         "popularity": 227.732,
         "genreIds": [
           878,
@@ -271,43 +269,6 @@
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/movie/969681?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 1417487,
-        "type": "movie",
-        "title": "Chor Nikal Ke Bhaga 2",
-        "originalTitle": "चोर निकल के भागा २",
-        "overview": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
-        "poster": "/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
-        "backdrop": "/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
-        "date": "2026-12-16",
-        "year": "2026",
-        "rating": 3.2,
-        "votes": 8,
-        "popularity": 24.2901,
-        "genreIds": [
-          28,
-          18
-        ],
-        "lang": "hi",
-        "iframe": "https://peachify.top/embed/movie/1417487?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 1870711,
-        "type": "movie",
-        "title": "Avengers: Doomsday World Premiere",
-        "originalTitle": "Avengers: Doomsday World Premiere",
-        "overview": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, additional members of the all-star cast, and special guests as they assemble to celebrate the highly anticipated film. Tune in for epic arrivals, big surprises, and special moments that Marvel fans will be talking about as the Countdown to Doomsday continues.",
-        "poster": "/fayItKZbAVYe5hU0K3nza6RcKHO.jpg",
-        "backdrop": "/yFTlywWh3qYy3HiFajlKfUUJUWw.jpg",
-        "date": "2026-12-14",
-        "year": "2026",
-        "rating": 5.8,
-        "votes": 9,
-        "popularity": 38.036,
-        "genreIds": [],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1870711?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 259909,
@@ -331,6 +292,43 @@
         "iframe": "https://peachify.top/embed/tv/259909?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
+        "id": 1870711,
+        "type": "movie",
+        "title": "Avengers: Doomsday World Premiere",
+        "originalTitle": "Avengers: Doomsday World Premiere",
+        "overview": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, additional members of the all-star cast, and special guests as they assemble to celebrate the highly anticipated film. Tune in for epic arrivals, big surprises, and special moments that Marvel fans will be talking about as the Countdown to Doomsday continues.",
+        "poster": "/fayItKZbAVYe5hU0K3nza6RcKHO.jpg",
+        "backdrop": "/yFTlywWh3qYy3HiFajlKfUUJUWw.jpg",
+        "date": "2026-12-14",
+        "year": "2026",
+        "rating": 5.8,
+        "votes": 9,
+        "popularity": 38.036,
+        "genreIds": [],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/1870711?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 1417487,
+        "type": "movie",
+        "title": "Chor Nikal Ke Bhaga 2",
+        "originalTitle": "चोर निकल के भागा २",
+        "overview": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
+        "poster": "/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+        "backdrop": "/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
+        "date": "2026-12-16",
+        "year": "2026",
+        "rating": 3.2,
+        "votes": 8,
+        "popularity": 24.2901,
+        "genreIds": [
+          28,
+          18
+        ],
+        "lang": "hi",
+        "iframe": "https://peachify.top/embed/movie/1417487?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
         "id": 1286656,
         "type": "movie",
         "title": "I Play Rocky",
@@ -341,7 +339,7 @@
         "date": "2026-11-06",
         "year": "2026",
         "rating": 8.1,
-        "votes": 208,
+        "votes": 210,
         "popularity": 89.2159,
         "genreIds": [
           18,
@@ -372,6 +370,67 @@
         "iframe": "https://peachify.top/embed/tv/153312?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
+        "id": 1619544,
+        "type": "movie",
+        "title": "Crappy Birthday to You",
+        "originalTitle": "Felicidades",
+        "overview": "A husband tries to salvage his marriage with a special birthday celebration for his wife. However, what begins as a perfect evening soon descends into chaos when the arrival of a psychic shatters the celebratory atmosphere and the guests become entangled in their deepest lies in a house that seems to have a life of its own.",
+        "poster": "/m7AgRea50I6AAtDuX0trrx6fxWs.jpg",
+        "backdrop": "/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
+        "date": "2026-12-18",
+        "year": "2026",
+        "rating": 8,
+        "votes": 2,
+        "popularity": 1.4685,
+        "genreIds": [
+          35
+        ],
+        "lang": "es",
+        "iframe": "https://peachify.top/embed/movie/1619544?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 1381273,
+        "type": "movie",
+        "title": "Paper Tiger",
+        "originalTitle": "Paper Tiger",
+        "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+        "poster": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+        "backdrop": "/rtnb10BltqPY1p1WFPMhy4tQNzr.jpg",
+        "date": "2026-11-13",
+        "year": "2026",
+        "rating": 7,
+        "votes": 143,
+        "popularity": 64.1359,
+        "genreIds": [
+          80,
+          18,
+          53
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/1381273?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 1368337,
+        "type": "movie",
+        "title": "The Odyssey",
+        "originalTitle": "The Odyssey",
+        "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+        "poster": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+        "backdrop": "/r57L2UBLPKcHdZQYg8tagv9XqK2.jpg",
+        "date": "2026-07-15",
+        "year": "2026",
+        "rating": 8,
+        "votes": 6132,
+        "popularity": 137.5197,
+        "genreIds": [
+          12,
+          28,
+          14
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/1368337?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
         "id": 656908,
         "type": "movie",
         "title": "Ramayana: Rise of a Legend",
@@ -393,86 +452,6 @@
         "iframe": "https://peachify.top/embed/movie/656908?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
-        "id": 1381273,
-        "type": "movie",
-        "title": "Paper Tiger",
-        "originalTitle": "Paper Tiger",
-        "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
-        "poster": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-        "backdrop": "/rtnb10BltqPY1p1WFPMhy4tQNzr.jpg",
-        "date": "2026-11-13",
-        "year": "2026",
-        "rating": 7,
-        "votes": 139,
-        "popularity": 64.1359,
-        "genreIds": [
-          80,
-          18,
-          53
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1381273?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 1619544,
-        "type": "movie",
-        "title": "Crappy Birthday to You",
-        "originalTitle": "Felicidades",
-        "overview": "A husband tries to salvage his marriage with a special birthday celebration for his wife. However, what begins as a perfect evening soon descends into chaos when the arrival of a psychic shatters the celebratory atmosphere and the guests become entangled in their deepest lies in a house that seems to have a life of its own.",
-        "poster": "/rbZHQQ0FBpBZjSLeyWpHnGaZGgb.jpg",
-        "backdrop": "/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
-        "date": "2026-12-18",
-        "year": "2026",
-        "rating": 8,
-        "votes": 2,
-        "popularity": 1.4685,
-        "genreIds": [
-          35
-        ],
-        "lang": "es",
-        "iframe": "https://peachify.top/embed/movie/1619544?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 1368337,
-        "type": "movie",
-        "title": "The Odyssey",
-        "originalTitle": "The Odyssey",
-        "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-        "poster": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-        "backdrop": "/r57L2UBLPKcHdZQYg8tagv9XqK2.jpg",
-        "date": "2026-07-15",
-        "year": "2026",
-        "rating": 8,
-        "votes": 6125,
-        "popularity": 137.5197,
-        "genreIds": [
-          12,
-          28,
-          14
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1368337?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 283220,
-        "type": "tv",
-        "title": "Quiztopia",
-        "originalTitle": "国民クイズ",
-        "overview": "In an alternate Japan, a charismatic host runs a deadly quiz where winners get any wish and losers pay dearly. His world unravels when rebels target him.",
-        "poster": "/fBSI61BqrbpW6LXTFXl5JfxlgbT.jpg",
-        "backdrop": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg",
-        "date": "2026-12-17",
-        "year": "2026",
-        "rating": 5.1,
-        "votes": 5,
-        "popularity": 21.8347,
-        "genreIds": [
-          18
-        ],
-        "lang": "ja",
-        "iframe": "https://peachify.top/embed/tv/283220?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
         "id": 1623160,
         "type": "movie",
         "title": "Proxies",
@@ -483,7 +462,7 @@
         "date": "2026-12-11",
         "year": "2026",
         "rating": 7.9,
-        "votes": 191,
+        "votes": 193,
         "popularity": 165.5627,
         "genreIds": [
           9648,
@@ -492,45 +471,6 @@
         ],
         "lang": "es",
         "iframe": "https://peachify.top/embed/movie/1623160?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 291074,
-        "type": "tv",
-        "title": "ted: the animated series",
-        "originalTitle": "ted: the animated series",
-        "overview": "Now with families of their own, lovable stoners John and Ted continue enabling each other's bad ideas about marriage, parenting and adulthood.",
-        "poster": "/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",
-        "backdrop": "/hpIr8WUqHwd1cwIOMuqdD4ZBYJo.jpg",
-        "date": "2026-12-17",
-        "year": "2026",
-        "rating": 8,
-        "votes": 3,
-        "popularity": 17.759,
-        "genreIds": [
-          16,
-          35
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/tv/291074?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 289729,
-        "type": "tv",
-        "title": "Unaccustomed Earth",
-        "originalTitle": "Unaccustomed Earth",
-        "overview": "When a health crisis forces a devoted mother and her family to return to the US, she confronts buried desires that upend her Indian American community.",
-        "poster": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
-        "backdrop": "/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg",
-        "date": "2026-12-17",
-        "year": "2026",
-        "rating": 5.8,
-        "votes": 5,
-        "popularity": 25.2862,
-        "genreIds": [
-          18
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/tv/289729?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 337372,
@@ -552,25 +492,85 @@
         "iframe": "https://peachify.top/embed/tv/337372?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
-        "id": 1377237,
+        "id": 1423191,
         "type": "movie",
-        "title": "Runner",
-        "originalTitle": "Runner",
-        "overview": "A former soldier is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner the targets of a ruthless cartel. As the mission spirals into a deadly manhunt, every detour, delay, and bullet pushes them closer to failure. With betrayal closing in from every side, they must survive the chase and deliver their cargo to save the life of a little girl.",
-        "poster": "/vJk2TW1QZAmBiD7oj9ZF9EPTYY1.jpg",
-        "backdrop": "/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg",
-        "date": "2026-09-07",
+        "title": "Resident Evil",
+        "originalTitle": "Resident Evil",
+        "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+        "poster": "/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+        "backdrop": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
+        "date": "2026-09-16",
         "year": "2026",
-        "rating": 8.1,
-        "votes": 964,
-        "popularity": 27.5529,
+        "rating": 7.5,
+        "votes": 2993,
+        "popularity": 67.9587,
         "genreIds": [
-          28,
-          35,
-          53
+          27,
+          878,
+          12
         ],
         "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1377237?accent=7c5cff&dub=Hindi&quality=1080"
+        "iframe": "https://peachify.top/embed/movie/1423191?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 1400940,
+        "type": "movie",
+        "title": "Clayface",
+        "originalTitle": "Clayface",
+        "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+        "poster": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+        "backdrop": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
+        "date": "2026-10-19",
+        "year": "2026",
+        "rating": 7.7,
+        "votes": 1147,
+        "popularity": 143.6291,
+        "genreIds": [
+          27,
+          53,
+          878
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/1400940?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 283220,
+        "type": "tv",
+        "title": "Quiztopia",
+        "originalTitle": "国民クイズ",
+        "overview": "In an alternate Japan, a charismatic host runs a deadly quiz where winners get any wish and losers pay dearly. His world unravels when rebels target him.",
+        "poster": "/fBSI61BqrbpW6LXTFXl5JfxlgbT.jpg",
+        "backdrop": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg",
+        "date": "2026-12-17",
+        "year": "2026",
+        "rating": 5.1,
+        "votes": 5,
+        "popularity": 21.8347,
+        "genreIds": [
+          18
+        ],
+        "lang": "ja",
+        "iframe": "https://peachify.top/embed/tv/283220?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 291074,
+        "type": "tv",
+        "title": "ted: the animated series",
+        "originalTitle": "ted: the animated series",
+        "overview": "Now with families of their own, lovable stoners John and Ted continue enabling each other's bad ideas about marriage, parenting and adulthood.",
+        "poster": "/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",
+        "backdrop": "/hpIr8WUqHwd1cwIOMuqdD4ZBYJo.jpg",
+        "date": "2026-12-17",
+        "year": "2026",
+        "rating": 8,
+        "votes": 3,
+        "popularity": 17.759,
+        "genreIds": [
+          16,
+          35
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/tv/291074?accent=7c5cff&dub=Hindi&quality=1080"
       }
     ],
     "popularMovies": [
@@ -582,10 +582,10 @@
         "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
         "poster": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
         "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-        "date": "2026-12-16",
+        "date": "2026-12-15",
         "year": "2026",
-        "rating": 6.8,
-        "votes": 441,
+        "rating": 6.7,
+        "votes": 513,
         "popularity": 1623.595,
         "genreIds": [
           878,
@@ -622,8 +622,8 @@
         "backdrop": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
         "date": "2026-12-15",
         "year": "2026",
-        "rating": 7.2,
-        "votes": 235,
+        "rating": 7.3,
+        "votes": 266,
         "popularity": 384.7677,
         "genreIds": [
           878,
@@ -642,7 +642,7 @@
         "date": "2026-07-29",
         "year": "2026",
         "rating": 8.4,
-        "votes": 7667,
+        "votes": 7683,
         "popularity": 227.732,
         "genreIds": [
           878,
@@ -662,7 +662,7 @@
         "date": "2026-12-11",
         "year": "2026",
         "rating": 7.9,
-        "votes": 182,
+        "votes": 191,
         "popularity": 165.5627,
         "genreIds": [
           9648,
@@ -682,7 +682,7 @@
         "date": "2026-12-11",
         "year": "2026",
         "rating": 6.1,
-        "votes": 175,
+        "votes": 181,
         "popularity": 164.6193,
         "genreIds": [
           35
@@ -700,7 +700,7 @@
         "date": "2026-11-18",
         "year": "2026",
         "rating": 7.6,
-        "votes": 764,
+        "votes": 766,
         "popularity": 143.6439,
         "genreIds": [
           878,
@@ -720,7 +720,7 @@
         "date": "2026-10-19",
         "year": "2026",
         "rating": 7.7,
-        "votes": 1135,
+        "votes": 1146,
         "popularity": 143.6291,
         "genreIds": [
           27,
@@ -740,7 +740,7 @@
         "date": "2026-07-15",
         "year": "2026",
         "rating": 8,
-        "votes": 6121,
+        "votes": 6130,
         "popularity": 137.5197,
         "genreIds": [
           12,
@@ -760,7 +760,7 @@
         "date": "1990-11-16",
         "year": "1990",
         "rating": 7.5,
-        "votes": 13360,
+        "votes": 13366,
         "popularity": 111.7416,
         "genreIds": [
           35,
@@ -779,7 +779,7 @@
         "date": "2024-02-27",
         "year": "2024",
         "rating": 8.1,
-        "votes": 9326,
+        "votes": 9334,
         "popularity": 110.4926,
         "genreIds": [
           878,
@@ -798,7 +798,7 @@
         "date": "2026-11-05",
         "year": "2026",
         "rating": 7.4,
-        "votes": 100,
+        "votes": 101,
         "popularity": 100.6797,
         "genreIds": [
           28,
@@ -818,7 +818,7 @@
         "date": "2021-09-15",
         "year": "2021",
         "rating": 7.8,
-        "votes": 16319,
+        "votes": 16327,
         "popularity": 96.2404,
         "genreIds": [
           878,
@@ -836,8 +836,8 @@
         "backdrop": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
         "date": "2026-11-06",
         "year": "2026",
-        "rating": 8.2,
-        "votes": 203,
+        "rating": 8.1,
+        "votes": 210,
         "popularity": 89.2159,
         "genreIds": [
           18,
@@ -856,7 +856,7 @@
         "date": "2026-10-22",
         "year": "2026",
         "rating": 8.3,
-        "votes": 513,
+        "votes": 520,
         "popularity": 80.275,
         "genreIds": [
           16,
@@ -895,7 +895,7 @@
         "date": "2018-04-25",
         "year": "2018",
         "rating": 8.2,
-        "votes": 33685,
+        "votes": 33692,
         "popularity": 76.4263,
         "genreIds": [
           12,
@@ -936,7 +936,7 @@
         "date": "2014-11-04",
         "year": "2014",
         "rating": 8.5,
-        "votes": 42310,
+        "votes": 42316,
         "popularity": 72.3873,
         "genreIds": [
           12,
@@ -956,7 +956,7 @@
         "date": "2026-12-03",
         "year": "2026",
         "rating": 6.8,
-        "votes": 13,
+        "votes": 14,
         "popularity": 71.6707,
         "genreIds": [
           35
@@ -976,7 +976,7 @@
         "date": "2026-06-23",
         "year": "2026",
         "rating": 9,
-        "votes": 553,
+        "votes": 554,
         "popularity": 32.1646,
         "genreIds": [
           16,
@@ -1078,7 +1078,7 @@
         "date": "1994-09-23",
         "year": "1994",
         "rating": 8.7,
-        "votes": 32136,
+        "votes": 32137,
         "popularity": 58.874,
         "genreIds": [
           18,
@@ -1117,7 +1117,7 @@
         "date": "1972-03-14",
         "year": "1972",
         "rating": 8.7,
-        "votes": 24211,
+        "votes": 24213,
         "popularity": 53.3377,
         "genreIds": [
           18,
@@ -1136,7 +1136,7 @@
         "date": "2026-03-15",
         "year": "2026",
         "rating": 8.6,
-        "votes": 9325,
+        "votes": 9327,
         "popularity": 65.2547,
         "genreIds": [
           878,
@@ -1156,7 +1156,7 @@
         "date": "1957-04-10",
         "year": "1957",
         "rating": 8.6,
-        "votes": 10747,
+        "votes": 10750,
         "popularity": 27.974,
         "genreIds": [
           18
@@ -1174,7 +1174,7 @@
         "date": "1974-12-20",
         "year": "1974",
         "rating": 8.6,
-        "votes": 14774,
+        "votes": 14775,
         "popularity": 26.7523,
         "genreIds": [
           18,
@@ -1213,7 +1213,7 @@
         "date": "2025-09-19",
         "year": "2025",
         "rating": 8.6,
-        "votes": 1382,
+        "votes": 1383,
         "popularity": 25.2162,
         "genreIds": [
           16,
@@ -1234,7 +1234,7 @@
         "date": "2008-07-16",
         "year": "2008",
         "rating": 8.5,
-        "votes": 37708,
+        "votes": 37709,
         "popularity": 57.6899,
         "genreIds": [
           28,
@@ -1254,7 +1254,7 @@
         "date": "2001-07-20",
         "year": "2001",
         "rating": 8.5,
-        "votes": 19432,
+        "votes": 19434,
         "popularity": 52.5033,
         "genreIds": [
           16,
@@ -1313,7 +1313,7 @@
         "date": "2003-12-17",
         "year": "2003",
         "rating": 8.5,
-        "votes": 28096,
+        "votes": 28097,
         "popularity": 40.5125,
         "genreIds": [
           12,
@@ -1353,7 +1353,7 @@
         "date": "1999-12-10",
         "year": "1999",
         "rating": 8.5,
-        "votes": 20319,
+        "votes": 20322,
         "popularity": 29.2024,
         "genreIds": [
           14,
@@ -1764,33 +1764,14 @@
         "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
         "poster": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
         "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-        "date": "2026-12-16",
+        "date": "2026-12-15",
         "year": "2026",
-        "rating": 6.8,
-        "votes": 439,
+        "rating": 6.7,
+        "votes": 525,
         "popularity": 1623.595,
         "genreIds": [
           878,
           28,
-          12
-        ],
-        "lang": "en"
-      },
-      {
-        "id": 1170608,
-        "type": "movie",
-        "title": "Dune: Part Three",
-        "originalTitle": "Dune: Part Three",
-        "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-        "poster": "/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
-        "backdrop": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-        "date": "2026-12-15",
-        "year": "2026",
-        "rating": 7.2,
-        "votes": 234,
-        "popularity": 384.7677,
-        "genreIds": [
-          878,
           12
         ],
         "lang": "en"
@@ -1806,7 +1787,7 @@
         "date": "2026-07-29",
         "year": "2026",
         "rating": 8.4,
-        "votes": 7667,
+        "votes": 7683,
         "popularity": 227.732,
         "genreIds": [
           878,
@@ -1826,7 +1807,7 @@
         "date": "2026-11-05",
         "year": "2026",
         "rating": 7.4,
-        "votes": 100,
+        "votes": 101,
         "popularity": 100.6797,
         "genreIds": [
           28,
@@ -1845,8 +1826,8 @@
         "backdrop": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
         "date": "2026-11-06",
         "year": "2026",
-        "rating": 8.2,
-        "votes": 203,
+        "rating": 8.1,
+        "votes": 210,
         "popularity": 89.2159,
         "genreIds": [
           18,
@@ -1865,32 +1846,12 @@
         "date": "2026-10-22",
         "year": "2026",
         "rating": 8.3,
-        "votes": 513,
+        "votes": 520,
         "popularity": 80.275,
         "genreIds": [
           16,
           14,
           12
-        ],
-        "lang": "en"
-      },
-      {
-        "id": 1381273,
-        "type": "movie",
-        "title": "Paper Tiger",
-        "originalTitle": "Paper Tiger",
-        "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
-        "poster": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-        "backdrop": "/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
-        "date": "2026-11-13",
-        "year": "2026",
-        "rating": 7.1,
-        "votes": 136,
-        "popularity": 64.1359,
-        "genreIds": [
-          80,
-          18,
-          53
         ],
         "lang": "en"
       },
@@ -1905,10 +1866,30 @@
         "date": "2026-10-16",
         "year": "2026",
         "rating": 8.3,
-        "votes": 570,
+        "votes": 578,
         "popularity": 65.2998,
         "genreIds": [
           99
+        ],
+        "lang": "en"
+      },
+      {
+        "id": 1381273,
+        "type": "movie",
+        "title": "Paper Tiger",
+        "originalTitle": "Paper Tiger",
+        "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+        "poster": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+        "backdrop": "/rtnb10BltqPY1p1WFPMhy4tQNzr.jpg",
+        "date": "2026-11-13",
+        "year": "2026",
+        "rating": 7,
+        "votes": 143,
+        "popularity": 64.1359,
+        "genreIds": [
+          80,
+          18,
+          53
         ],
         "lang": "en"
       },
@@ -1922,12 +1903,32 @@
         "backdrop": "/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
         "date": "2026-11-04",
         "year": "2026",
-        "rating": 8.4,
-        "votes": 62,
+        "rating": 8.3,
+        "votes": 63,
         "popularity": 57.2751,
         "genreIds": [
           28,
           53
+        ],
+        "lang": "en"
+      },
+      {
+        "id": 1458099,
+        "type": "movie",
+        "title": "The Only Living Pickpocket in New York",
+        "originalTitle": "The Only Living Pickpocket in New York",
+        "overview": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
+        "poster": "/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
+        "backdrop": "/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
+        "date": "2026-10-16",
+        "year": "2026",
+        "rating": 7.2,
+        "votes": 70,
+        "popularity": 55.9694,
+        "genreIds": [
+          18,
+          53,
+          80
         ],
         "lang": "en"
       },
@@ -1952,26 +1953,6 @@
         "lang": "th"
       },
       {
-        "id": 1458099,
-        "type": "movie",
-        "title": "The Only Living Pickpocket in New York",
-        "originalTitle": "The Only Living Pickpocket in New York",
-        "overview": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
-        "poster": "/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
-        "backdrop": "/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
-        "date": "2026-10-16",
-        "year": "2026",
-        "rating": 7.3,
-        "votes": 65,
-        "popularity": 55.9694,
-        "genreIds": [
-          18,
-          53,
-          80
-        ],
-        "lang": "en"
-      },
-      {
         "id": 129,
         "type": "movie",
         "title": "Spirited Away",
@@ -1982,7 +1963,7 @@
         "date": "2001-07-20",
         "year": "2001",
         "rating": 8.5,
-        "votes": 19431,
+        "votes": 19435,
         "popularity": 52.5033,
         "genreIds": [
           16,
@@ -1991,6 +1972,26 @@
           12
         ],
         "lang": "ja"
+      },
+      {
+        "id": 1260649,
+        "type": "movie",
+        "title": "Jumanji: Open World",
+        "originalTitle": "Jumanji: Open World",
+        "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+        "poster": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+        "backdrop": "/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+        "date": "2026-12-23",
+        "year": "2026",
+        "rating": 8,
+        "votes": 2,
+        "popularity": 36.4111,
+        "genreIds": [
+          12,
+          35,
+          14
+        ],
+        "lang": "en"
       },
       {
         "id": 1422041,
@@ -2003,33 +2004,13 @@
         "date": "2026-09-25",
         "year": "2026",
         "rating": 7.8,
-        "votes": 373,
+        "votes": 377,
         "popularity": 35.7854,
         "genreIds": [
           18,
           10752
         ],
         "lang": "es"
-      },
-      {
-        "id": 1260649,
-        "type": "movie",
-        "title": "Jumanji: Open World",
-        "originalTitle": "Jumanji: Open World",
-        "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-        "poster": "/eo1lbyYVkOcgAf3AsgKcLb5hOS1.jpg",
-        "backdrop": "/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
-        "date": "2026-12-23",
-        "year": "2026",
-        "rating": 6,
-        "votes": 1,
-        "popularity": 36.4111,
-        "genreIds": [
-          12,
-          35,
-          14
-        ],
-        "lang": "en"
       },
       {
         "id": 1408207,
@@ -2060,8 +2041,8 @@
         "backdrop": "/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
         "date": "2026-11-21",
         "year": "2026",
-        "rating": 7,
-        "votes": 167,
+        "rating": 6.9,
+        "votes": 168,
         "popularity": 31.9727,
         "genreIds": [
           35,
@@ -2079,8 +2060,8 @@
         "backdrop": "/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg",
         "date": "2026-11-11",
         "year": "2026",
-        "rating": 6.4,
-        "votes": 26,
+        "rating": 6.5,
+        "votes": 28,
         "popularity": 30.9137,
         "genreIds": [
           27,
@@ -2089,22 +2070,22 @@
         "lang": "en"
       },
       {
-        "id": 1195803,
+        "id": 1377237,
         "type": "movie",
-        "title": "Wicker",
-        "originalTitle": "Wicker",
-        "overview": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
-        "poster": "/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
-        "backdrop": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
-        "date": "2026-01-21",
+        "title": "Runner",
+        "originalTitle": "Runner",
+        "overview": "A former soldier is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner the targets of a ruthless cartel. As the mission spirals into a deadly manhunt, every detour, delay, and bullet pushes them closer to failure. With betrayal closing in from every side, they must survive the chase and deliver their cargo to save the life of a little girl.",
+        "poster": "/vJk2TW1QZAmBiD7oj9ZF9EPTYY1.jpg",
+        "backdrop": "/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg",
+        "date": "2026-09-07",
         "year": "2026",
-        "rating": 7.4,
-        "votes": 183,
-        "popularity": 25.9065,
+        "rating": 8.1,
+        "votes": 965,
+        "popularity": 27.5529,
         "genreIds": [
-          10749,
-          14,
-          35
+          28,
+          35,
+          53
         ],
         "lang": "en"
       },
@@ -2119,13 +2100,33 @@
         "date": "2026-08-20",
         "year": "2026",
         "rating": 8.1,
-        "votes": 1710,
+        "votes": 1714,
         "popularity": 26.5582,
         "genreIds": [
           35,
           12,
           10751,
           16
+        ],
+        "lang": "en"
+      },
+      {
+        "id": 1195803,
+        "type": "movie",
+        "title": "Wicker",
+        "originalTitle": "Wicker",
+        "overview": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
+        "poster": "/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
+        "backdrop": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
+        "date": "2026-01-21",
+        "year": "2026",
+        "rating": 7.4,
+        "votes": 186,
+        "popularity": 25.9065,
+        "genreIds": [
+          10749,
+          14,
+          35
         ],
         "lang": "en"
       },
@@ -3735,7 +3736,7 @@
         "date": "2001-07-20",
         "year": "2001",
         "rating": 8.5,
-        "votes": 19432,
+        "votes": 19435,
         "popularity": 52.5033,
         "genreIds": [
           16,
@@ -3776,7 +3777,7 @@
         "date": "2004-09-09",
         "year": "2004",
         "rating": 8.4,
-        "votes": 11802,
+        "votes": 11804,
         "popularity": 30.9613,
         "genreIds": [
           14,
@@ -3823,7 +3824,8 @@
           878,
           18,
           14,
-          28
+          28,
+          27
         ],
         "lang": "ja"
       },
@@ -3838,7 +3840,7 @@
         "date": "2025-09-19",
         "year": "2025",
         "rating": 8.6,
-        "votes": 1382,
+        "votes": 1383,
         "popularity": 25.2162,
         "genreIds": [
           16,
@@ -3859,7 +3861,7 @@
         "date": "1997-07-12",
         "year": "1997",
         "rating": 8.3,
-        "votes": 9580,
+        "votes": 9582,
         "popularity": 23.5722,
         "genreIds": [
           12,
@@ -3879,7 +3881,7 @@
         "date": "1988-04-16",
         "year": "1988",
         "rating": 8.1,
-        "votes": 9369,
+        "votes": 9370,
         "popularity": 21.8677,
         "genreIds": [
           14,
@@ -3938,7 +3940,7 @@
         "date": "1988-07-16",
         "year": "1988",
         "rating": 7.9,
-        "votes": 5195,
+        "votes": 5197,
         "popularity": 15.3798,
         "genreIds": [
           16,
@@ -3978,7 +3980,7 @@
         "date": "1989-07-29",
         "year": "1989",
         "rating": 7.8,
-        "votes": 4901,
+        "votes": 4902,
         "popularity": 15.0597,
         "genreIds": [
           16,
@@ -4080,7 +4082,7 @@
         "date": "2008-07-19",
         "year": "2008",
         "rating": 7.8,
-        "votes": 5130,
+        "votes": 5131,
         "popularity": 13.2043,
         "genreIds": [
           16,
@@ -4100,7 +4102,7 @@
         "date": "1986-08-02",
         "year": "1986",
         "rating": 8,
-        "votes": 4941,
+        "votes": 4942,
         "popularity": 12.6055,
         "genreIds": [
           12,
