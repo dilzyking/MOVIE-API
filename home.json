@@ -13,7 +13,7 @@
         "date": "2026-12-15",
         "year": "2026",
         "rating": 6.7,
-        "votes": 608,
+        "votes": 632,
         "popularity": 1742.7128,
         "genreIds": [
           878,
@@ -34,7 +34,7 @@
         "date": "2026-12-15",
         "year": "2026",
         "rating": 7.3,
-        "votes": 306,
+        "votes": 318,
         "popularity": 406.9183,
         "genreIds": [
           878,
@@ -53,8 +53,8 @@
         "backdrop": "/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
         "date": "2026-12-02",
         "year": "2026",
-        "rating": 7.9,
-        "votes": 57,
+        "rating": 8,
+        "votes": 62,
         "popularity": 89.3376,
         "genreIds": [
           16,
@@ -76,7 +76,7 @@
         "date": "2026-07-29",
         "year": "2026",
         "rating": 8.4,
-        "votes": 7692,
+        "votes": 7698,
         "popularity": 236.581,
         "genreIds": [
           878,
@@ -97,7 +97,7 @@
         "date": "2026-11-06",
         "year": "2026",
         "rating": 8.1,
-        "votes": 218,
+        "votes": 220,
         "popularity": 92.5933,
         "genreIds": [
           18,
@@ -117,7 +117,7 @@
         "date": "2026-12-11",
         "year": "2026",
         "rating": 7.9,
-        "votes": 207,
+        "votes": 210,
         "popularity": 168.873,
         "genreIds": [
           9648,
@@ -138,7 +138,7 @@
         "date": "2026-12-11",
         "year": "2026",
         "rating": 6.1,
-        "votes": 186,
+        "votes": 187,
         "popularity": 141.2734,
         "genreIds": [
           35
@@ -157,7 +157,7 @@
         "date": "2026-11-13",
         "year": "2026",
         "rating": 7,
-        "votes": 147,
+        "votes": 148,
         "popularity": 68.8701,
         "genreIds": [
           80,
@@ -180,7 +180,7 @@
         "date": "2026-12-15",
         "year": "2026",
         "rating": 6.7,
-        "votes": 608,
+        "votes": 628,
         "popularity": 1742.7128,
         "genreIds": [
           878,
@@ -189,26 +189,6 @@
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/movie/1003596?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 1170608,
-        "type": "movie",
-        "title": "Dune: Part Three",
-        "originalTitle": "Dune: Part Three",
-        "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-        "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-        "backdrop": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-        "date": "2026-12-15",
-        "year": "2026",
-        "rating": 7.3,
-        "votes": 306,
-        "popularity": 406.9183,
-        "genreIds": [
-          878,
-          12
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1170608?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 940009,
@@ -221,7 +201,7 @@
         "date": "2026-12-02",
         "year": "2026",
         "rating": 8,
-        "votes": 58,
+        "votes": 61,
         "popularity": 89.3376,
         "genreIds": [
           16,
@@ -231,6 +211,26 @@
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/movie/940009?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 1170608,
+        "type": "movie",
+        "title": "Dune: Part Three",
+        "originalTitle": "Dune: Part Three",
+        "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+        "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+        "backdrop": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+        "date": "2026-12-15",
+        "year": "2026",
+        "rating": 7.3,
+        "votes": 311,
+        "popularity": 406.9183,
+        "genreIds": [
+          878,
+          12
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/1170608?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 296244,
@@ -243,7 +243,7 @@
         "date": "2026-12-18",
         "year": "2026",
         "rating": 8.8,
-        "votes": 5,
+        "votes": 6,
         "popularity": 51.5328,
         "genreIds": [
           80,
@@ -264,7 +264,7 @@
         "date": "2026-07-29",
         "year": "2026",
         "rating": 8.4,
-        "votes": 7692,
+        "votes": 7697,
         "popularity": 236.581,
         "genreIds": [
           878,
@@ -273,25 +273,6 @@
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/movie/969681?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 1619544,
-        "type": "movie",
-        "title": "Crappy Birthday to You",
-        "originalTitle": "Felicidades",
-        "overview": "A husband tries to salvage his marriage with a special birthday celebration for his wife. However, what begins as a perfect evening soon descends into chaos when the arrival of a psychic shatters the celebratory atmosphere and the guests become entangled in their deepest lies in a house that seems to have a life of its own.",
-        "poster": "/8EuQa6PTrFB1zniPoWeftZTcJgO.jpg",
-        "backdrop": "/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
-        "date": "2026-12-18",
-        "year": "2026",
-        "rating": 6.8,
-        "votes": 4,
-        "popularity": 18.5362,
-        "genreIds": [
-          35
-        ],
-        "lang": "es",
-        "iframe": "https://peachify.top/embed/movie/1619544?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 153312,
@@ -313,6 +294,25 @@
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/tv/153312?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 1619544,
+        "type": "movie",
+        "title": "Crappy Birthday to You",
+        "originalTitle": "Felicidades",
+        "overview": "A husband tries to salvage his marriage with a special birthday celebration for his wife. However, what begins as a perfect evening soon descends into chaos when the arrival of a psychic shatters the celebratory atmosphere and the guests become entangled in their deepest lies in a house that seems to have a life of its own.",
+        "poster": "/avegSVrGQvMyHlD4Bh0q3n10Yks.jpg",
+        "backdrop": "/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
+        "date": "2026-12-18",
+        "year": "2026",
+        "rating": 6.8,
+        "votes": 4,
+        "popularity": 18.5362,
+        "genreIds": [
+          35
+        ],
+        "lang": "es",
+        "iframe": "https://peachify.top/embed/movie/1619544?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 259909,
@@ -346,7 +346,7 @@
         "date": "2026-11-06",
         "year": "2026",
         "rating": 8.1,
-        "votes": 218,
+        "votes": 220,
         "popularity": 92.5933,
         "genreIds": [
           18,
@@ -354,6 +354,86 @@
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/movie/1286656?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 1381273,
+        "type": "movie",
+        "title": "Paper Tiger",
+        "originalTitle": "Paper Tiger",
+        "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+        "poster": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+        "backdrop": "/rtnb10BltqPY1p1WFPMhy4tQNzr.jpg",
+        "date": "2026-11-13",
+        "year": "2026",
+        "rating": 7,
+        "votes": 148,
+        "popularity": 68.8701,
+        "genreIds": [
+          80,
+          18,
+          53
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/1381273?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 1368337,
+        "type": "movie",
+        "title": "The Odyssey",
+        "originalTitle": "The Odyssey",
+        "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+        "poster": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+        "backdrop": "/r57L2UBLPKcHdZQYg8tagv9XqK2.jpg",
+        "date": "2026-07-15",
+        "year": "2026",
+        "rating": 8,
+        "votes": 6141,
+        "popularity": 135.8633,
+        "genreIds": [
+          12,
+          28,
+          14
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/1368337?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 1870711,
+        "type": "movie",
+        "title": "Avengers: Doomsday World Premiere",
+        "originalTitle": "Avengers: Doomsday World Premiere",
+        "overview": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, additional members of the all-star cast, and special guests as they assemble to celebrate the highly anticipated film. Tune in for epic arrivals, big surprises, and special moments that Marvel fans will be talking about as the Countdown to Doomsday continues.",
+        "poster": "/fayItKZbAVYe5hU0K3nza6RcKHO.jpg",
+        "backdrop": "/yFTlywWh3qYy3HiFajlKfUUJUWw.jpg",
+        "date": "2026-12-14",
+        "year": "2026",
+        "rating": 6.4,
+        "votes": 11,
+        "popularity": 43.2476,
+        "genreIds": [],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/1870711?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 656908,
+        "type": "movie",
+        "title": "Ramayana: Rise of a Legend",
+        "originalTitle": "रामायणम्",
+        "overview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+        "poster": "/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
+        "backdrop": "/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
+        "date": "2026-11-05",
+        "year": "2026",
+        "rating": 7.3,
+        "votes": 102,
+        "popularity": 105.0675,
+        "genreIds": [
+          28,
+          12,
+          14
+        ],
+        "lang": "hi",
+        "iframe": "https://peachify.top/embed/movie/656908?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 1417487,
@@ -376,65 +456,6 @@
         "iframe": "https://peachify.top/embed/movie/1417487?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
-        "id": 1870711,
-        "type": "movie",
-        "title": "Avengers: Doomsday World Premiere",
-        "originalTitle": "Avengers: Doomsday World Premiere",
-        "overview": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, additional members of the all-star cast, and special guests as they assemble to celebrate the highly anticipated film. Tune in for epic arrivals, big surprises, and special moments that Marvel fans will be talking about as the Countdown to Doomsday continues.",
-        "poster": "/fayItKZbAVYe5hU0K3nza6RcKHO.jpg",
-        "backdrop": "/yFTlywWh3qYy3HiFajlKfUUJUWw.jpg",
-        "date": "2026-12-14",
-        "year": "2026",
-        "rating": 6.4,
-        "votes": 11,
-        "popularity": 43.2476,
-        "genreIds": [],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1870711?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 1381273,
-        "type": "movie",
-        "title": "Paper Tiger",
-        "originalTitle": "Paper Tiger",
-        "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
-        "poster": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-        "backdrop": "/rtnb10BltqPY1p1WFPMhy4tQNzr.jpg",
-        "date": "2026-11-13",
-        "year": "2026",
-        "rating": 7,
-        "votes": 147,
-        "popularity": 68.8701,
-        "genreIds": [
-          80,
-          18,
-          53
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1381273?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 1368337,
-        "type": "movie",
-        "title": "The Odyssey",
-        "originalTitle": "The Odyssey",
-        "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-        "poster": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-        "backdrop": "/r57L2UBLPKcHdZQYg8tagv9XqK2.jpg",
-        "date": "2026-07-15",
-        "year": "2026",
-        "rating": 8,
-        "votes": 6138,
-        "popularity": 135.8633,
-        "genreIds": [
-          12,
-          28,
-          14
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1368337?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
         "id": 1623160,
         "type": "movie",
         "title": "Proxies",
@@ -445,7 +466,7 @@
         "date": "2026-12-11",
         "year": "2026",
         "rating": 7.9,
-        "votes": 207,
+        "votes": 208,
         "popularity": 168.873,
         "genreIds": [
           9648,
@@ -454,27 +475,6 @@
         ],
         "lang": "es",
         "iframe": "https://peachify.top/embed/movie/1623160?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 656908,
-        "type": "movie",
-        "title": "Ramayana: Rise of a Legend",
-        "originalTitle": "रामायणम्",
-        "overview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
-        "poster": "/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
-        "backdrop": "/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
-        "date": "2026-11-05",
-        "year": "2026",
-        "rating": 7.4,
-        "votes": 101,
-        "popularity": 105.0675,
-        "genreIds": [
-          28,
-          12,
-          14
-        ],
-        "lang": "hi",
-        "iframe": "https://peachify.top/embed/movie/656908?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 256726,
@@ -487,13 +487,78 @@
         "date": "2026-12-11",
         "year": "2026",
         "rating": 7.8,
-        "votes": 15,
+        "votes": 16,
         "popularity": 74.2831,
         "genreIds": [
           18
         ],
         "lang": "ko",
         "iframe": "https://peachify.top/embed/tv/256726?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 1117898,
+        "type": "movie",
+        "title": "The Cat in the Hat",
+        "originalTitle": "The Cat in the Hat",
+        "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
+        "poster": "/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+        "backdrop": "/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
+        "date": "2026-10-31",
+        "year": "2026",
+        "rating": 7.3,
+        "votes": 53,
+        "popularity": 22.1608,
+        "genreIds": [
+          16,
+          14,
+          12,
+          10751,
+          35
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/1117898?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 1400940,
+        "type": "movie",
+        "title": "Clayface",
+        "originalTitle": "Clayface",
+        "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+        "poster": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+        "backdrop": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
+        "date": "2026-10-19",
+        "year": "2026",
+        "rating": 7.7,
+        "votes": 1160,
+        "popularity": 134.7982,
+        "genreIds": [
+          27,
+          53,
+          878
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/1400940?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 1423191,
+        "type": "movie",
+        "title": "Resident Evil",
+        "originalTitle": "Resident Evil",
+        "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+        "poster": "/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+        "backdrop": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
+        "date": "2026-09-16",
+        "year": "2026",
+        "rating": 7.5,
+        "votes": 3000,
+        "popularity": 68.0449,
+        "genreIds": [
+          27,
+          878,
+          12
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/1423191?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 1213643,
@@ -514,70 +579,6 @@
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/movie/1213643?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 1400940,
-        "type": "movie",
-        "title": "Clayface",
-        "originalTitle": "Clayface",
-        "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
-        "poster": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-        "backdrop": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
-        "date": "2026-10-19",
-        "year": "2026",
-        "rating": 7.7,
-        "votes": 1158,
-        "popularity": 134.7982,
-        "genreIds": [
-          27,
-          53,
-          878
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1400940?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 236356,
-        "type": "tv",
-        "title": "Family Matters",
-        "originalTitle": "가족계획",
-        "overview": "A group of people with supernatural powers form a surrogate family to protect themselves from a criminal syndicate.",
-        "poster": "/wJpyuCzi9rYTC2pyw4lWds1DX3Q.jpg",
-        "backdrop": "/6vc8vByREgrux3GhrQ0eYtJgXbc.jpg",
-        "date": "2024-11-29",
-        "year": "2024",
-        "rating": 8,
-        "votes": 41,
-        "popularity": 15.3777,
-        "genreIds": [
-          18,
-          80,
-          35,
-          9648
-        ],
-        "lang": "ko",
-        "iframe": "https://peachify.top/embed/tv/236356?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 1377237,
-        "type": "movie",
-        "title": "Runner",
-        "originalTitle": "Runner",
-        "overview": "A former soldier is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner the targets of a ruthless cartel. As the mission spirals into a deadly manhunt, every detour, delay, and bullet pushes them closer to failure. With betrayal closing in from every side, they must survive the chase and deliver their cargo to save the life of a little girl.",
-        "poster": "/vJk2TW1QZAmBiD7oj9ZF9EPTYY1.jpg",
-        "backdrop": "/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg",
-        "date": "2026-09-07",
-        "year": "2026",
-        "rating": 8.1,
-        "votes": 967,
-        "popularity": 28.2546,
-        "genreIds": [
-          28,
-          35,
-          53
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1377237?accent=7c5cff&dub=Hindi&quality=1080"
       }
     ],
     "popularMovies": [
@@ -592,7 +593,7 @@
         "date": "2026-12-15",
         "year": "2026",
         "rating": 6.7,
-        "votes": 567,
+        "votes": 608,
         "popularity": 1742.7128,
         "genreIds": [
           878,
@@ -612,7 +613,7 @@
         "date": "2026-12-11",
         "year": "2026",
         "rating": 5.4,
-        "votes": 17,
+        "votes": 18,
         "popularity": 643.528,
         "genreIds": [
           35
@@ -630,7 +631,7 @@
         "date": "2026-12-15",
         "year": "2026",
         "rating": 7.3,
-        "votes": 292,
+        "votes": 306,
         "popularity": 406.9183,
         "genreIds": [
           878,
@@ -649,7 +650,7 @@
         "date": "2026-07-29",
         "year": "2026",
         "rating": 8.4,
-        "votes": 7687,
+        "votes": 7692,
         "popularity": 236.581,
         "genreIds": [
           878,
@@ -669,7 +670,7 @@
         "date": "2026-12-11",
         "year": "2026",
         "rating": 7.9,
-        "votes": 201,
+        "votes": 207,
         "popularity": 168.873,
         "genreIds": [
           9648,
@@ -689,30 +690,10 @@
         "date": "2026-12-11",
         "year": "2026",
         "rating": 6.1,
-        "votes": 182,
+        "votes": 186,
         "popularity": 141.2734,
         "genreIds": [
           35
-        ],
-        "lang": "en"
-      },
-      {
-        "id": 1300968,
-        "type": "movie",
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "originalTitle": "The Hunger Games: Sunrise on the Reaping",
-        "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-        "poster": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-        "backdrop": "/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
-        "date": "2026-11-18",
-        "year": "2026",
-        "rating": 7.6,
-        "votes": 767,
-        "popularity": 140.431,
-        "genreIds": [
-          878,
-          28,
-          12
         ],
         "lang": "en"
       },
@@ -727,12 +708,32 @@
         "date": "2026-10-19",
         "year": "2026",
         "rating": 7.7,
-        "votes": 1153,
+        "votes": 1158,
         "popularity": 134.7982,
         "genreIds": [
           27,
           53,
           878
+        ],
+        "lang": "en"
+      },
+      {
+        "id": 1300968,
+        "type": "movie",
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "originalTitle": "The Hunger Games: Sunrise on the Reaping",
+        "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+        "poster": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+        "backdrop": "/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
+        "date": "2026-11-18",
+        "year": "2026",
+        "rating": 7.6,
+        "votes": 768,
+        "popularity": 140.431,
+        "genreIds": [
+          878,
+          28,
+          12
         ],
         "lang": "en"
       },
@@ -747,31 +748,12 @@
         "date": "2026-07-15",
         "year": "2026",
         "rating": 8,
-        "votes": 6135,
+        "votes": 6138,
         "popularity": 135.8633,
         "genreIds": [
           12,
           28,
           14
-        ],
-        "lang": "en"
-      },
-      {
-        "id": 771,
-        "type": "movie",
-        "title": "Home Alone",
-        "originalTitle": "Home Alone",
-        "overview": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.",
-        "poster": "/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
-        "backdrop": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
-        "date": "1990-11-16",
-        "year": "1990",
-        "rating": 7.5,
-        "votes": 13370,
-        "popularity": 112.5799,
-        "genreIds": [
-          35,
-          10751
         ],
         "lang": "en"
       },
@@ -786,11 +768,30 @@
         "date": "2024-02-27",
         "year": "2024",
         "rating": 8.1,
-        "votes": 9337,
+        "votes": 9338,
         "popularity": 116.3978,
         "genreIds": [
           878,
           12
+        ],
+        "lang": "en"
+      },
+      {
+        "id": 771,
+        "type": "movie",
+        "title": "Home Alone",
+        "originalTitle": "Home Alone",
+        "overview": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.",
+        "poster": "/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
+        "backdrop": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
+        "date": "1990-11-16",
+        "year": "1990",
+        "rating": 7.5,
+        "votes": 13371,
+        "popularity": 112.5799,
+        "genreIds": [
+          35,
+          10751
         ],
         "lang": "en"
       },
@@ -825,32 +826,11 @@
         "date": "2021-09-15",
         "year": "2021",
         "rating": 7.8,
-        "votes": 16330,
+        "votes": 16332,
         "popularity": 102.522,
         "genreIds": [
           878,
           12
-        ],
-        "lang": "en"
-      },
-      {
-        "id": 940009,
-        "type": "movie",
-        "title": "Ray Gunn",
-        "originalTitle": "Ray Gunn",
-        "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-        "poster": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-        "backdrop": "/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
-        "date": "2026-12-02",
-        "year": "2026",
-        "rating": 7.8,
-        "votes": 47,
-        "popularity": 89.3376,
-        "genreIds": [
-          16,
-          878,
-          80,
-          9648
         ],
         "lang": "en"
       },
@@ -865,11 +845,32 @@
         "date": "2026-11-06",
         "year": "2026",
         "rating": 8.1,
-        "votes": 216,
+        "votes": 217,
         "popularity": 92.5933,
         "genreIds": [
           18,
           36
+        ],
+        "lang": "en"
+      },
+      {
+        "id": 940009,
+        "type": "movie",
+        "title": "Ray Gunn",
+        "originalTitle": "Ray Gunn",
+        "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+        "poster": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+        "backdrop": "/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
+        "date": "2026-12-02",
+        "year": "2026",
+        "rating": 7.9,
+        "votes": 56,
+        "popularity": 89.3376,
+        "genreIds": [
+          16,
+          878,
+          80,
+          9648
         ],
         "lang": "en"
       },
@@ -923,7 +924,7 @@
         "date": "2018-04-25",
         "year": "2018",
         "rating": 8.2,
-        "votes": 33693,
+        "votes": 33696,
         "popularity": 81.5107,
         "genreIds": [
           12,
@@ -964,7 +965,7 @@
         "date": "2014-11-04",
         "year": "2014",
         "rating": 8.5,
-        "votes": 42319,
+        "votes": 42321,
         "popularity": 73.3646,
         "genreIds": [
           12,
@@ -2224,22 +2225,22 @@
         "lang": "en"
       },
       {
-        "id": 1408,
+        "id": 94722,
         "type": "tv",
-        "title": "House",
-        "originalTitle": "House",
-        "overview": "Dr. Gregory House, a drug-addicted, unconventional, misanthropic medical genius, leads a team of diagnosticians at the fictional Princeton–Plainsboro Teaching Hospital in New Jersey.",
-        "poster": "/3Cz7ySOQJmqiuTdrc6CY0r65yDI.jpg",
-        "backdrop": "/r0Q6eeN9L1ORL9QsV0Sg8ZV3vnv.jpg",
-        "date": "2004-11-16",
-        "year": "2004",
-        "rating": 8.6,
-        "votes": 8126,
-        "popularity": 312.3891,
+        "title": "Tagesschau",
+        "originalTitle": "Tagesschau",
+        "overview": "German daily news program, the oldest still existing program on German television.",
+        "poster": "/7dFZJ2ZJJdcmkp05B9NWlqTJ5tq.jpg",
+        "backdrop": "/jWXrQstj7p3Wl5MfYWY6IHqRpDb.jpg",
+        "date": "1952-12-26",
+        "year": "1952",
+        "rating": 6.7,
+        "votes": 257,
+        "popularity": 492.724,
         "genreIds": [
-          18
+          10763
         ],
-        "lang": "en"
+        "lang": "de"
       },
       {
         "id": 65733,
@@ -2263,24 +2264,6 @@
           10751
         ],
         "lang": "ja"
-      },
-      {
-        "id": 94722,
-        "type": "tv",
-        "title": "Tagesschau",
-        "originalTitle": "Tagesschau",
-        "overview": "German daily news program, the oldest still existing program on German television.",
-        "poster": "/7dFZJ2ZJJdcmkp05B9NWlqTJ5tq.jpg",
-        "backdrop": "/jWXrQstj7p3Wl5MfYWY6IHqRpDb.jpg",
-        "date": "1952-12-26",
-        "year": "1952",
-        "rating": 6.7,
-        "votes": 257,
-        "popularity": 492.724,
-        "genreIds": [
-          10763
-        ],
-        "lang": "de"
       },
       {
         "id": 2261,
@@ -2339,41 +2322,22 @@
         "lang": "en"
       },
       {
-        "id": 2661,
+        "id": 2734,
         "type": "tv",
-        "title": "Kamen Rider",
-        "originalTitle": "仮面ライダー",
-        "overview": "Takeshi Hongo is a promising young man with a passion for motorcycle racing. However, his dreams are suddenly ruined when he gets kidnapped by Shocker, the evil secret organization planning to dominate the world. After being remodeled into a cyborg, Takeshi escapes and swears to protect the world from the inhuman monsters.",
-        "poster": "/lv3OlrXyTNg4Dz0JrtopOmMziNs.jpg",
-        "backdrop": "/usLRh1bcbL0Q9X8zf6rL4OV1qrA.jpg",
-        "date": "1971-04-03",
-        "year": "1971",
-        "rating": 6.4,
-        "votes": 113,
-        "popularity": 369.432,
-        "genreIds": [
-          10759,
-          10765,
-          18
-        ],
-        "lang": "ja"
-      },
-      {
-        "id": 456,
-        "type": "tv",
-        "title": "The Simpsons",
-        "originalTitle": "The Simpsons",
-        "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
-        "poster": "/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
-        "backdrop": "/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg",
-        "date": "1989-12-17",
-        "year": "1989",
+        "title": "Law & Order: Special Victims Unit",
+        "originalTitle": "Law & Order: Special Victims Unit",
+        "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
+        "poster": "/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
+        "backdrop": "/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
+        "date": "1999-09-20",
+        "year": "1999",
         "rating": 8,
-        "votes": 11262,
-        "popularity": 393.4492,
+        "votes": 4451,
+        "popularity": 414.417,
         "genreIds": [
-          16,
-          35
+          80,
+          18,
+          9648
         ],
         "lang": "en"
       },
@@ -2396,24 +2360,43 @@
         "lang": "af"
       },
       {
-        "id": 2734,
+        "id": 456,
         "type": "tv",
-        "title": "Law & Order: Special Victims Unit",
-        "originalTitle": "Law & Order: Special Victims Unit",
-        "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
-        "poster": "/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
-        "backdrop": "/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
-        "date": "1999-09-20",
-        "year": "1999",
+        "title": "The Simpsons",
+        "originalTitle": "The Simpsons",
+        "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
+        "poster": "/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
+        "backdrop": "/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg",
+        "date": "1989-12-17",
+        "year": "1989",
         "rating": 8,
-        "votes": 4451,
-        "popularity": 414.417,
+        "votes": 11262,
+        "popularity": 393.4492,
         "genreIds": [
-          80,
-          18,
-          9648
+          16,
+          35
         ],
         "lang": "en"
+      },
+      {
+        "id": 2661,
+        "type": "tv",
+        "title": "Kamen Rider",
+        "originalTitle": "仮面ライダー",
+        "overview": "Takeshi Hongo is a promising young man with a passion for motorcycle racing. However, his dreams are suddenly ruined when he gets kidnapped by Shocker, the evil secret organization planning to dominate the world. After being remodeled into a cyborg, Takeshi escapes and swears to protect the world from the inhuman monsters.",
+        "poster": "/lv3OlrXyTNg4Dz0JrtopOmMziNs.jpg",
+        "backdrop": "/usLRh1bcbL0Q9X8zf6rL4OV1qrA.jpg",
+        "date": "1971-04-03",
+        "year": "1971",
+        "rating": 6.4,
+        "votes": 113,
+        "popularity": 369.432,
+        "genreIds": [
+          10759,
+          10765,
+          18
+        ],
+        "lang": "ja"
       },
       {
         "id": 45789,
@@ -2435,42 +2418,22 @@
         "lang": "de"
       },
       {
-        "id": 13945,
+        "id": 11890,
         "type": "tv",
-        "title": "Gute Zeiten, schlechte Zeiten",
-        "originalTitle": "Gute Zeiten, schlechte Zeiten",
-        "overview": "Gute Zeiten, schlechte Zeiten is a long-running German television soap opera, first broadcast on RTL in 1992. The programme concerns the lives of a fictional neighborhood in Germany's capital city Berlin. Over the years the soap opera tends to have an overhaul of young people in their late teens and early twenties; targeting a young viewership.",
-        "poster": "/qujVFLAlBnPU9mZElV4NZgL8iXT.jpg",
-        "backdrop": "/ottT2Yt0OfHiHp3PHJTLNVV8JPE.jpg",
-        "date": "1992-05-11",
-        "year": "1992",
-        "rating": 5.4,
-        "votes": 52,
-        "popularity": 341.2855,
+        "title": "Goede Tijden, Slechte Tijden",
+        "originalTitle": "Goede Tijden, Slechte Tijden",
+        "overview": "Goede tijden, slechte tijden, also known as GTST, is the longest-running Dutch soap opera,  revolving around the lives of the families Alberts, Sanders, De Jong, Van Houten and Bouwhuis. It all takes place in the fictional town of Meerdijk.",
+        "poster": "/p1oXgtJ0q0wAcEp3tHA5DpiynxL.jpg",
+        "backdrop": "/ksNrsIkIwFKpetIyiUA7kBSBKvC.jpg",
+        "date": "1990-10-01",
+        "year": "1990",
+        "rating": 4.8,
+        "votes": 26,
+        "popularity": 347.3105,
         "genreIds": [
-          18,
           10766
         ],
-        "lang": "de"
-      },
-      {
-        "id": 549,
-        "type": "tv",
-        "title": "Law & Order",
-        "originalTitle": "Law & Order",
-        "overview": "In cases ripped from the headlines, police investigate serious and often deadly crimes, weighing the evidence and questioning the suspects until someone is taken into custody. The district attorney's office then builds a case to convict the perpetrator by proving the person guilty beyond a reasonable doubt. Working together, these expert teams navigate all sides of the complex criminal justice system to make New York a safer place.",
-        "poster": "/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
-        "backdrop": "/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg",
-        "date": "1990-09-13",
-        "year": "1990",
-        "rating": 7.3,
-        "votes": 752,
-        "popularity": 328.6899,
-        "genreIds": [
-          80,
-          18
-        ],
-        "lang": "en"
+        "lang": "nl"
       },
       {
         "id": 63770,
@@ -2492,6 +2455,25 @@
         "lang": "en"
       },
       {
+        "id": 13945,
+        "type": "tv",
+        "title": "Gute Zeiten, schlechte Zeiten",
+        "originalTitle": "Gute Zeiten, schlechte Zeiten",
+        "overview": "Gute Zeiten, schlechte Zeiten is a long-running German television soap opera, first broadcast on RTL in 1992. The programme concerns the lives of a fictional neighborhood in Germany's capital city Berlin. Over the years the soap opera tends to have an overhaul of young people in their late teens and early twenties; targeting a young viewership.",
+        "poster": "/qujVFLAlBnPU9mZElV4NZgL8iXT.jpg",
+        "backdrop": "/ottT2Yt0OfHiHp3PHJTLNVV8JPE.jpg",
+        "date": "1992-05-11",
+        "year": "1992",
+        "rating": 5.4,
+        "votes": 52,
+        "popularity": 341.2855,
+        "genreIds": [
+          18,
+          10766
+        ],
+        "lang": "de"
+      },
+      {
         "id": 498,
         "type": "tv",
         "title": "Late Show with David Letterman",
@@ -2511,40 +2493,58 @@
         "lang": "en"
       },
       {
-        "id": 11890,
+        "id": 549,
         "type": "tv",
-        "title": "Goede Tijden, Slechte Tijden",
-        "originalTitle": "Goede Tijden, Slechte Tijden",
-        "overview": "Goede tijden, slechte tijden, also known as GTST, is the longest-running Dutch soap opera,  revolving around the lives of the families Alberts, Sanders, De Jong, Van Houten and Bouwhuis. It all takes place in the fictional town of Meerdijk.",
-        "poster": "/p1oXgtJ0q0wAcEp3tHA5DpiynxL.jpg",
-        "backdrop": "/ksNrsIkIwFKpetIyiUA7kBSBKvC.jpg",
-        "date": "1990-10-01",
+        "title": "Law & Order",
+        "originalTitle": "Law & Order",
+        "overview": "In cases ripped from the headlines, police investigate serious and often deadly crimes, weighing the evidence and questioning the suspects until someone is taken into custody. The district attorney's office then builds a case to convict the perpetrator by proving the person guilty beyond a reasonable doubt. Working together, these expert teams navigate all sides of the complex criminal justice system to make New York a safer place.",
+        "poster": "/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
+        "backdrop": "/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg",
+        "date": "1990-09-13",
         "year": "1990",
-        "rating": 4.8,
-        "votes": 26,
-        "popularity": 347.3105,
+        "rating": 7.3,
+        "votes": 752,
+        "popularity": 328.6899,
+        "genreIds": [
+          80,
+          18
+        ],
+        "lang": "en"
+      },
+      {
+        "id": 291,
+        "type": "tv",
+        "title": "Coronation Street",
+        "originalTitle": "Coronation Street",
+        "overview": "The residents of Coronation Street are ordinary, working-class people, and the show follows them through regular social and family interactions at home, in the workplace, and in their local pub, the Rovers Return Inn. Britain's longest-running soap.",
+        "poster": "/5x1HXqYqPyYw7oc7Isu1lvVmwRP.jpg",
+        "backdrop": "/5APjn4LnV5wWk5DXq7ZewT6zzP1.jpg",
+        "date": "1960-12-09",
+        "year": "1960",
+        "rating": 5.3,
+        "votes": 124,
+        "popularity": 327.9099,
         "genreIds": [
           10766
         ],
-        "lang": "nl"
+        "lang": "en"
       },
       {
-        "id": 4614,
+        "id": 61818,
         "type": "tv",
-        "title": "NCIS",
-        "originalTitle": "NCIS",
-        "overview": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
-        "poster": "/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
-        "backdrop": "/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
-        "date": "2003-09-23",
-        "year": "2003",
-        "rating": 7.6,
-        "votes": 2645,
-        "popularity": 310.5075,
+        "title": "Late Night with Seth Meyers",
+        "originalTitle": "Late Night with Seth Meyers",
+        "overview": "Seth Meyers, who is \"Saturday Night Live's\" longest serving anchor on the show's wildly popular \"Weekend Update,\" takes over as host of NBC's \"Late Night\" — home to A-list celebrity guests, memorable comedy and the best in musical talent. As the Emmy Award-winning head writer for \"SNL,\" Meyers has established a reputation for sharp wit and perfectly timed comedy, and has gained fame for his spot-on jokes and satire. Meyers takes his departure from \"SNL\" to his new post at \"Late Night,\" as Jimmy Fallon moves to \"The Tonight Show\".",
+        "poster": "/hZYQjSo7mHZ06w52mzfN8izFTwZ.jpg",
+        "backdrop": "/dfX2UaHVE5c7kLBFbgmEZJuy4Ev.jpg",
+        "date": "2014-02-25",
+        "year": "2014",
+        "rating": 5.1,
+        "votes": 146,
+        "popularity": 325.3358,
         "genreIds": [
-          80,
-          18,
-          10759
+          10767,
+          35
         ],
         "lang": "en"
       }
@@ -3024,24 +3024,22 @@
         "lang": "ja"
       },
       {
-        "id": 2661,
+        "id": 206559,
         "type": "tv",
-        "title": "Kamen Rider",
-        "originalTitle": "仮面ライダー",
-        "overview": "Takeshi Hongo is a promising young man with a passion for motorcycle racing. However, his dreams are suddenly ruined when he gets kidnapped by Shocker, the evil secret organization planning to dominate the world. After being remodeled into a cyborg, Takeshi escapes and swears to protect the world from the inhuman monsters.",
-        "poster": "/lv3OlrXyTNg4Dz0JrtopOmMziNs.jpg",
-        "backdrop": "/usLRh1bcbL0Q9X8zf6rL4OV1qrA.jpg",
-        "date": "1971-04-03",
-        "year": "1971",
-        "rating": 6.4,
-        "votes": 113,
-        "popularity": 369.432,
+        "title": "Binnelanders",
+        "originalTitle": "Binnelanders",
+        "overview": "A South African Afrikaans soap opera. It is set in and around the fictional private hospital, Binneland Kliniek, in Pretoria, and the storyline follows the trials, trauma and tribulations of the staff and patients of the hospital.",
+        "poster": "/3bzECfllho8PphdYujLUIuhncJD.jpg",
+        "backdrop": "/s1dTt4M31q2HwD5Fkl1tf5tQzJg.jpg",
+        "date": "2005-10-13",
+        "year": "2005",
+        "rating": 5.4,
+        "votes": 115,
+        "popularity": 409.0227,
         "genreIds": [
-          10759,
-          10765,
-          18
+          10766
         ],
-        "lang": "ja"
+        "lang": "af"
       },
       {
         "id": 456,
@@ -3063,22 +3061,24 @@
         "lang": "en"
       },
       {
-        "id": 206559,
+        "id": 2661,
         "type": "tv",
-        "title": "Binnelanders",
-        "originalTitle": "Binnelanders",
-        "overview": "A South African Afrikaans soap opera. It is set in and around the fictional private hospital, Binneland Kliniek, in Pretoria, and the storyline follows the trials, trauma and tribulations of the staff and patients of the hospital.",
-        "poster": "/3bzECfllho8PphdYujLUIuhncJD.jpg",
-        "backdrop": "/s1dTt4M31q2HwD5Fkl1tf5tQzJg.jpg",
-        "date": "2005-10-13",
-        "year": "2005",
-        "rating": 5.4,
-        "votes": 115,
-        "popularity": 409.0227,
+        "title": "Kamen Rider",
+        "originalTitle": "仮面ライダー",
+        "overview": "Takeshi Hongo is a promising young man with a passion for motorcycle racing. However, his dreams are suddenly ruined when he gets kidnapped by Shocker, the evil secret organization planning to dominate the world. After being remodeled into a cyborg, Takeshi escapes and swears to protect the world from the inhuman monsters.",
+        "poster": "/lv3OlrXyTNg4Dz0JrtopOmMziNs.jpg",
+        "backdrop": "/usLRh1bcbL0Q9X8zf6rL4OV1qrA.jpg",
+        "date": "1971-04-03",
+        "year": "1971",
+        "rating": 6.4,
+        "votes": 113,
+        "popularity": 369.432,
         "genreIds": [
-          10766
+          10759,
+          10765,
+          18
         ],
-        "lang": "af"
+        "lang": "ja"
       },
       {
         "id": 11890,
@@ -3117,24 +3117,6 @@
         "lang": "en"
       },
       {
-        "id": 4656,
-        "type": "tv",
-        "title": "Raw",
-        "originalTitle": "Raw",
-        "overview": "A regularly scheduled, live, year-round program featuring some of the biggest WWE Superstars.",
-        "poster": "/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
-        "backdrop": "/ykWWT8FAChBffNxcDzoJMCK9LBb.jpg",
-        "date": "1993-01-11",
-        "year": "1993",
-        "rating": 6.7,
-        "votes": 394,
-        "popularity": 282.6562,
-        "genreIds": [
-          10764
-        ],
-        "lang": "en"
-      },
-      {
         "id": 72879,
         "type": "tv",
         "title": "Tomorrow Is Ours",
@@ -3153,6 +3135,24 @@
           10766
         ],
         "lang": "fr"
+      },
+      {
+        "id": 4656,
+        "type": "tv",
+        "title": "Raw",
+        "originalTitle": "Raw",
+        "overview": "A regularly scheduled, live, year-round program featuring some of the biggest WWE Superstars.",
+        "poster": "/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
+        "backdrop": "/ykWWT8FAChBffNxcDzoJMCK9LBb.jpg",
+        "date": "1993-01-11",
+        "year": "1993",
+        "rating": 6.7,
+        "votes": 394,
+        "popularity": 282.6562,
+        "genreIds": [
+          10764
+        ],
+        "lang": "en"
       },
       {
         "id": 1871,
@@ -3211,25 +3211,6 @@
         "lang": "fr"
       },
       {
-        "id": 70672,
-        "type": "tv",
-        "title": "Men on a Mission",
-        "originalTitle": "아는 형님",
-        "overview": "Male celebs play make-believe as high schoolers, welcoming star transfer students every week and engaging in battles of witty humor and slapstick.",
-        "poster": "/2jIi55JtYKJTL1km8qHMuUilOWo.jpg",
-        "backdrop": "/a8a8z4aJr40zYgRMfmSESppX2eO.jpg",
-        "date": "2015-12-05",
-        "year": "2015",
-        "rating": 7.2,
-        "votes": 45,
-        "popularity": 211.4283,
-        "genreIds": [
-          10764,
-          35
-        ],
-        "lang": "ko"
-      },
-      {
         "id": 57775,
         "type": "tv",
         "title": "Chibi Maruko-chan",
@@ -3245,26 +3226,6 @@
         "genreIds": [
           16,
           35
-        ],
-        "lang": "ja"
-      },
-      {
-        "id": 40663,
-        "type": "tv",
-        "title": "AIBOU: Tokyo Detective Duo",
-        "originalTitle": "相棒",
-        "overview": "Detective Ukyo Sugishita confronts crime on the basis of his own convictions. He has a partner that works for him in the Special Task Unit. For the first 7 seasons, Ukyo’s first partner is Kaoru Kameyama. He is a good-natured, hot-tempered, straightforward and somewhat scattered detective. Beginning in Season 8, Takeru Kanbe replaces Kameyama. Contrary to his predecessor, Takeru is a lanky, cool, conceited and confident detective. From Season 11 to Season 13, Ukyo’s partner is a young detective Toru Kai. Toru is a son of Deputy Director-General of The National Police Agency. But he became a detective by his own effort. And starting with Season 14, Ukyo’s current partner is Wataru Kaburagi, an elite bureaucrat who came to the Metropolitan Police Department on temporary assignment. As the first partner without any career of a police officer, he will face challenging cases together with Ukyo.",
-        "poster": "/8u8rCCeuBufMQ1VlGX0lruhDaPR.jpg",
-        "backdrop": "/xkRI8RfjnMTDn8d9otLYneMzsJx.jpg",
-        "date": "2002-10-09",
-        "year": "2002",
-        "rating": 7.5,
-        "votes": 24,
-        "popularity": 197.4685,
-        "genreIds": [
-          18,
-          80,
-          9648
         ],
         "lang": "ja"
       },
@@ -3287,6 +3248,25 @@
           80
         ],
         "lang": "en"
+      },
+      {
+        "id": 70672,
+        "type": "tv",
+        "title": "Men on a Mission",
+        "originalTitle": "아는 형님",
+        "overview": "Male celebs play make-believe as high schoolers, welcoming star transfer students every week and engaging in battles of witty humor and slapstick.",
+        "poster": "/2jIi55JtYKJTL1km8qHMuUilOWo.jpg",
+        "backdrop": "/a8a8z4aJr40zYgRMfmSESppX2eO.jpg",
+        "date": "2015-12-05",
+        "year": "2015",
+        "rating": 7.2,
+        "votes": 45,
+        "popularity": 211.4283,
+        "genreIds": [
+          10764,
+          35
+        ],
+        "lang": "ko"
       },
       {
         "id": 2912,
@@ -3324,6 +3304,25 @@
           10764
         ],
         "lang": "ko"
+      },
+      {
+        "id": 112470,
+        "type": "tv",
+        "title": "Ici tout commence",
+        "originalTitle": "Ici tout commence",
+        "overview": "This television drama series is centered around the prestigious culinary school of renowned chef Auguste Armand. The show follows the lives of students and staff as they navigate the challenges and pressures of the culinary world—delving into their personal and professional lives, revealing secrets, rivalries, and complex relationships.",
+        "poster": "/umIMGX0BucQ0AFFd3NYrOaV1lMY.jpg",
+        "backdrop": "/vgeDRVpSUa4Hvovg4C6dgm4dfUW.jpg",
+        "date": "2020-11-02",
+        "year": "2020",
+        "rating": 6.7,
+        "votes": 94,
+        "popularity": 207.155,
+        "genreIds": [
+          10766,
+          18
+        ],
+        "lang": "fr"
       }
     ],
     "animeTv": [
@@ -3905,26 +3904,6 @@
         "lang": "ja"
       },
       {
-        "id": 378064,
-        "type": "movie",
-        "title": "A Silent Voice: The Movie",
-        "originalTitle": "映画 聲の形",
-        "overview": "Shouya Ishida starts bullying the new girl in class, Shouko Nishimiya, because she is deaf. But as the teasing continues, the rest of the class starts to turn on Shouya for his lack of compassion. When they leave elementary school, Shouko and Shouya do not speak to each other again... until an older, wiser Shouya, tormented by his past behaviour, decides he must see Shouko once more. He wants to atone for his sins, but is it already too late...?",
-        "poster": "/tuFaWiqX0TXoWu7DGNcmX3UW7sT.jpg",
-        "backdrop": "/5lAMQMWpXMsirvtLLvW7cJgEPkU.jpg",
-        "date": "2016-09-17",
-        "year": "2016",
-        "rating": 8.4,
-        "votes": 4839,
-        "popularity": 14.5925,
-        "genreIds": [
-          16,
-          18,
-          10749
-        ],
-        "lang": "ja"
-      },
-      {
         "id": 10494,
         "type": "movie",
         "title": "Perfect Blue",
@@ -4000,6 +3979,26 @@
           16,
           10751,
           14
+        ],
+        "lang": "ja"
+      },
+      {
+        "id": 378064,
+        "type": "movie",
+        "title": "A Silent Voice: The Movie",
+        "originalTitle": "映画 聲の形",
+        "overview": "Shouya Ishida starts bullying the new girl in class, Shouko Nishimiya, because she is deaf. But as the teasing continues, the rest of the class starts to turn on Shouya for his lack of compassion. When they leave elementary school, Shouko and Shouya do not speak to each other again... until an older, wiser Shouya, tormented by his past behaviour, decides he must see Shouko once more. He wants to atone for his sins, but is it already too late...?",
+        "poster": "/tuFaWiqX0TXoWu7DGNcmX3UW7sT.jpg",
+        "backdrop": "/5lAMQMWpXMsirvtLLvW7cJgEPkU.jpg",
+        "date": "2016-09-17",
+        "year": "2016",
+        "rating": 8.4,
+        "votes": 4839,
+        "popularity": 14.5925,
+        "genreIds": [
+          16,
+          18,
+          10749
         ],
         "lang": "ja"
       },
