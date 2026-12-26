@@ -13,7 +13,7 @@
         "date": "2026-12-16",
         "year": "2026",
         "rating": 6.6,
-        "votes": 1374,
+        "votes": 1394,
         "popularity": 1120.0965,
         "genreIds": [
           878,
@@ -34,7 +34,7 @@
         "date": "2026-12-25",
         "year": "2026",
         "rating": 7.3,
-        "votes": 155,
+        "votes": 182,
         "popularity": 519.2916,
         "genreIds": [
           10765,
@@ -54,7 +54,7 @@
         "date": "2026-12-15",
         "year": "2026",
         "rating": 7.4,
-        "votes": 762,
+        "votes": 773,
         "popularity": 329.9397,
         "genreIds": [
           878,
@@ -75,7 +75,7 @@
         "date": "2026-11-24",
         "year": "2026",
         "rating": 7.4,
-        "votes": 266,
+        "votes": 286,
         "popularity": 196.8853,
         "genreIds": [
           35,
@@ -84,6 +84,26 @@
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/movie/1457866?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 1562642,
+        "type": "movie",
+        "title": "Ghost Soldier",
+        "originalTitle": "Ghost Soldier",
+        "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+        "poster": "/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+        "backdrop": "/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+        "date": "2026-11-04",
+        "year": "2026",
+        "rating": 8,
+        "votes": 81,
+        "popularity": 55.451,
+        "genreIds": [
+          28,
+          53
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/1562642?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 940009,
@@ -96,7 +116,7 @@
         "date": "2026-12-02",
         "year": "2026",
         "rating": 7.9,
-        "votes": 390,
+        "votes": 398,
         "popularity": 179.6299,
         "genreIds": [
           16,
@@ -118,7 +138,7 @@
         "date": "2026-07-29",
         "year": "2026",
         "rating": 8.4,
-        "votes": 7891,
+        "votes": 7894,
         "popularity": 245.197,
         "genreIds": [
           878,
@@ -139,7 +159,7 @@
         "date": "2026-07-15",
         "year": "2026",
         "rating": 8,
-        "votes": 6334,
+        "votes": 6338,
         "popularity": 148.6801,
         "genreIds": [
           12,
@@ -148,26 +168,6 @@
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/movie/1368337?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 1562642,
-        "type": "movie",
-        "title": "Ghost Soldier",
-        "originalTitle": "Ghost Soldier",
-        "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
-        "poster": "/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-        "backdrop": "/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
-        "date": "2026-11-04",
-        "year": "2026",
-        "rating": 8.2,
-        "votes": 73,
-        "popularity": 55.451,
-        "genreIds": [
-          28,
-          53
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1562642?accent=7c5cff&dub=Hindi&quality=1080"
       }
     ],
     "trending": [
@@ -182,7 +182,7 @@
         "date": "2026-12-25",
         "year": "2026",
         "rating": 7.3,
-        "votes": 155,
+        "votes": 181,
         "popularity": 519.2916,
         "genreIds": [
           10765,
@@ -202,7 +202,7 @@
         "date": "2026-12-16",
         "year": "2026",
         "rating": 6.6,
-        "votes": 1375,
+        "votes": 1394,
         "popularity": 1120.0965,
         "genreIds": [
           878,
@@ -211,6 +211,26 @@
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/movie/1003596?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 1562642,
+        "type": "movie",
+        "title": "Ghost Soldier",
+        "originalTitle": "Ghost Soldier",
+        "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+        "poster": "/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+        "backdrop": "/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+        "date": "2026-11-04",
+        "year": "2026",
+        "rating": 8,
+        "votes": 81,
+        "popularity": 55.451,
+        "genreIds": [
+          28,
+          53
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/1562642?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 1170608,
@@ -223,7 +243,7 @@
         "date": "2026-12-15",
         "year": "2026",
         "rating": 7.4,
-        "votes": 762,
+        "votes": 773,
         "popularity": 329.9397,
         "genreIds": [
           878,
@@ -243,8 +263,8 @@
         "backdrop": "/hzEDpvrYkhSzNhT6Y51JoHMUUjV.jpg",
         "date": "2026-12-25",
         "year": "2026",
-        "rating": 7.5,
-        "votes": 6,
+        "rating": 7.3,
+        "votes": 7,
         "popularity": 39.99,
         "genreIds": [
           28,
@@ -264,7 +284,7 @@
         "date": "2026-11-24",
         "year": "2026",
         "rating": 7.4,
-        "votes": 266,
+        "votes": 286,
         "popularity": 196.8853,
         "genreIds": [
           35,
@@ -275,24 +295,25 @@
         "iframe": "https://peachify.top/embed/movie/1457866?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
-        "id": 1562642,
+        "id": 1368337,
         "type": "movie",
-        "title": "Ghost Soldier",
-        "originalTitle": "Ghost Soldier",
-        "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
-        "poster": "/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-        "backdrop": "/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
-        "date": "2026-11-04",
+        "title": "The Odyssey",
+        "originalTitle": "The Odyssey",
+        "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+        "poster": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+        "backdrop": "/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
+        "date": "2026-07-15",
         "year": "2026",
-        "rating": 8.2,
-        "votes": 73,
-        "popularity": 55.451,
+        "rating": 8,
+        "votes": 6338,
+        "popularity": 148.6801,
         "genreIds": [
+          12,
           28,
-          53
+          14
         ],
         "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1562642?accent=7c5cff&dub=Hindi&quality=1080"
+        "iframe": "https://peachify.top/embed/movie/1368337?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 1145110,
@@ -315,27 +336,6 @@
         "iframe": "https://peachify.top/embed/movie/1145110?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
-        "id": 1368337,
-        "type": "movie",
-        "title": "The Odyssey",
-        "originalTitle": "The Odyssey",
-        "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-        "poster": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-        "backdrop": "/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
-        "date": "2026-07-15",
-        "year": "2026",
-        "rating": 8,
-        "votes": 6334,
-        "popularity": 148.6801,
-        "genreIds": [
-          12,
-          28,
-          14
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1368337?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
         "id": 969681,
         "type": "movie",
         "title": "Spider-Man: Brand New Day",
@@ -346,7 +346,7 @@
         "date": "2026-07-29",
         "year": "2026",
         "rating": 8.4,
-        "votes": 7891,
+        "votes": 7894,
         "popularity": 245.197,
         "genreIds": [
           878,
@@ -367,7 +367,7 @@
         "date": "2025-07-13",
         "year": "2025",
         "rating": 8.6,
-        "votes": 849,
+        "votes": 850,
         "popularity": 142.0832,
         "genreIds": [
           80,
@@ -376,6 +376,28 @@
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/tv/259909?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 940009,
+        "type": "movie",
+        "title": "Ray Gunn",
+        "originalTitle": "Ray Gunn",
+        "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+        "poster": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+        "backdrop": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+        "date": "2026-12-02",
+        "year": "2026",
+        "rating": 7.9,
+        "votes": 398,
+        "popularity": 179.6299,
+        "genreIds": [
+          16,
+          878,
+          80,
+          9648
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/940009?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 302986,
@@ -397,47 +419,6 @@
         "iframe": "https://peachify.top/embed/tv/302986?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
-        "id": 940009,
-        "type": "movie",
-        "title": "Ray Gunn",
-        "originalTitle": "Ray Gunn",
-        "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-        "poster": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-        "backdrop": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
-        "date": "2026-12-02",
-        "year": "2026",
-        "rating": 7.9,
-        "votes": 390,
-        "popularity": 179.6299,
-        "genreIds": [
-          16,
-          878,
-          80,
-          9648
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/940009?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 1421903,
-        "type": "movie",
-        "title": "Werwulf",
-        "originalTitle": "Werwulf",
-        "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
-        "poster": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
-        "backdrop": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
-        "date": "2026-12-24",
-        "year": "2026",
-        "rating": 7.6,
-        "votes": 18,
-        "popularity": 60.597,
-        "genreIds": [
-          27
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1421903?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
         "id": 256726,
         "type": "tv",
         "title": "Tantara",
@@ -447,8 +428,8 @@
         "backdrop": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
         "date": "2026-12-11",
         "year": "2026",
-        "rating": 7.8,
-        "votes": 25,
+        "rating": 7.9,
+        "votes": 26,
         "popularity": 95.3405,
         "genreIds": [
           18
@@ -467,7 +448,7 @@
         "date": "2026-12-23",
         "year": "2026",
         "rating": 7.6,
-        "votes": 47,
+        "votes": 50,
         "popularity": 131.7209,
         "genreIds": [
           12,
@@ -477,6 +458,46 @@
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/movie/1260649?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 1421903,
+        "type": "movie",
+        "title": "Werwulf",
+        "originalTitle": "Werwulf",
+        "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
+        "poster": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+        "backdrop": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+        "date": "2026-12-24",
+        "year": "2026",
+        "rating": 7.8,
+        "votes": 21,
+        "popularity": 60.597,
+        "genreIds": [
+          27
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/1421903?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 296244,
+        "type": "tv",
+        "title": "Frisco King",
+        "originalTitle": "Frisco King",
+        "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+        "poster": "/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+        "backdrop": "/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+        "date": "2026-12-18",
+        "year": "2026",
+        "rating": 8.3,
+        "votes": 28,
+        "popularity": 82.9421,
+        "genreIds": [
+          80,
+          18,
+          35
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/tv/296244?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 82596,
@@ -489,7 +510,7 @@
         "date": "2020-10-02",
         "year": "2020",
         "rating": 7.5,
-        "votes": 1636,
+        "votes": 1637,
         "popularity": 106.9682,
         "genreIds": [
           18,
@@ -497,47 +518,6 @@
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/tv/82596?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 296244,
-        "type": "tv",
-        "title": "Frisco King",
-        "originalTitle": "Frisco King",
-        "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-        "poster": "/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-        "backdrop": "/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
-        "date": "2026-12-18",
-        "year": "2026",
-        "rating": 8.4,
-        "votes": 27,
-        "popularity": 82.9421,
-        "genreIds": [
-          80,
-          18,
-          35
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/tv/296244?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 1585239,
-        "type": "movie",
-        "title": "Club Kid",
-        "originalTitle": "Club Kid",
-        "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-        "poster": "/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
-        "backdrop": "/4qs6r9Qg1OuwUcoapD1hsEx7MPz.jpg",
-        "date": "2026-11-04",
-        "year": "2026",
-        "rating": 7.9,
-        "votes": 146,
-        "popularity": 56.214,
-        "genreIds": [
-          18,
-          35
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1585239?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 1313587,
@@ -562,25 +542,44 @@
         "iframe": "https://peachify.top/embed/movie/1313587?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
-        "id": 791523,
+        "id": 1585239,
         "type": "movie",
-        "title": "Wildwood",
-        "originalTitle": "Wildwood",
-        "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
-        "poster": "/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
-        "backdrop": "/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
-        "date": "2026-10-22",
+        "title": "Club Kid",
+        "originalTitle": "Club Kid",
+        "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+        "poster": "/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+        "backdrop": "/4qs6r9Qg1OuwUcoapD1hsEx7MPz.jpg",
+        "date": "2026-11-04",
         "year": "2026",
-        "rating": 8.3,
-        "votes": 591,
-        "popularity": 66.3961,
+        "rating": 7.9,
+        "votes": 147,
+        "popularity": 56.214,
         "genreIds": [
-          16,
-          14,
-          12
+          18,
+          35
         ],
         "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/791523?accent=7c5cff&dub=Hindi&quality=1080"
+        "iframe": "https://peachify.top/embed/movie/1585239?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 1322273,
+        "type": "movie",
+        "title": "Aakasamlo Oka Tara",
+        "originalTitle": "ఆకాశం లో ఒక తార",
+        "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
+        "poster": "/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
+        "backdrop": "/a6u8Q88S9iktsy1kvg6Xx4zXsUG.jpg",
+        "date": "2026-11-20",
+        "year": "2026",
+        "rating": 8.6,
+        "votes": 5,
+        "popularity": 19.4807,
+        "genreIds": [
+          18,
+          10749
+        ],
+        "lang": "te",
+        "iframe": "https://peachify.top/embed/movie/1322273?accent=7c5cff&dub=Hindi&quality=1080"
       }
     ],
     "popularMovies": [
@@ -595,7 +594,7 @@
         "date": "2026-12-16",
         "year": "2026",
         "rating": 6.6,
-        "votes": 1370,
+        "votes": 1378,
         "popularity": 1120.0965,
         "genreIds": [
           878,
@@ -615,7 +614,7 @@
         "date": "2026-12-15",
         "year": "2026",
         "rating": 7.4,
-        "votes": 761,
+        "votes": 763,
         "popularity": 329.9397,
         "genreIds": [
           878,
@@ -655,7 +654,7 @@
         "date": "2026-07-29",
         "year": "2026",
         "rating": 8.4,
-        "votes": 7889,
+        "votes": 7894,
         "popularity": 245.197,
         "genreIds": [
           878,
@@ -675,7 +674,7 @@
         "date": "1990-11-16",
         "year": "1990",
         "rating": 7.5,
-        "votes": 13482,
+        "votes": 13486,
         "popularity": 195.1335,
         "genreIds": [
           35,
@@ -694,7 +693,7 @@
         "date": "2026-12-02",
         "year": "2026",
         "rating": 7.9,
-        "votes": 385,
+        "votes": 393,
         "popularity": 179.6299,
         "genreIds": [
           16,
@@ -715,7 +714,7 @@
         "date": "2026-11-24",
         "year": "2026",
         "rating": 7.4,
-        "votes": 261,
+        "votes": 273,
         "popularity": 196.8853,
         "genreIds": [
           35,
@@ -723,6 +722,25 @@
           80
         ],
         "lang": "en"
+      },
+      {
+        "id": 1145110,
+        "type": "movie",
+        "title": "King",
+        "originalTitle": "किंग",
+        "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
+        "poster": "/jEE1mxDSEhTOK3E7U5jKldXAzY5.jpg",
+        "backdrop": "/tInyP783MTHruydmJMSo7mfag1U.jpg",
+        "date": "2026-12-23",
+        "year": "2026",
+        "rating": 6.6,
+        "votes": 14,
+        "popularity": 169.4161,
+        "genreIds": [
+          28,
+          53
+        ],
+        "lang": "hi"
       },
       {
         "id": 1623160,
@@ -755,7 +773,7 @@
         "date": "2026-07-15",
         "year": "2026",
         "rating": 8,
-        "votes": 6332,
+        "votes": 6334,
         "popularity": 148.6801,
         "genreIds": [
           12,
@@ -763,25 +781,6 @@
           14
         ],
         "lang": "en"
-      },
-      {
-        "id": 1145110,
-        "type": "movie",
-        "title": "King",
-        "originalTitle": "किंग",
-        "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
-        "poster": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
-        "backdrop": "/tInyP783MTHruydmJMSo7mfag1U.jpg",
-        "date": "2026-12-23",
-        "year": "2026",
-        "rating": 7,
-        "votes": 13,
-        "popularity": 169.4161,
-        "genreIds": [
-          28,
-          53
-        ],
-        "lang": "hi"
       },
       {
         "id": 693134,
@@ -794,7 +793,7 @@
         "date": "2024-02-27",
         "year": "2024",
         "rating": 8.1,
-        "votes": 9454,
+        "votes": 9457,
         "popularity": 131.3528,
         "genreIds": [
           878,
@@ -831,7 +830,7 @@
         "date": "2021-09-15",
         "year": "2021",
         "rating": 7.8,
-        "votes": 16460,
+        "votes": 16463,
         "popularity": 118.02,
         "genreIds": [
           878,
@@ -909,7 +908,7 @@
         "date": "2026-12-23",
         "year": "2026",
         "rating": 7.6,
-        "votes": 45,
+        "votes": 48,
         "popularity": 131.7209,
         "genreIds": [
           12,
@@ -930,7 +929,7 @@
         "date": "2018-04-25",
         "year": "2018",
         "rating": 8.2,
-        "votes": 33775,
+        "votes": 33776,
         "popularity": 89.2606,
         "genreIds": [
           12,
@@ -950,7 +949,7 @@
         "date": "2026-11-05",
         "year": "2026",
         "rating": 7.4,
-        "votes": 123,
+        "votes": 124,
         "popularity": 86.984,
         "genreIds": [
           28,
@@ -970,7 +969,7 @@
         "date": "2026-03-15",
         "year": "2026",
         "rating": 8.6,
-        "votes": 9445,
+        "votes": 9448,
         "popularity": 84.3358,
         "genreIds": [
           878,
@@ -992,7 +991,7 @@
         "date": "2026-06-23",
         "year": "2026",
         "rating": 8.9,
-        "votes": 566,
+        "votes": 568,
         "popularity": 36.1596,
         "genreIds": [
           16,
@@ -1096,7 +1095,7 @@
         "date": "1994-09-23",
         "year": "1994",
         "rating": 8.7,
-        "votes": 32208,
+        "votes": 32210,
         "popularity": 56.8602,
         "genreIds": [
           18,
@@ -1135,7 +1134,7 @@
         "date": "1972-03-14",
         "year": "1972",
         "rating": 8.7,
-        "votes": 24262,
+        "votes": 24266,
         "popularity": 54.0105,
         "genreIds": [
           18,
@@ -1154,7 +1153,7 @@
         "date": "2026-03-15",
         "year": "2026",
         "rating": 8.6,
-        "votes": 9445,
+        "votes": 9448,
         "popularity": 84.3358,
         "genreIds": [
           878,
@@ -1174,7 +1173,7 @@
         "date": "1957-04-10",
         "year": "1957",
         "rating": 8.6,
-        "votes": 10792,
+        "votes": 10793,
         "popularity": 26.9353,
         "genreIds": [
           18
@@ -1192,7 +1191,7 @@
         "date": "1974-12-20",
         "year": "1974",
         "rating": 8.6,
-        "votes": 14813,
+        "votes": 14815,
         "popularity": 26.8237,
         "genreIds": [
           18,
@@ -1211,7 +1210,7 @@
         "date": "1993-12-15",
         "year": "1993",
         "rating": 8.6,
-        "votes": 18388,
+        "votes": 18390,
         "popularity": 24.4975,
         "genreIds": [
           18,
@@ -1252,7 +1251,7 @@
         "date": "2008-07-16",
         "year": "2008",
         "rating": 8.5,
-        "votes": 37787,
+        "votes": 37789,
         "popularity": 51.9623,
         "genreIds": [
           28,
@@ -1272,7 +1271,7 @@
         "date": "2001-07-20",
         "year": "2001",
         "rating": 8.5,
-        "votes": 19484,
+        "votes": 19486,
         "popularity": 48.2122,
         "genreIds": [
           16,
@@ -1331,7 +1330,7 @@
         "date": "2003-12-17",
         "year": "2003",
         "rating": 8.5,
-        "votes": 28163,
+        "votes": 28164,
         "popularity": 39.0136,
         "genreIds": [
           12,
@@ -1351,7 +1350,7 @@
         "date": "1999-12-10",
         "year": "1999",
         "rating": 8.5,
-        "votes": 20368,
+        "votes": 20369,
         "popularity": 24.1617,
         "genreIds": [
           14,
@@ -1393,7 +1392,7 @@
         "date": "2026-12-16",
         "year": "2026",
         "rating": 6.6,
-        "votes": 1369,
+        "votes": 1387,
         "popularity": 1120.0965,
         "genreIds": [
           878,
@@ -1413,7 +1412,7 @@
         "date": "2026-12-15",
         "year": "2026",
         "rating": 7.4,
-        "votes": 761,
+        "votes": 768,
         "popularity": 329.9397,
         "genreIds": [
           878,
@@ -1453,7 +1452,7 @@
         "date": "2026-07-29",
         "year": "2026",
         "rating": 8.4,
-        "votes": 7889,
+        "votes": 7894,
         "popularity": 245.197,
         "genreIds": [
           878,
@@ -1473,7 +1472,7 @@
         "date": "2026-12-02",
         "year": "2026",
         "rating": 7.9,
-        "votes": 383,
+        "votes": 397,
         "popularity": 179.6299,
         "genreIds": [
           16,
@@ -1494,7 +1493,7 @@
         "date": "2026-11-24",
         "year": "2026",
         "rating": 7.4,
-        "votes": 258,
+        "votes": 278,
         "popularity": 196.8853,
         "genreIds": [
           35,
@@ -1502,6 +1501,25 @@
           80
         ],
         "lang": "en"
+      },
+      {
+        "id": 1145110,
+        "type": "movie",
+        "title": "King",
+        "originalTitle": "किंग",
+        "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
+        "poster": "/jEE1mxDSEhTOK3E7U5jKldXAzY5.jpg",
+        "backdrop": "/tInyP783MTHruydmJMSo7mfag1U.jpg",
+        "date": "2026-12-23",
+        "year": "2026",
+        "rating": 6.6,
+        "votes": 14,
+        "popularity": 169.4161,
+        "genreIds": [
+          28,
+          53
+        ],
+        "lang": "hi"
       },
       {
         "id": 1623160,
@@ -1514,7 +1532,7 @@
         "date": "2026-12-11",
         "year": "2026",
         "rating": 7.8,
-        "votes": 381,
+        "votes": 383,
         "popularity": 152.2808,
         "genreIds": [
           9648,
@@ -1524,23 +1542,25 @@
         "lang": "es"
       },
       {
-        "id": 1145110,
+        "id": 1260649,
         "type": "movie",
-        "title": "King",
-        "originalTitle": "किंग",
-        "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
-        "poster": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
-        "backdrop": "/tInyP783MTHruydmJMSo7mfag1U.jpg",
+        "title": "Jumanji: Open World",
+        "originalTitle": "Jumanji: Open World",
+        "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+        "poster": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+        "backdrop": "/a8xudyesPoFALJ7l56MY27MJivu.jpg",
         "date": "2026-12-23",
         "year": "2026",
-        "rating": 7,
-        "votes": 13,
-        "popularity": 169.4161,
+        "rating": 7.6,
+        "votes": 50,
+        "popularity": 131.7209,
         "genreIds": [
-          28,
-          53
+          12,
+          35,
+          14,
+          28
         ],
-        "lang": "hi"
+        "lang": "en"
       },
       {
         "id": 693134,
@@ -1553,7 +1573,7 @@
         "date": "2024-02-27",
         "year": "2024",
         "rating": 8.1,
-        "votes": 9454,
+        "votes": 9461,
         "popularity": 131.3528,
         "genreIds": [
           878,
@@ -1590,7 +1610,7 @@
         "date": "2021-09-15",
         "year": "2021",
         "rating": 7.8,
-        "votes": 16460,
+        "votes": 16467,
         "popularity": 118.02,
         "genreIds": [
           878,
@@ -1619,27 +1639,6 @@
         "lang": "en"
       },
       {
-        "id": 1260649,
-        "type": "movie",
-        "title": "Jumanji: Open World",
-        "originalTitle": "Jumanji: Open World",
-        "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-        "poster": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-        "backdrop": "/a8xudyesPoFALJ7l56MY27MJivu.jpg",
-        "date": "2026-12-23",
-        "year": "2026",
-        "rating": 7.6,
-        "votes": 43,
-        "popularity": 131.7209,
-        "genreIds": [
-          12,
-          35,
-          14,
-          28
-        ],
-        "lang": "en"
-      },
-      {
         "id": 656908,
         "type": "movie",
         "title": "Ramayana: Rise of a Legend",
@@ -1650,7 +1649,7 @@
         "date": "2026-11-05",
         "year": "2026",
         "rating": 7.4,
-        "votes": 123,
+        "votes": 125,
         "popularity": 86.984,
         "genreIds": [
           28,
@@ -1658,28 +1657,6 @@
           14
         ],
         "lang": "hi"
-      },
-      {
-        "id": 1117898,
-        "type": "movie",
-        "title": "The Cat in the Hat",
-        "originalTitle": "The Cat in the Hat",
-        "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
-        "poster": "/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
-        "backdrop": "/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
-        "date": "2026-10-31",
-        "year": "2026",
-        "rating": 7,
-        "votes": 85,
-        "popularity": 83.5104,
-        "genreIds": [
-          16,
-          14,
-          12,
-          10751,
-          35
-        ],
-        "lang": "en"
       },
       {
         "id": 687163,
@@ -1692,11 +1669,33 @@
         "date": "2026-03-15",
         "year": "2026",
         "rating": 8.6,
-        "votes": 9445,
+        "votes": 9451,
         "popularity": 84.3358,
         "genreIds": [
           878,
           12,
+          35
+        ],
+        "lang": "en"
+      },
+      {
+        "id": 1117898,
+        "type": "movie",
+        "title": "The Cat in the Hat",
+        "originalTitle": "The Cat in the Hat",
+        "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
+        "poster": "/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+        "backdrop": "/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
+        "date": "2026-10-31",
+        "year": "2026",
+        "rating": 7,
+        "votes": 86,
+        "popularity": 83.5104,
+        "genreIds": [
+          16,
+          14,
+          12,
+          10751,
           35
         ],
         "lang": "en"
@@ -1712,7 +1711,7 @@
         "date": "2026-10-19",
         "year": "2026",
         "rating": 7.7,
-        "votes": 1302,
+        "votes": 1310,
         "popularity": 77.819,
         "genreIds": [
           27,
@@ -1732,7 +1731,7 @@
         "date": "2026-11-06",
         "year": "2026",
         "rating": 8.1,
-        "votes": 304,
+        "votes": 307,
         "popularity": 70.5831,
         "genreIds": [
           18,
@@ -1750,8 +1749,8 @@
         "backdrop": "/hLVFiEzMDsYk6CW5kpPE1T7f4WL.jpg",
         "date": "2026-11-19",
         "year": "2026",
-        "rating": 7.3,
-        "votes": 3,
+        "rating": 8,
+        "votes": 4,
         "popularity": 65.9426,
         "genreIds": [
           27,
@@ -1771,7 +1770,7 @@
         "date": "2026-11-11",
         "year": "2026",
         "rating": 7.5,
-        "votes": 404,
+        "votes": 405,
         "popularity": 78.238,
         "genreIds": [
           14,
@@ -1792,7 +1791,7 @@
         "date": "2026-12-16",
         "year": "2026",
         "rating": 6.6,
-        "votes": 1367,
+        "votes": 1378,
         "popularity": 1120.0965,
         "genreIds": [
           878,
@@ -1812,7 +1811,7 @@
         "date": "2026-07-29",
         "year": "2026",
         "rating": 8.4,
-        "votes": 7887,
+        "votes": 7894,
         "popularity": 245.197,
         "genreIds": [
           878,
@@ -1827,12 +1826,12 @@
         "title": "King",
         "originalTitle": "किंग",
         "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
-        "poster": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+        "poster": "/jEE1mxDSEhTOK3E7U5jKldXAzY5.jpg",
         "backdrop": "/tInyP783MTHruydmJMSo7mfag1U.jpg",
         "date": "2026-12-23",
         "year": "2026",
-        "rating": 7,
-        "votes": 13,
+        "rating": 6.6,
+        "votes": 14,
         "popularity": 169.4161,
         "genreIds": [
           28,
@@ -1850,8 +1849,8 @@
         "backdrop": "/a8xudyesPoFALJ7l56MY27MJivu.jpg",
         "date": "2026-12-23",
         "year": "2026",
-        "rating": 7.5,
-        "votes": 41,
+        "rating": 7.6,
+        "votes": 48,
         "popularity": 131.7209,
         "genreIds": [
           12,
@@ -1872,7 +1871,7 @@
         "date": "2026-11-05",
         "year": "2026",
         "rating": 7.4,
-        "votes": 123,
+        "votes": 124,
         "popularity": 86.984,
         "genreIds": [
           28,
@@ -1892,7 +1891,7 @@
         "date": "2026-10-31",
         "year": "2026",
         "rating": 7,
-        "votes": 85,
+        "votes": 86,
         "popularity": 83.5104,
         "genreIds": [
           16,
@@ -1914,7 +1913,7 @@
         "date": "2026-11-06",
         "year": "2026",
         "rating": 8.1,
-        "votes": 304,
+        "votes": 306,
         "popularity": 70.5831,
         "genreIds": [
           18,
@@ -1932,8 +1931,8 @@
         "backdrop": "/hLVFiEzMDsYk6CW5kpPE1T7f4WL.jpg",
         "date": "2026-11-19",
         "year": "2026",
-        "rating": 7.3,
-        "votes": 3,
+        "rating": 8,
+        "votes": 4,
         "popularity": 65.9426,
         "genreIds": [
           27,
@@ -1953,12 +1952,30 @@
         "date": "2026-10-22",
         "year": "2026",
         "rating": 8.3,
-        "votes": 590,
+        "votes": 592,
         "popularity": 66.3961,
         "genreIds": [
           16,
           14,
           12
+        ],
+        "lang": "en"
+      },
+      {
+        "id": 1421903,
+        "type": "movie",
+        "title": "Werwulf",
+        "originalTitle": "Werwulf",
+        "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
+        "poster": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+        "backdrop": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+        "date": "2026-12-24",
+        "year": "2026",
+        "rating": 7.6,
+        "votes": 18,
+        "popularity": 60.597,
+        "genreIds": [
+          27
         ],
         "lang": "en"
       },
@@ -1973,7 +1990,7 @@
         "date": "2026-10-16",
         "year": "2026",
         "rating": 8.3,
-        "votes": 647,
+        "votes": 650,
         "popularity": 60.491,
         "genreIds": [
           99
@@ -1987,11 +2004,11 @@
         "originalTitle": "Club Kid",
         "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
         "poster": "/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
-        "backdrop": "/4gOsPyhL50VaSpmHXffquJsbYQB.jpg",
+        "backdrop": "/4qs6r9Qg1OuwUcoapD1hsEx7MPz.jpg",
         "date": "2026-11-04",
         "year": "2026",
         "rating": 7.9,
-        "votes": 144,
+        "votes": 147,
         "popularity": 56.214,
         "genreIds": [
           18,
@@ -2022,24 +2039,6 @@
         "lang": "en"
       },
       {
-        "id": 1421903,
-        "type": "movie",
-        "title": "Werwulf",
-        "originalTitle": "Werwulf",
-        "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
-        "poster": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
-        "backdrop": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
-        "date": "2026-12-24",
-        "year": "2026",
-        "rating": 7.9,
-        "votes": 15,
-        "popularity": 60.597,
-        "genreIds": [
-          27
-        ],
-        "lang": "en"
-      },
-      {
         "id": 1381273,
         "type": "movie",
         "title": "Paper Tiger",
@@ -2050,7 +2049,7 @@
         "date": "2026-11-13",
         "year": "2026",
         "rating": 7.1,
-        "votes": 202,
+        "votes": 203,
         "popularity": 40.8446,
         "genreIds": [
           80,
@@ -2070,7 +2069,7 @@
         "date": "2026-09-25",
         "year": "2026",
         "rating": 7.8,
-        "votes": 430,
+        "votes": 433,
         "popularity": 40.3788,
         "genreIds": [
           18,
@@ -2089,7 +2088,7 @@
         "date": "2026-08-20",
         "year": "2026",
         "rating": 8.1,
-        "votes": 1777,
+        "votes": 1779,
         "popularity": 40.0896,
         "genreIds": [
           35,
@@ -2130,7 +2129,7 @@
         "date": "2026-09-07",
         "year": "2026",
         "rating": 8,
-        "votes": 1005,
+        "votes": 1004,
         "popularity": 33.449,
         "genreIds": [
           28,
@@ -2150,7 +2149,7 @@
         "date": "2026-11-21",
         "year": "2026",
         "rating": 7,
-        "votes": 181,
+        "votes": 183,
         "popularity": 34.0723,
         "genreIds": [
           35,
@@ -2198,6 +2197,25 @@
         "lang": "tr"
       },
       {
+        "id": 224377,
+        "type": "tv",
+        "title": "Harry Potter",
+        "originalTitle": "Harry Potter",
+        "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
+        "poster": "/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
+        "backdrop": "/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
+        "date": "2026-12-25",
+        "year": "2026",
+        "rating": 7.2,
+        "votes": 173,
+        "popularity": 519.2916,
+        "genreIds": [
+          10765,
+          10759
+        ],
+        "lang": "en"
+      },
+      {
         "id": 33238,
         "type": "tv",
         "title": "Running Man",
@@ -2233,25 +2251,6 @@
           10763
         ],
         "lang": "de"
-      },
-      {
-        "id": 224377,
-        "type": "tv",
-        "title": "Harry Potter",
-        "originalTitle": "Harry Potter",
-        "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
-        "poster": "/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
-        "backdrop": "/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
-        "date": "2026-12-25",
-        "year": "2026",
-        "rating": 7.3,
-        "votes": 154,
-        "popularity": 519.2916,
-        "genreIds": [
-          10765,
-          10759
-        ],
-        "lang": "en"
       },
       {
         "id": 11890,
@@ -2291,24 +2290,24 @@
         "lang": "en"
       },
       {
-        "id": 72879,
+        "id": 2734,
         "type": "tv",
-        "title": "Tomorrow Is Ours",
-        "originalTitle": "Demain nous appartient",
-        "overview": "The story revolves around the people of Sète, France. Their lives are punctuated by family rivalries, romance and scenes from daily life, but also by plots involving police investigations, secrets and betrayals.",
-        "poster": "/n6LIjlzlTFbowOik0EghVJUTysA.jpg",
-        "backdrop": "/c6nAwZgiMobI3HrmZR78wpIjSnr.jpg",
-        "date": "2017-07-17",
-        "year": "2017",
-        "rating": 6.1,
-        "votes": 79,
-        "popularity": 273.8494,
+        "title": "Law & Order: Special Victims Unit",
+        "originalTitle": "Law & Order: Special Victims Unit",
+        "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
+        "poster": "/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
+        "backdrop": "/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
+        "date": "1999-09-20",
+        "year": "1999",
+        "rating": 8,
+        "votes": 4456,
+        "popularity": 288.6742,
         "genreIds": [
           80,
           18,
-          10766
+          9648
         ],
-        "lang": "fr"
+        "lang": "en"
       },
       {
         "id": 65733,
@@ -2334,59 +2333,42 @@
         "lang": "ja"
       },
       {
-        "id": 50821,
+        "id": 72879,
         "type": "tv",
-        "title": "Among Friends",
-        "originalTitle": "Barátok közt",
-        "overview": "Miklós introduces viewers into the world of Money and Charm.",
-        "poster": "/mT6VFzwGPddwGjWGxzNOy4JVL8.jpg",
-        "backdrop": "/hHMWfDlqKisD5zVcZfz3KEw5U3v.jpg",
-        "date": "1998-10-26",
-        "year": "1998",
-        "rating": 3.8,
-        "votes": 21,
-        "popularity": 228.1869,
-        "genreIds": [
-          18,
-          10751
-        ],
-        "lang": "hu"
-      },
-      {
-        "id": 2734,
-        "type": "tv",
-        "title": "Law & Order: Special Victims Unit",
-        "originalTitle": "Law & Order: Special Victims Unit",
-        "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
-        "poster": "/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
-        "backdrop": "/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
-        "date": "1999-09-20",
-        "year": "1999",
-        "rating": 8,
-        "votes": 4455,
-        "popularity": 288.6742,
+        "title": "Tomorrow Is Ours",
+        "originalTitle": "Demain nous appartient",
+        "overview": "The story revolves around the people of Sète, France. Their lives are punctuated by family rivalries, romance and scenes from daily life, but also by plots involving police investigations, secrets and betrayals.",
+        "poster": "/n6LIjlzlTFbowOik0EghVJUTysA.jpg",
+        "backdrop": "/c6nAwZgiMobI3HrmZR78wpIjSnr.jpg",
+        "date": "2017-07-17",
+        "year": "2017",
+        "rating": 6.1,
+        "votes": 79,
+        "popularity": 273.8494,
         "genreIds": [
           80,
           18,
-          9648
+          10766
         ],
-        "lang": "en"
+        "lang": "fr"
       },
       {
-        "id": 2261,
+        "id": 1399,
         "type": "tv",
-        "title": "The Tonight Show Starring Johnny Carson",
-        "originalTitle": "The Tonight Show Starring Johnny Carson",
-        "overview": "The Tonight Show Starring Johnny Carson is a talk show hosted by Johnny Carson under The Tonight Show franchise from 1962 to 1992. It originally aired during late-night. For its first ten years, Carson's Tonight Show was based in New York City with occasional trips to Burbank, California; in May 1972, the show moved permanently to Burbank, California. In 2002, The Tonight Show Starring Johnny Carson was ranked #12 on TV Guide's 50 Greatest TV Shows of All Time.",
-        "poster": "/uSvET5YUvHNDIeoCpErrbSmasFb.jpg",
-        "backdrop": "/qFfWFwfaEHzDLWLuttWiYq7Poy2.jpg",
-        "date": "1962-10-01",
-        "year": "1962",
-        "rating": 7.4,
-        "votes": 106,
-        "popularity": 220.0974,
+        "title": "Game of Thrones",
+        "originalTitle": "Game of Thrones",
+        "overview": "Seven noble families fight for control of the mythical land of Westeros. Friction between the houses leads to full-scale war. All while a very ancient evil awakens in the farthest north. Amidst the war, a neglected military order of misfits, the Night's Watch, is all that stands between the realms of men and icy horrors beyond.",
+        "poster": "/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg",
+        "backdrop": "/zZqpAXxVSBtxV9qPBcscfXBcL2w.jpg",
+        "date": "2011-04-17",
+        "year": "2011",
+        "rating": 8.5,
+        "votes": 28428,
+        "popularity": 271.8591,
         "genreIds": [
-          10767
+          10765,
+          18,
+          10759
         ],
         "lang": "en"
       },
@@ -2410,44 +2392,43 @@
         "lang": "de"
       },
       {
-        "id": 1399,
+        "id": 2661,
         "type": "tv",
-        "title": "Game of Thrones",
-        "originalTitle": "Game of Thrones",
-        "overview": "Seven noble families fight for control of the mythical land of Westeros. Friction between the houses leads to full-scale war. All while a very ancient evil awakens in the farthest north. Amidst the war, a neglected military order of misfits, the Night's Watch, is all that stands between the realms of men and icy horrors beyond.",
-        "poster": "/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg",
-        "backdrop": "/zZqpAXxVSBtxV9qPBcscfXBcL2w.jpg",
-        "date": "2011-04-17",
-        "year": "2011",
-        "rating": 8.5,
-        "votes": 28425,
-        "popularity": 271.8591,
+        "title": "Kamen Rider",
+        "originalTitle": "仮面ライダー",
+        "overview": "Takeshi Hongo is a promising young man with a passion for motorcycle racing. However, his dreams are suddenly ruined when he gets kidnapped by Shocker, the evil secret organization planning to dominate the world. After being remodeled into a cyborg, Takeshi escapes and swears to protect the world from the inhuman monsters.",
+        "poster": "/lv3OlrXyTNg4Dz0JrtopOmMziNs.jpg",
+        "backdrop": "/usLRh1bcbL0Q9X8zf6rL4OV1qrA.jpg",
+        "date": "1971-04-03",
+        "year": "1971",
+        "rating": 6.4,
+        "votes": 113,
+        "popularity": 241.3924,
         "genreIds": [
+          10759,
           10765,
-          18,
-          10759
-        ],
-        "lang": "en"
-      },
-      {
-        "id": 14424,
-        "type": "tv",
-        "title": "Young Hearts",
-        "originalTitle": "Malhação",
-        "overview": "Malhação is a Brazilian television series for the teenage audience. The soap started in 1995, and was set in a fictional Gym Club called Malhação on Barra da Tijuca, Rio de Janeiro. Through the years the location varied slightly. Although the name of the soap remains the same, it is now set in the Múltipla Escolha High School.",
-        "poster": "/bF24r2FxsjzgkJcrbBU8RC9JVoU.jpg",
-        "backdrop": "/7Vpk75SxS86Ai7o2iilJUz5rx4x.jpg",
-        "date": "1995-04-24",
-        "year": "1995",
-        "rating": 6.3,
-        "votes": 43,
-        "popularity": 207.7543,
-        "genreIds": [
-          10766,
-          35,
           18
         ],
-        "lang": "pt"
+        "lang": "ja"
+      },
+      {
+        "id": 549,
+        "type": "tv",
+        "title": "Law & Order",
+        "originalTitle": "Law & Order",
+        "overview": "In cases ripped from the headlines, police investigate serious and often deadly crimes, weighing the evidence and questioning the suspects until someone is taken into custody. The district attorney's office then builds a case to convict the perpetrator by proving the person guilty beyond a reasonable doubt. Working together, these expert teams navigate all sides of the complex criminal justice system to make New York a safer place.",
+        "poster": "/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
+        "backdrop": "/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg",
+        "date": "1990-09-13",
+        "year": "1990",
+        "rating": 7.3,
+        "votes": 754,
+        "popularity": 237.4628,
+        "genreIds": [
+          80,
+          18
+        ],
+        "lang": "en"
       },
       {
         "id": 59941,
@@ -2469,6 +2450,25 @@
         "lang": "en"
       },
       {
+        "id": 50821,
+        "type": "tv",
+        "title": "Among Friends",
+        "originalTitle": "Barátok közt",
+        "overview": "Miklós introduces viewers into the world of Money and Charm.",
+        "poster": "/mT6VFzwGPddwGjWGxzNOy4JVL8.jpg",
+        "backdrop": "/hHMWfDlqKisD5zVcZfz3KEw5U3v.jpg",
+        "date": "1998-10-26",
+        "year": "1998",
+        "rating": 3.8,
+        "votes": 21,
+        "popularity": 228.1869,
+        "genreIds": [
+          18,
+          10751
+        ],
+        "lang": "hu"
+      },
+      {
         "id": 456,
         "type": "tv",
         "title": "The Simpsons",
@@ -2479,7 +2479,7 @@
         "date": "1989-12-17",
         "year": "1989",
         "rating": 8,
-        "votes": 11282,
+        "votes": 11283,
         "popularity": 228.0895,
         "genreIds": [
           16,
@@ -2488,40 +2488,39 @@
         "lang": "en"
       },
       {
-        "id": 2224,
+        "id": 57775,
         "type": "tv",
-        "title": "The Daily Show",
-        "originalTitle": "The Daily Show",
-        "overview": "The World's Fakest News Team tackle the biggest stories in news, politics and pop culture.",
-        "poster": "/ixcfyK7it6FjRM36Te4OdblAq4X.jpg",
-        "backdrop": "/qLMfcvdCcCGD2BNLH8b6ZCBuO7D.jpg",
-        "date": "1996-07-22",
-        "year": "1996",
-        "rating": 6.4,
-        "votes": 694,
-        "popularity": 213.9318,
+        "title": "Chibi Maruko-chan",
+        "originalTitle": "ちびまる子ちゃん",
+        "overview": "Meet Maruko, a sweet schoolgirl with a hefty dose of curiosity (and occasional laziness!). She sails through life in a cozy town alongside her loving parents, grandparents, and sister. Maruko has a band of loyal friends, including her closest pal, Tama-chan, but her playful and doting grandpa is at the heart of it all. Life is never dull in this charming series.",
+        "poster": "/bfn54AAMuh47IFqeoco0jgeVH1a.jpg",
+        "backdrop": "/vuajwjep1FxphPhMEWKv4bfrCnf.jpg",
+        "date": "1990-01-07",
+        "year": "1990",
+        "rating": 7.7,
+        "votes": 28,
+        "popularity": 220.2303,
         "genreIds": [
-          10763,
+          16,
           35
         ],
-        "lang": "en"
+        "lang": "ja"
       },
       {
-        "id": 498,
+        "id": 2261,
         "type": "tv",
-        "title": "Late Show with David Letterman",
-        "originalTitle": "Late Show with David Letterman",
-        "overview": "David Letterman uses mature humor to appeal to his audience in this weeknight series, which gets its music from a house band led by Paul Shaffer. Among the show's most-famous segments are the Top Ten List and Stupid Pet Tricks, the latter of which subsequently led to an additional recurring segment called Stupid Human Tricks.",
-        "poster": "/fTBC5EpsgKmli9VQcJMtqQ08Qj4.jpg",
-        "backdrop": "/7jEnft2CLNbILWAiBRIBrXNN7Qh.jpg",
-        "date": "1993-08-30",
-        "year": "1993",
-        "rating": 6.4,
-        "votes": 180,
-        "popularity": 203.3148,
+        "title": "The Tonight Show Starring Johnny Carson",
+        "originalTitle": "The Tonight Show Starring Johnny Carson",
+        "overview": "The Tonight Show Starring Johnny Carson is a talk show hosted by Johnny Carson under The Tonight Show franchise from 1962 to 1992. It originally aired during late-night. For its first ten years, Carson's Tonight Show was based in New York City with occasional trips to Burbank, California; in May 1972, the show moved permanently to Burbank, California. In 2002, The Tonight Show Starring Johnny Carson was ranked #12 on TV Guide's 50 Greatest TV Shows of All Time.",
+        "poster": "/uSvET5YUvHNDIeoCpErrbSmasFb.jpg",
+        "backdrop": "/qFfWFwfaEHzDLWLuttWiYq7Poy2.jpg",
+        "date": "1962-10-01",
+        "year": "1962",
+        "rating": 7.4,
+        "votes": 106,
+        "popularity": 220.0974,
         "genreIds": [
-          10767,
-          35
+          10767
         ],
         "lang": "en"
       },
@@ -2547,22 +2546,23 @@
         "lang": "en"
       },
       {
-        "id": 206559,
+        "id": 2224,
         "type": "tv",
-        "title": "Binnelanders",
-        "originalTitle": "Binnelanders",
-        "overview": "A South African Afrikaans soap opera. It is set in and around the fictional private hospital, Binneland Kliniek, in Pretoria, and the storyline follows the trials, trauma and tribulations of the staff and patients of the hospital.",
-        "poster": "/3bzECfllho8PphdYujLUIuhncJD.jpg",
-        "backdrop": "/s1dTt4M31q2HwD5Fkl1tf5tQzJg.jpg",
-        "date": "2005-10-13",
-        "year": "2005",
-        "rating": 5.5,
-        "votes": 117,
-        "popularity": 190.0753,
+        "title": "The Daily Show",
+        "originalTitle": "The Daily Show",
+        "overview": "The World's Fakest News Team tackle the biggest stories in news, politics and pop culture.",
+        "poster": "/ixcfyK7it6FjRM36Te4OdblAq4X.jpg",
+        "backdrop": "/qLMfcvdCcCGD2BNLH8b6ZCBuO7D.jpg",
+        "date": "1996-07-22",
+        "year": "1996",
+        "rating": 6.4,
+        "votes": 694,
+        "popularity": 213.9318,
         "genreIds": [
-          10766
+          10763,
+          35
         ],
-        "lang": "af"
+        "lang": "en"
       }
     ],
     "topTv": [
@@ -2597,7 +2597,7 @@
         "date": "2026-06-05",
         "year": "2026",
         "rating": 9.3,
-        "votes": 1055,
+        "votes": 1056,
         "popularity": 42.9793,
         "genreIds": [
           10759,
@@ -2636,7 +2636,7 @@
         "date": "2008-01-20",
         "year": "2008",
         "rating": 9,
-        "votes": 19407,
+        "votes": 19408,
         "popularity": 128.6267,
         "genreIds": [
           18,
@@ -2753,7 +2753,7 @@
         "date": "2023-09-29",
         "year": "2023",
         "rating": 8.8,
-        "votes": 1065,
+        "votes": 1066,
         "popularity": 79.9848,
         "genreIds": [
           16,
@@ -3759,7 +3759,7 @@
         "date": "2001-07-20",
         "year": "2001",
         "rating": 8.5,
-        "votes": 19484,
+        "votes": 19487,
         "popularity": 48.2122,
         "genreIds": [
           16,
@@ -3780,32 +3780,12 @@
         "date": "2016-07-01",
         "year": "2016",
         "rating": 8.5,
-        "votes": 13349,
+        "votes": 13351,
         "popularity": 30.2335,
         "genreIds": [
           16,
           10749,
           18
-        ],
-        "lang": "ja"
-      },
-      {
-        "id": 4935,
-        "type": "movie",
-        "title": "Howl's Moving Castle",
-        "originalTitle": "ハウルの動く城",
-        "overview": "Sophie, a young milliner, is turned into an elderly woman by a witch who enters her shop and curses her. She encounters a wizard named Howl and gets caught up in his resistance to fighting for the king.",
-        "poster": "/13kOl2v0nD2OLbVSHnHk8GUFEhO.jpg",
-        "backdrop": "/nv5wwZou159v5OC61i4ElR7OqyY.jpg",
-        "date": "2004-09-09",
-        "year": "2004",
-        "rating": 8.4,
-        "votes": 11837,
-        "popularity": 25.8073,
-        "genreIds": [
-          14,
-          16,
-          12
         ],
         "lang": "ja"
       },
@@ -3832,22 +3812,22 @@
         "lang": "ja"
       },
       {
-        "id": 128,
+        "id": 4935,
         "type": "movie",
-        "title": "Princess Mononoke",
-        "originalTitle": "もののけ姫",
-        "overview": "Ashitaka, a prince of the disappearing Emishi people, is cursed by a demonized boar god and must journey to the west to find a cure. Along the way, he encounters San, a young human woman fighting to protect the forest, and Lady Eboshi, who is trying to destroy it. Ashitaka must find a way to bring balance to this conflict.",
-        "poster": "/cMYCDADoLKLbB83g4WnJegaZimC.jpg",
-        "backdrop": "/gl0jzn4BupSbL2qMVeqrjKkF9Js.jpg",
-        "date": "1997-07-12",
-        "year": "1997",
-        "rating": 8.3,
-        "votes": 9610,
-        "popularity": 23.1554,
+        "title": "Howl's Moving Castle",
+        "originalTitle": "ハウルの動く城",
+        "overview": "Sophie, a young milliner, is turned into an elderly woman by a witch who enters her shop and curses her. She encounters a wizard named Howl and gets caught up in his resistance to fighting for the king.",
+        "poster": "/13kOl2v0nD2OLbVSHnHk8GUFEhO.jpg",
+        "backdrop": "/nv5wwZou159v5OC61i4ElR7OqyY.jpg",
+        "date": "2004-09-09",
+        "year": "2004",
+        "rating": 8.4,
+        "votes": 11839,
+        "popularity": 25.8073,
         "genreIds": [
-          12,
           14,
-          16
+          16,
+          12
         ],
         "lang": "ja"
       },
@@ -3873,6 +3853,26 @@
         "lang": "ja"
       },
       {
+        "id": 128,
+        "type": "movie",
+        "title": "Princess Mononoke",
+        "originalTitle": "もののけ姫",
+        "overview": "Ashitaka, a prince of the disappearing Emishi people, is cursed by a demonized boar god and must journey to the west to find a cure. Along the way, he encounters San, a young human woman fighting to protect the forest, and Lady Eboshi, who is trying to destroy it. Ashitaka must find a way to bring balance to this conflict.",
+        "poster": "/cMYCDADoLKLbB83g4WnJegaZimC.jpg",
+        "backdrop": "/gl0jzn4BupSbL2qMVeqrjKkF9Js.jpg",
+        "date": "1997-07-12",
+        "year": "1997",
+        "rating": 8.3,
+        "votes": 9613,
+        "popularity": 23.1554,
+        "genreIds": [
+          12,
+          14,
+          16
+        ],
+        "lang": "ja"
+      },
+      {
         "id": 8392,
         "type": "movie",
         "title": "My Neighbor Totoro",
@@ -3883,7 +3883,7 @@
         "date": "1988-04-16",
         "year": "1988",
         "rating": 8.1,
-        "votes": 9396,
+        "votes": 9399,
         "popularity": 20.1621,
         "genreIds": [
           14,
@@ -3903,12 +3903,33 @@
         "date": "1984-03-11",
         "year": "1984",
         "rating": 7.9,
-        "votes": 4335,
+        "votes": 4337,
         "popularity": 18.5443,
         "genreIds": [
           12,
           16,
           14
+        ],
+        "lang": "ja"
+      },
+      {
+        "id": 1313587,
+        "type": "movie",
+        "title": "GROTESQQQUE",
+        "originalTitle": "GROTESQQQUE -グロテスク-",
+        "overview": "An alien and a civil servant search for friends, girls clash in a wild battle royal and a vampire roams a dead world in this three-part anime anthology.",
+        "poster": "/tLiCExCaevA5t2mXwsW6qUfimVE.jpg",
+        "backdrop": "/U7fU0Q0drwnBPzQwFHnQ8E0X0B.jpg",
+        "date": "2026-11-06",
+        "year": "2026",
+        "rating": 8,
+        "votes": 5,
+        "popularity": 18.0309,
+        "genreIds": [
+          16,
+          878,
+          28,
+          18
         ],
         "lang": "ja"
       },
@@ -3923,33 +3944,12 @@
         "date": "2003-12-05",
         "year": "2003",
         "rating": 7.9,
-        "votes": 1642,
+        "votes": 1643,
         "popularity": 17.0606,
         "genreIds": [
           16,
           18,
           35
-        ],
-        "lang": "ja"
-      },
-      {
-        "id": 1821122,
-        "type": "movie",
-        "title": "SPY x FAMILY The Movie 2",
-        "originalTitle": "SPY×FAMILY THE MOVIE 2",
-        "overview": "When girls from two nations meet, the story begins to sing.",
-        "poster": "/iJLuZwHz3CC9aYoynlLM4MgkDcY.jpg",
-        "backdrop": "/3N1tzeNrWdpotRtUkY4brPisA2h.jpg",
-        "date": "",
-        "year": null,
-        "rating": null,
-        "votes": 0,
-        "popularity": 13.3739,
-        "genreIds": [
-          16,
-          35,
-          12,
-          28
         ],
         "lang": "ja"
       },
@@ -3964,7 +3964,7 @@
         "date": "1989-07-29",
         "year": "1989",
         "rating": 7.8,
-        "votes": 4918,
+        "votes": 4919,
         "popularity": 15.8347,
         "genreIds": [
           16,
@@ -3984,12 +3984,55 @@
         "date": "2016-09-17",
         "year": "2016",
         "rating": 8.4,
-        "votes": 4860,
+        "votes": 4861,
         "popularity": 14.8143,
         "genreIds": [
           16,
           18,
           10749
+        ],
+        "lang": "ja"
+      },
+      {
+        "id": 149,
+        "type": "movie",
+        "title": "Akira",
+        "originalTitle": "AKIRA",
+        "overview": "A secret military project endangers Neo-Tokyo when it turns a biker gang member into a rampaging psychic psychopath that only two teenagers and a group of psychics can stop.",
+        "poster": "/neZ0ykEsPqxamsX6o5QNUFILQrz.jpg",
+        "backdrop": "/fK40VGYIm7hmKrLJ26fgPQU0qRG.jpg",
+        "date": "1988-07-16",
+        "year": "1988",
+        "rating": 7.9,
+        "votes": 5219,
+        "popularity": 14.5668,
+        "genreIds": [
+          16,
+          878,
+          28
+        ],
+        "lang": "ja"
+      },
+      {
+        "id": 18491,
+        "type": "movie",
+        "title": "Neon Genesis Evangelion: The End of Evangelion",
+        "originalTitle": "新世紀エヴァンゲリオン劇場版 Air／まごころを、君に",
+        "overview": "SEELE orders an all-out attack on NERV, aiming to destroy the Evas before Gendo can advance his own plans for the Human Instrumentality Project. Shinji is pushed to the limits of his sanity as he is forced to decide the fate of humanity.",
+        "poster": "/j6G24dqI4WgUtChhWjfnI4lnmiK.jpg",
+        "backdrop": "/AfyuI3glMCBDFmNPj9PY6DwbgGp.jpg",
+        "date": "1997-07-19",
+        "year": "1997",
+        "rating": 8.3,
+        "votes": 2051,
+        "popularity": 13.9312,
+        "genreIds": [
+          16,
+          878,
+          18,
+          14,
+          28,
+          27
         ],
         "lang": "ja"
       },
@@ -4025,11 +4068,75 @@
         "date": "1998-02-28",
         "year": "1998",
         "rating": 8.3,
-        "votes": 3513,
+        "votes": 3514,
         "popularity": 13.6392,
         "genreIds": [
           16,
           53
+        ],
+        "lang": "ja"
+      },
+      {
+        "id": 1821122,
+        "type": "movie",
+        "title": "SPY x FAMILY The Movie 2",
+        "originalTitle": "SPY×FAMILY THE MOVIE 2",
+        "overview": "When girls from two nations meet, the story begins to sing.",
+        "poster": "/iJLuZwHz3CC9aYoynlLM4MgkDcY.jpg",
+        "backdrop": "/3N1tzeNrWdpotRtUkY4brPisA2h.jpg",
+        "date": "",
+        "year": null,
+        "rating": null,
+        "votes": 0,
+        "popularity": 13.3739,
+        "genreIds": [
+          16,
+          35,
+          12,
+          28
+        ],
+        "lang": "ja"
+      },
+      {
+        "id": 10515,
+        "type": "movie",
+        "title": "Castle in the Sky",
+        "originalTitle": "天空の城ラピュタ",
+        "overview": "A young boy and a girl with a magic crystal must race against pirates and foreign agents in a search for a legendary floating castle.",
+        "poster": "/41XxSsJc5OrulP0m7TrrUeO2hoz.jpg",
+        "backdrop": "/3cyjYtLWCBE1uvWINHFsFnE8LUK.jpg",
+        "date": "1986-08-02",
+        "year": "1986",
+        "rating": 8,
+        "votes": 4955,
+        "popularity": 12.6176,
+        "genreIds": [
+          12,
+          14,
+          16,
+          28,
+          10751
+        ],
+        "lang": "ja"
+      },
+      {
+        "id": 568160,
+        "type": "movie",
+        "title": "Weathering with You",
+        "originalTitle": "天気の子",
+        "overview": "The summer of his high school freshman year, Hodaka runs away from his remote island home to Tokyo, and quickly finds himself pushed to his financial and personal limits. The weather is unusually gloomy and rainy every day, as if taking its cue from his life. After many days of solitude, he finally finds work as a freelance writer for a mysterious occult magazine. Then, one day, Hodaka meets Hina on a busy street corner. This bright and strong-willed girl possesses a strange and wonderful ability: the power to stop the rain and clear the sky.",
+        "poster": "/qgrk7r1fV4IjuoeiGS5HOhXNdLJ.jpg",
+        "backdrop": "/jFK8BOPL6ZeWyjMVWX8ajsTTinp.jpg",
+        "date": "2019-07-19",
+        "year": "2019",
+        "rating": 8,
+        "votes": 2807,
+        "popularity": 12.526,
+        "genreIds": [
+          16,
+          18,
+          14,
+          10749
         ],
         "lang": "ja"
       },
@@ -4052,110 +4159,6 @@
           35,
           10751,
           14
-        ],
-        "lang": "ja"
-      },
-      {
-        "id": 149,
-        "type": "movie",
-        "title": "Akira",
-        "originalTitle": "AKIRA",
-        "overview": "A secret military project endangers Neo-Tokyo when it turns a biker gang member into a rampaging psychic psychopath that only two teenagers and a group of psychics can stop.",
-        "poster": "/neZ0ykEsPqxamsX6o5QNUFILQrz.jpg",
-        "backdrop": "/fK40VGYIm7hmKrLJ26fgPQU0qRG.jpg",
-        "date": "1988-07-16",
-        "year": "1988",
-        "rating": 7.9,
-        "votes": 5217,
-        "popularity": 14.5668,
-        "genreIds": [
-          16,
-          878,
-          28
-        ],
-        "lang": "ja"
-      },
-      {
-        "id": 18491,
-        "type": "movie",
-        "title": "Neon Genesis Evangelion: The End of Evangelion",
-        "originalTitle": "新世紀エヴァンゲリオン劇場版 Air／まごころを、君に",
-        "overview": "SEELE orders an all-out attack on NERV, aiming to destroy the Evas before Gendo can advance his own plans for the Human Instrumentality Project. Shinji is pushed to the limits of his sanity as he is forced to decide the fate of humanity.",
-        "poster": "/j6G24dqI4WgUtChhWjfnI4lnmiK.jpg",
-        "backdrop": "/AfyuI3glMCBDFmNPj9PY6DwbgGp.jpg",
-        "date": "1997-07-19",
-        "year": "1997",
-        "rating": 8.3,
-        "votes": 2050,
-        "popularity": 13.9312,
-        "genreIds": [
-          16,
-          878,
-          18,
-          14,
-          28,
-          27
-        ],
-        "lang": "ja"
-      },
-      {
-        "id": 12429,
-        "type": "movie",
-        "title": "Ponyo",
-        "originalTitle": "崖の上のポニョ",
-        "overview": "When Sosuke, a young boy who lives on a clifftop overlooking the sea, rescues a stranded goldfish named Ponyo, he discovers more than he bargained for. Ponyo is a curious, energetic young creature who yearns to be human, but even as she causes chaos around the house, her father, a powerful sorcerer, schemes to return Ponyo to the sea.",
-        "poster": "/yp8vEZflGynlEylxEesbYasc06i.jpg",
-        "backdrop": "/1QmEcK0w2Ub4Hm094fHbZT8vA7o.jpg",
-        "date": "2008-07-19",
-        "year": "2008",
-        "rating": 7.8,
-        "votes": 5147,
-        "popularity": 11.9,
-        "genreIds": [
-          16,
-          14,
-          10751
-        ],
-        "lang": "ja"
-      },
-      {
-        "id": 1545621,
-        "type": "movie",
-        "title": "Detective Conan: Fallen Angel of the Highway",
-        "originalTitle": "名探偵コナン ハイウェイの堕天使",
-        "overview": "When a string of deadly highway incidents begin, Conan Edogawa's investigations point towards an orchestrated plot rather than mere accidents. As he uncovers a conspiracy involving hidden identities and advanced technology, the case escalates into a high-speed race against time to stop a calculating mastermind before more lives are lost.",
-        "poster": "/vvOk7a7k7Sp6UdHcqV4baRlK6CC.jpg",
-        "backdrop": "/zT5S4GNs8Eu2gIkGORoN6yC1uE2.jpg",
-        "date": "2026-04-10",
-        "year": "2026",
-        "rating": 6.8,
-        "votes": 32,
-        "popularity": 11.4201,
-        "genreIds": [
-          28,
-          16,
-          9648,
-          80
-        ],
-        "lang": "ja"
-      },
-      {
-        "id": 508883,
-        "type": "movie",
-        "title": "The Boy and the Heron",
-        "originalTitle": "君たちはどう生きるか",
-        "overview": "While the Second World War rages, the teenage Mahito, haunted by his mother's tragic death, is relocated from Tokyo to the serene rural home of his new stepmother Natsuko, a woman who bears a striking resemblance to the boy's mother.  As he tries to adjust, this strange new world grows even stranger following the appearance of a persistent gray heron, who perplexes and bedevils Mahito, dubbing him the \"long-awaited one.\"",
-        "poster": "/4GKye5dR4uJyYbcyTveSue1gATD.jpg",
-        "backdrop": "/75nSb1fbWooipwcSU5bUttiOriI.jpg",
-        "date": "2023-07-14",
-        "year": "2023",
-        "rating": 7.4,
-        "votes": 2976,
-        "popularity": 11.9678,
-        "genreIds": [
-          16,
-          14,
-          18
         ],
         "lang": "ja"
       }
