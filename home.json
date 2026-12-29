@@ -3,27 +3,6 @@
   "data": {
     "spotlight": [
       {
-        "id": 1003596,
-        "type": "movie",
-        "title": "Avengers: Doomsday",
-        "originalTitle": "Avengers: Doomsday",
-        "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-        "poster": "/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
-        "backdrop": "/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
-        "date": "2026-12-16",
-        "year": "2026",
-        "rating": 6.5,
-        "votes": 1617,
-        "popularity": 942.7313,
-        "genreIds": [
-          878,
-          28,
-          12
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1003596?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
         "id": 224377,
         "type": "tv",
         "title": "Harry Potter",
@@ -34,7 +13,7 @@
         "date": "2026-12-25",
         "year": "2026",
         "rating": 7.9,
-        "votes": 368,
+        "votes": 374,
         "popularity": 666.3437,
         "genreIds": [
           10765,
@@ -42,6 +21,27 @@
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/tv/224377?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 1003596,
+        "type": "movie",
+        "title": "Avengers: Doomsday",
+        "originalTitle": "Avengers: Doomsday",
+        "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+        "poster": "/hMotqODyfCeyKCgZSrjAskZ10zt.jpg",
+        "backdrop": "/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
+        "date": "2026-12-16",
+        "year": "2026",
+        "rating": 6.5,
+        "votes": 1641,
+        "popularity": 942.7313,
+        "genreIds": [
+          878,
+          28,
+          12
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/1003596?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 1170608,
@@ -54,7 +54,7 @@
         "date": "2026-12-15",
         "year": "2026",
         "rating": 7.4,
-        "votes": 962,
+        "votes": 991,
         "popularity": 305.3892,
         "genreIds": [
           878,
@@ -75,7 +75,7 @@
         "date": "2026-11-18",
         "year": "2026",
         "rating": 7.6,
-        "votes": 893,
+        "votes": 914,
         "popularity": 226.8212,
         "genreIds": [
           878,
@@ -96,7 +96,7 @@
         "date": "2026-09-28",
         "year": "2026",
         "rating": 7.4,
-        "votes": 641,
+        "votes": 650,
         "popularity": 118.483,
         "genreIds": [
           35,
@@ -116,7 +116,7 @@
         "date": "2026-11-11",
         "year": "2026",
         "rating": 7.5,
-        "votes": 450,
+        "votes": 458,
         "popularity": 166.9741,
         "genreIds": [
           14,
@@ -124,27 +124,6 @@
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/movie/1567605?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 969681,
-        "type": "movie",
-        "title": "Spider-Man: Brand New Day",
-        "originalTitle": "Spider-Man: Brand New Day",
-        "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
-        "poster": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-        "backdrop": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-        "date": "2026-07-29",
-        "year": "2026",
-        "rating": 8.4,
-        "votes": 7967,
-        "popularity": 245.411,
-        "genreIds": [
-          878,
-          28,
-          12
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/969681?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 1457866,
@@ -157,7 +136,7 @@
         "date": "2026-11-24",
         "year": "2026",
         "rating": 7.3,
-        "votes": 483,
+        "votes": 493,
         "popularity": 236.8864,
         "genreIds": [
           35,
@@ -165,6 +144,27 @@
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/movie/1457866?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 969681,
+        "type": "movie",
+        "title": "Spider-Man: Brand New Day",
+        "originalTitle": "Spider-Man: Brand New Day",
+        "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+        "poster": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+        "backdrop": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+        "date": "2026-07-29",
+        "year": "2026",
+        "rating": 8.4,
+        "votes": 7970,
+        "popularity": 245.411,
+        "genreIds": [
+          878,
+          28,
+          12
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/969681?accent=7c5cff&dub=Hindi&quality=1080"
       }
     ],
     "trending": [
@@ -179,7 +179,7 @@
         "date": "2026-11-18",
         "year": "2026",
         "rating": 7.6,
-        "votes": 893,
+        "votes": 914,
         "popularity": 226.8212,
         "genreIds": [
           878,
@@ -188,6 +188,27 @@
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/movie/1300968?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 1003596,
+        "type": "movie",
+        "title": "Avengers: Doomsday",
+        "originalTitle": "Avengers: Doomsday",
+        "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+        "poster": "/hMotqODyfCeyKCgZSrjAskZ10zt.jpg",
+        "backdrop": "/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
+        "date": "2026-12-16",
+        "year": "2026",
+        "rating": 6.5,
+        "votes": 1639,
+        "popularity": 942.7313,
+        "genreIds": [
+          878,
+          28,
+          12
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/1003596?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 1248832,
@@ -200,7 +221,7 @@
         "date": "2026-09-28",
         "year": "2026",
         "rating": 7.4,
-        "votes": 641,
+        "votes": 650,
         "popularity": 118.483,
         "genreIds": [
           35,
@@ -208,27 +229,6 @@
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/movie/1248832?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 1003596,
-        "type": "movie",
-        "title": "Avengers: Doomsday",
-        "originalTitle": "Avengers: Doomsday",
-        "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-        "poster": "/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
-        "backdrop": "/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
-        "date": "2026-12-16",
-        "year": "2026",
-        "rating": 6.5,
-        "votes": 1617,
-        "popularity": 942.7313,
-        "genreIds": [
-          878,
-          28,
-          12
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1003596?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 224377,
@@ -241,7 +241,7 @@
         "date": "2026-12-25",
         "year": "2026",
         "rating": 7.9,
-        "votes": 368,
+        "votes": 374,
         "popularity": 666.3437,
         "genreIds": [
           10765,
@@ -261,7 +261,7 @@
         "date": "2026-12-15",
         "year": "2026",
         "rating": 7.4,
-        "votes": 962,
+        "votes": 991,
         "popularity": 305.3892,
         "genreIds": [
           878,
@@ -282,7 +282,7 @@
         "date": "2026-11-11",
         "year": "2026",
         "rating": 7.5,
-        "votes": 450,
+        "votes": 458,
         "popularity": 166.9741,
         "genreIds": [
           14,
@@ -290,68 +290,6 @@
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/movie/1567605?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 969681,
-        "type": "movie",
-        "title": "Spider-Man: Brand New Day",
-        "originalTitle": "Spider-Man: Brand New Day",
-        "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
-        "poster": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-        "backdrop": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-        "date": "2026-07-29",
-        "year": "2026",
-        "rating": 8.4,
-        "votes": 7967,
-        "popularity": 245.411,
-        "genreIds": [
-          878,
-          28,
-          12
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/969681?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 1562642,
-        "type": "movie",
-        "title": "Ghost Soldier",
-        "originalTitle": "Ghost Soldier",
-        "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
-        "poster": "/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-        "backdrop": "/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
-        "date": "2026-11-04",
-        "year": "2026",
-        "rating": 7.7,
-        "votes": 189,
-        "popularity": 192.755,
-        "genreIds": [
-          28,
-          53
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1562642?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 1368337,
-        "type": "movie",
-        "title": "The Odyssey",
-        "originalTitle": "The Odyssey",
-        "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-        "poster": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-        "backdrop": "/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
-        "date": "2026-07-15",
-        "year": "2026",
-        "rating": 8,
-        "votes": 6440,
-        "popularity": 163.5134,
-        "genreIds": [
-          12,
-          28,
-          14
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1368337?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 1400336,
@@ -364,7 +302,7 @@
         "date": "2026-11-21",
         "year": "2026",
         "rating": 6.9,
-        "votes": 198,
+        "votes": 205,
         "popularity": 42.8078,
         "genreIds": [
           35,
@@ -372,6 +310,27 @@
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/movie/1400336?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 969681,
+        "type": "movie",
+        "title": "Spider-Man: Brand New Day",
+        "originalTitle": "Spider-Man: Brand New Day",
+        "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+        "poster": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+        "backdrop": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+        "date": "2026-07-29",
+        "year": "2026",
+        "rating": 8.4,
+        "votes": 7970,
+        "popularity": 245.411,
+        "genreIds": [
+          878,
+          28,
+          12
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/969681?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 1421903,
@@ -384,7 +343,7 @@
         "date": "2026-12-24",
         "year": "2026",
         "rating": 7.6,
-        "votes": 46,
+        "votes": 48,
         "popularity": 121.263,
         "genreIds": [
           27
@@ -393,46 +352,45 @@
         "iframe": "https://peachify.top/embed/movie/1421903?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
-        "id": 1457866,
+        "id": 1368337,
         "type": "movie",
-        "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-        "originalTitle": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-        "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
-        "poster": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
-        "backdrop": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
-        "date": "2026-11-24",
+        "title": "The Odyssey",
+        "originalTitle": "The Odyssey",
+        "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+        "poster": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+        "backdrop": "/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
+        "date": "2026-07-15",
         "year": "2026",
-        "rating": 7.3,
-        "votes": 483,
-        "popularity": 236.8864,
-        "genreIds": [
-          35,
-          80
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1457866?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 1260649,
-        "type": "movie",
-        "title": "Jumanji: Open World",
-        "originalTitle": "Jumanji: Open World",
-        "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-        "poster": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-        "backdrop": "/a8xudyesPoFALJ7l56MY27MJivu.jpg",
-        "date": "2026-12-23",
-        "year": "2026",
-        "rating": 6.8,
-        "votes": 116,
-        "popularity": 205.5269,
+        "rating": 8,
+        "votes": 6446,
+        "popularity": 163.5134,
         "genreIds": [
           12,
-          35,
-          14,
-          28
+          28,
+          14
         ],
         "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1260649?accent=7c5cff&dub=Hindi&quality=1080"
+        "iframe": "https://peachify.top/embed/movie/1368337?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 1562642,
+        "type": "movie",
+        "title": "Ghost Soldier",
+        "originalTitle": "Ghost Soldier",
+        "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+        "poster": "/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+        "backdrop": "/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+        "date": "2026-11-04",
+        "year": "2026",
+        "rating": 7.6,
+        "votes": 193,
+        "popularity": 192.755,
+        "genreIds": [
+          28,
+          53
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/1562642?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 337372,
@@ -445,13 +403,33 @@
         "date": "2026-12-15",
         "year": "2026",
         "rating": 9,
-        "votes": 58,
+        "votes": 59,
         "popularity": 1482.5907,
         "genreIds": [
           18
         ],
         "lang": "tr",
         "iframe": "https://peachify.top/embed/tv/337372?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 1457866,
+        "type": "movie",
+        "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+        "originalTitle": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+        "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+        "poster": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+        "backdrop": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+        "date": "2026-11-24",
+        "year": "2026",
+        "rating": 7.3,
+        "votes": 493,
+        "popularity": 236.8864,
+        "genreIds": [
+          35,
+          80
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/1457866?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 1375441,
@@ -464,7 +442,7 @@
         "date": "2026-09-23",
         "year": "2026",
         "rating": 6.6,
-        "votes": 646,
+        "votes": 648,
         "popularity": 30.8118,
         "genreIds": [
           53,
@@ -485,7 +463,7 @@
         "date": "2026-05-13",
         "year": "2026",
         "rating": 8.1,
-        "votes": 7183,
+        "votes": 7188,
         "popularity": 80.9069,
         "genreIds": [
           27,
@@ -493,6 +471,28 @@
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/movie/1339713?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 791523,
+        "type": "movie",
+        "title": "Wildwood",
+        "originalTitle": "Wildwood",
+        "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+        "poster": "/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+        "backdrop": "/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
+        "date": "2026-10-22",
+        "year": "2026",
+        "rating": 8.2,
+        "votes": 623,
+        "popularity": 69.4318,
+        "genreIds": [
+          16,
+          14,
+          12,
+          10751
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/791523?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 940009,
@@ -505,7 +505,7 @@
         "date": "2026-12-02",
         "year": "2026",
         "rating": 7.9,
-        "votes": 513,
+        "votes": 521,
         "popularity": 154.2884,
         "genreIds": [
           16,
@@ -517,67 +517,66 @@
         "iframe": "https://peachify.top/embed/movie/940009?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
-        "id": 1423191,
+        "id": 1260649,
         "type": "movie",
-        "title": "Resident Evil",
-        "originalTitle": "Resident Evil",
-        "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
-        "poster": "/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
-        "backdrop": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
-        "date": "2026-09-16",
+        "title": "Jumanji: Open World",
+        "originalTitle": "Jumanji: Open World",
+        "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+        "poster": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+        "backdrop": "/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+        "date": "2026-12-23",
         "year": "2026",
-        "rating": 7.5,
-        "votes": 3175,
-        "popularity": 79.9641,
+        "rating": 6.8,
+        "votes": 122,
+        "popularity": 205.5269,
         "genreIds": [
-          27,
-          878,
-          12
+          12,
+          35,
+          14,
+          28
         ],
         "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1423191?accent=7c5cff&dub=Hindi&quality=1080"
+        "iframe": "https://peachify.top/embed/movie/1260649?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
-        "id": 1322273,
+        "id": 1585239,
         "type": "movie",
-        "title": "Aakasamlo Oka Tara",
-        "originalTitle": "ఆకాశం లో ఒక తార",
-        "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
-        "poster": "/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
-        "backdrop": "/7lprnGJoCmYKaD0Bk5ujodb6YDB.jpg",
-        "date": "2026-11-20",
+        "title": "Club Kid",
+        "originalTitle": "Club Kid",
+        "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+        "poster": "/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+        "backdrop": "/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
+        "date": "2026-11-04",
         "year": "2026",
-        "rating": 8.1,
-        "votes": 14,
-        "popularity": 94.9465,
+        "rating": 7.7,
+        "votes": 174,
+        "popularity": 60.857,
         "genreIds": [
           18,
-          10749
+          35
         ],
-        "lang": "te",
-        "iframe": "https://peachify.top/embed/movie/1322273?accent=7c5cff&dub=Hindi&quality=1080"
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/1585239?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
-        "id": 64840,
-        "type": "tv",
-        "title": "Signal",
-        "originalTitle": "시그널",
-        "overview": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
-        "poster": "/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
-        "backdrop": "/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
-        "date": "2016-01-22",
-        "year": "2016",
-        "rating": 8.1,
-        "votes": 221,
-        "popularity": 53.2036,
+        "id": 1286656,
+        "type": "movie",
+        "title": "I Play Rocky",
+        "originalTitle": "I Play Rocky",
+        "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+        "poster": "/dvIH9e3WyiyRwFaZF6D8k3FBJgp.jpg",
+        "backdrop": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+        "date": "2026-11-06",
+        "year": "2026",
+        "rating": 8.2,
+        "votes": 367,
+        "popularity": 66.5897,
         "genreIds": [
-          80,
-          9648,
-          10765,
-          18
+          18,
+          36
         ],
-        "lang": "ko",
-        "iframe": "https://peachify.top/embed/tv/64840?accent=7c5cff&dub=Hindi&quality=1080"
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/1286656?accent=7c5cff&dub=Hindi&quality=1080"
       }
     ],
     "popularMovies": [
@@ -587,12 +586,12 @@
         "title": "Avengers: Doomsday",
         "originalTitle": "Avengers: Doomsday",
         "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-        "poster": "/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
-        "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+        "poster": "/hMotqODyfCeyKCgZSrjAskZ10zt.jpg",
+        "backdrop": "/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
         "date": "2026-12-16",
         "year": "2026",
         "rating": 6.5,
-        "votes": 1604,
+        "votes": 1626,
         "popularity": 942.7313,
         "genreIds": [
           878,
@@ -611,8 +610,8 @@
         "backdrop": "/9yYJleNiTZYsdFkHh9pV1EK3DhO.jpg",
         "date": "2026-12-23",
         "year": "2026",
-        "rating": 5,
-        "votes": 15,
+        "rating": 5.1,
+        "votes": 17,
         "popularity": 337.7125,
         "genreIds": [
           35,
@@ -632,7 +631,7 @@
         "date": "2026-12-15",
         "year": "2026",
         "rating": 7.4,
-        "votes": 955,
+        "votes": 970,
         "popularity": 305.3892,
         "genreIds": [
           878,
@@ -652,7 +651,7 @@
         "date": "2026-07-29",
         "year": "2026",
         "rating": 8.4,
-        "votes": 7963,
+        "votes": 7969,
         "popularity": 245.411,
         "genreIds": [
           878,
@@ -672,7 +671,7 @@
         "date": "2026-11-24",
         "year": "2026",
         "rating": 7.3,
-        "votes": 477,
+        "votes": 486,
         "popularity": 236.8864,
         "genreIds": [
           35,
@@ -691,7 +690,7 @@
         "date": "2026-11-18",
         "year": "2026",
         "rating": 7.6,
-        "votes": 885,
+        "votes": 899,
         "popularity": 226.8212,
         "genreIds": [
           878,
@@ -701,21 +700,23 @@
         "lang": "en"
       },
       {
-        "id": 1562642,
+        "id": 1260649,
         "type": "movie",
-        "title": "Ghost Soldier",
-        "originalTitle": "Ghost Soldier",
-        "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
-        "poster": "/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-        "backdrop": "/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
-        "date": "2026-11-04",
+        "title": "Jumanji: Open World",
+        "originalTitle": "Jumanji: Open World",
+        "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+        "poster": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+        "backdrop": "/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+        "date": "2026-12-23",
         "year": "2026",
-        "rating": 7.7,
-        "votes": 188,
-        "popularity": 192.755,
+        "rating": 6.8,
+        "votes": 119,
+        "popularity": 205.5269,
         "genreIds": [
-          28,
-          53
+          12,
+          35,
+          14,
+          28
         ],
         "lang": "en"
       },
@@ -729,8 +730,8 @@
         "backdrop": "/tInyP783MTHruydmJMSo7mfag1U.jpg",
         "date": "2026-12-23",
         "year": "2026",
-        "rating": 6,
-        "votes": 20,
+        "rating": 5.7,
+        "votes": 21,
         "popularity": 199.9718,
         "genreIds": [
           28,
@@ -739,23 +740,21 @@
         "lang": "hi"
       },
       {
-        "id": 1260649,
+        "id": 1562642,
         "type": "movie",
-        "title": "Jumanji: Open World",
-        "originalTitle": "Jumanji: Open World",
-        "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-        "poster": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-        "backdrop": "/a8xudyesPoFALJ7l56MY27MJivu.jpg",
-        "date": "2026-12-23",
+        "title": "Ghost Soldier",
+        "originalTitle": "Ghost Soldier",
+        "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+        "poster": "/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+        "backdrop": "/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+        "date": "2026-11-04",
         "year": "2026",
-        "rating": 6.8,
-        "votes": 114,
-        "popularity": 205.5269,
+        "rating": 7.6,
+        "votes": 190,
+        "popularity": 192.755,
         "genreIds": [
-          12,
-          35,
-          14,
-          28
+          28,
+          53
         ],
         "lang": "en"
       },
@@ -770,7 +769,7 @@
         "date": "1990-11-16",
         "year": "1990",
         "rating": 7.5,
-        "votes": 13539,
+        "votes": 13545,
         "popularity": 170.9762,
         "genreIds": [
           35,
@@ -789,7 +788,7 @@
         "date": "2026-11-11",
         "year": "2026",
         "rating": 7.5,
-        "votes": 445,
+        "votes": 452,
         "popularity": 166.9741,
         "genreIds": [
           14,
@@ -808,7 +807,7 @@
         "date": "2026-07-15",
         "year": "2026",
         "rating": 8,
-        "votes": 6431,
+        "votes": 6441,
         "popularity": 163.5134,
         "genreIds": [
           12,
@@ -828,7 +827,7 @@
         "date": "2026-12-02",
         "year": "2026",
         "rating": 7.9,
-        "votes": 512,
+        "votes": 516,
         "popularity": 154.2884,
         "genreIds": [
           16,
@@ -849,7 +848,7 @@
         "date": "2024-02-27",
         "year": "2024",
         "rating": 8.1,
-        "votes": 9536,
+        "votes": 9545,
         "popularity": 137.59,
         "genreIds": [
           878,
@@ -868,11 +867,29 @@
         "date": "2001-11-16",
         "year": "2001",
         "rating": 7.9,
-        "votes": 30946,
+        "votes": 30951,
         "popularity": 133.9311,
         "genreIds": [
           12,
           14
+        ],
+        "lang": "en"
+      },
+      {
+        "id": 1421903,
+        "type": "movie",
+        "title": "Werwulf",
+        "originalTitle": "Werwulf",
+        "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
+        "poster": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+        "backdrop": "/1FJ1T657TcQFqavlf4blZayajOr.jpg",
+        "date": "2026-12-24",
+        "year": "2026",
+        "rating": 7.6,
+        "votes": 46,
+        "popularity": 121.263,
+        "genreIds": [
+          27
         ],
         "lang": "en"
       },
@@ -887,7 +904,7 @@
         "date": "2026-12-11",
         "year": "2026",
         "rating": 7.8,
-        "votes": 453,
+        "votes": 455,
         "popularity": 120.7627,
         "genreIds": [
           9648,
@@ -895,25 +912,6 @@
           80
         ],
         "lang": "es"
-      },
-      {
-        "id": 438631,
-        "type": "movie",
-        "title": "Dune",
-        "originalTitle": "Dune",
-        "overview": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
-        "poster": "/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
-        "backdrop": "/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
-        "date": "2021-09-15",
-        "year": "2021",
-        "rating": 7.8,
-        "votes": 16523,
-        "popularity": 117.8137,
-        "genreIds": [
-          878,
-          12
-        ],
-        "lang": "en"
       },
       {
         "id": 1248832,
@@ -926,11 +924,30 @@
         "date": "2026-09-28",
         "year": "2026",
         "rating": 7.4,
-        "votes": 633,
+        "votes": 646,
         "popularity": 118.483,
         "genreIds": [
           35,
           18
+        ],
+        "lang": "en"
+      },
+      {
+        "id": 438631,
+        "type": "movie",
+        "title": "Dune",
+        "originalTitle": "Dune",
+        "overview": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
+        "poster": "/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
+        "backdrop": "/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
+        "date": "2021-09-15",
+        "year": "2021",
+        "rating": 7.8,
+        "votes": 16530,
+        "popularity": 117.8137,
+        "genreIds": [
+          878,
+          12
         ],
         "lang": "en"
       },
@@ -952,26 +969,6 @@
           53
         ],
         "lang": "en"
-      },
-      {
-        "id": 687163,
-        "type": "movie",
-        "title": "Project Hail Mary",
-        "originalTitle": "Project Hail Mary",
-        "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
-        "poster": "/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
-        "backdrop": "/xNJZ4LdQlKpkWFBaV4kEZhn9nJ6.jpg",
-        "date": "2026-03-15",
-        "year": "2026",
-        "rating": 8.6,
-        "votes": 9515,
-        "popularity": 102.8688,
-        "genreIds": [
-          878,
-          12,
-          35
-        ],
-        "lang": "en"
       }
     ],
     "topMovies": [
@@ -986,7 +983,7 @@
         "date": "2026-06-23",
         "year": "2026",
         "rating": 8.9,
-        "votes": 573,
+        "votes": 574,
         "popularity": 36.7492,
         "genreIds": [
           16,
@@ -1007,7 +1004,7 @@
         "date": "2026-07-24",
         "year": "2026",
         "rating": 8.9,
-        "votes": 1551,
+        "votes": 1552,
         "popularity": 41.0943,
         "genreIds": [
           16,
@@ -1028,7 +1025,7 @@
         "date": "2026-05-01",
         "year": "2026",
         "rating": 8.8,
-        "votes": 2367,
+        "votes": 2368,
         "popularity": 27.5519,
         "genreIds": [
           12,
@@ -1068,7 +1065,7 @@
         "date": "2025-07-18",
         "year": "2025",
         "rating": 8.8,
-        "votes": 2456,
+        "votes": 2459,
         "popularity": 31.4137,
         "genreIds": [
           16,
@@ -1090,7 +1087,7 @@
         "date": "1994-09-23",
         "year": "1994",
         "rating": 8.7,
-        "votes": 32239,
+        "votes": 32241,
         "popularity": 60.5911,
         "genreIds": [
           18,
@@ -1129,7 +1126,7 @@
         "date": "1972-03-14",
         "year": "1972",
         "rating": 8.7,
-        "votes": 24288,
+        "votes": 24291,
         "popularity": 58.6447,
         "genreIds": [
           18,
@@ -1148,7 +1145,7 @@
         "date": "2026-03-15",
         "year": "2026",
         "rating": 8.6,
-        "votes": 9515,
+        "votes": 9518,
         "popularity": 102.8688,
         "genreIds": [
           878,
@@ -1168,7 +1165,7 @@
         "date": "1957-04-10",
         "year": "1957",
         "rating": 8.6,
-        "votes": 10808,
+        "votes": 10809,
         "popularity": 31.5177,
         "genreIds": [
           18
@@ -1186,7 +1183,7 @@
         "date": "1974-12-20",
         "year": "1974",
         "rating": 8.6,
-        "votes": 14827,
+        "votes": 14830,
         "popularity": 32.4517,
         "genreIds": [
           18,
@@ -1205,7 +1202,7 @@
         "date": "1993-12-15",
         "year": "1993",
         "rating": 8.6,
-        "votes": 18407,
+        "votes": 18410,
         "popularity": 29.9859,
         "genreIds": [
           18,
@@ -1225,7 +1222,7 @@
         "date": "2025-09-19",
         "year": "2025",
         "rating": 8.6,
-        "votes": 1397,
+        "votes": 1398,
         "popularity": 26.8118,
         "genreIds": [
           16,
@@ -1246,7 +1243,7 @@
         "date": "2008-07-16",
         "year": "2008",
         "rating": 8.5,
-        "votes": 37815,
+        "votes": 37820,
         "popularity": 59.4031,
         "genreIds": [
           28,
@@ -1266,7 +1263,7 @@
         "date": "2001-07-20",
         "year": "2001",
         "rating": 8.5,
-        "votes": 19506,
+        "votes": 19507,
         "popularity": 46.5256,
         "genreIds": [
           16,
@@ -1306,7 +1303,7 @@
         "date": "2003-12-17",
         "year": "2003",
         "rating": 8.5,
-        "votes": 28197,
+        "votes": 28204,
         "popularity": 43.5009,
         "genreIds": [
           12,
@@ -1345,7 +1342,7 @@
         "date": "1999-12-10",
         "year": "1999",
         "rating": 8.5,
-        "votes": 20393,
+        "votes": 20396,
         "popularity": 29.9222,
         "genreIds": [
           14,
@@ -1382,12 +1379,12 @@
         "title": "Avengers: Doomsday",
         "originalTitle": "Avengers: Doomsday",
         "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-        "poster": "/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
-        "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+        "poster": "/hMotqODyfCeyKCgZSrjAskZ10zt.jpg",
+        "backdrop": "/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
         "date": "2026-12-16",
         "year": "2026",
         "rating": 6.5,
-        "votes": 1598,
+        "votes": 1626,
         "popularity": 942.7313,
         "genreIds": [
           878,
@@ -1406,8 +1403,8 @@
         "backdrop": "/9yYJleNiTZYsdFkHh9pV1EK3DhO.jpg",
         "date": "2026-12-23",
         "year": "2026",
-        "rating": 5,
-        "votes": 15,
+        "rating": 5.1,
+        "votes": 17,
         "popularity": 337.7125,
         "genreIds": [
           35,
@@ -1427,7 +1424,7 @@
         "date": "2026-12-15",
         "year": "2026",
         "rating": 7.4,
-        "votes": 954,
+        "votes": 970,
         "popularity": 305.3892,
         "genreIds": [
           878,
@@ -1447,7 +1444,7 @@
         "date": "2026-07-29",
         "year": "2026",
         "rating": 8.4,
-        "votes": 7962,
+        "votes": 7969,
         "popularity": 245.411,
         "genreIds": [
           878,
@@ -1467,7 +1464,7 @@
         "date": "2026-11-24",
         "year": "2026",
         "rating": 7.3,
-        "votes": 474,
+        "votes": 486,
         "popularity": 236.8864,
         "genreIds": [
           35,
@@ -1486,7 +1483,7 @@
         "date": "2026-11-18",
         "year": "2026",
         "rating": 7.6,
-        "votes": 885,
+        "votes": 899,
         "popularity": 226.8212,
         "genreIds": [
           878,
@@ -1496,44 +1493,6 @@
         "lang": "en"
       },
       {
-        "id": 1562642,
-        "type": "movie",
-        "title": "Ghost Soldier",
-        "originalTitle": "Ghost Soldier",
-        "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
-        "poster": "/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-        "backdrop": "/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
-        "date": "2026-11-04",
-        "year": "2026",
-        "rating": 7.7,
-        "votes": 187,
-        "popularity": 192.755,
-        "genreIds": [
-          28,
-          53
-        ],
-        "lang": "en"
-      },
-      {
-        "id": 1145110,
-        "type": "movie",
-        "title": "King",
-        "originalTitle": "किंग",
-        "overview": "A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal murder of her family. As he takes her under his wing and helps her prepare for a dangerous pursuit of justice, the two find themselves drawn into a violent world of crime, buried secrets and shifting loyalties.",
-        "poster": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
-        "backdrop": "/tInyP783MTHruydmJMSo7mfag1U.jpg",
-        "date": "2026-12-23",
-        "year": "2026",
-        "rating": 5.9,
-        "votes": 19,
-        "popularity": 199.9718,
-        "genreIds": [
-          28,
-          53
-        ],
-        "lang": "hi"
-      },
-      {
         "id": 1260649,
         "type": "movie",
         "title": "Jumanji: Open World",
@@ -1544,285 +1503,7 @@
         "date": "2026-12-23",
         "year": "2026",
         "rating": 6.8,
-        "votes": 114,
-        "popularity": 205.5269,
-        "genreIds": [
-          12,
-          35,
-          14,
-          28
-        ],
-        "lang": "en"
-      },
-      {
-        "id": 1567605,
-        "type": "movie",
-        "title": "Ebenezer",
-        "originalTitle": "Ebenezer",
-        "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
-        "poster": "/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
-        "backdrop": "/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-        "date": "2026-11-11",
-        "year": "2026",
-        "rating": 7.5,
-        "votes": 444,
-        "popularity": 166.9741,
-        "genreIds": [
-          14,
-          35
-        ],
-        "lang": "en"
-      },
-      {
-        "id": 940009,
-        "type": "movie",
-        "title": "Ray Gunn",
-        "originalTitle": "Ray Gunn",
-        "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-        "poster": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-        "backdrop": "/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
-        "date": "2026-12-02",
-        "year": "2026",
-        "rating": 7.9,
-        "votes": 508,
-        "popularity": 154.2884,
-        "genreIds": [
-          16,
-          878,
-          80,
-          9648
-        ],
-        "lang": "en"
-      },
-      {
-        "id": 693134,
-        "type": "movie",
-        "title": "Dune: Part Two",
-        "originalTitle": "Dune: Part Two",
-        "overview": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
-        "poster": "/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
-        "backdrop": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
-        "date": "2024-02-27",
-        "year": "2024",
-        "rating": 8.1,
-        "votes": 9534,
-        "popularity": 137.59,
-        "genreIds": [
-          878,
-          12
-        ],
-        "lang": "en"
-      },
-      {
-        "id": 1623160,
-        "type": "movie",
-        "title": "Proxies",
-        "originalTitle": "En nombre de otro",
-        "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
-        "poster": "/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-        "backdrop": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
-        "date": "2026-12-11",
-        "year": "2026",
-        "rating": 7.8,
-        "votes": 452,
-        "popularity": 120.7627,
-        "genreIds": [
-          9648,
-          53,
-          80
-        ],
-        "lang": "es"
-      },
-      {
-        "id": 438631,
-        "type": "movie",
-        "title": "Dune",
-        "originalTitle": "Dune",
-        "overview": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
-        "poster": "/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
-        "backdrop": "/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
-        "date": "2021-09-15",
-        "year": "2021",
-        "rating": 7.8,
-        "votes": 16523,
-        "popularity": 117.8137,
-        "genreIds": [
-          878,
-          12
-        ],
-        "lang": "en"
-      },
-      {
-        "id": 687163,
-        "type": "movie",
-        "title": "Project Hail Mary",
-        "originalTitle": "Project Hail Mary",
-        "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
-        "poster": "/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
-        "backdrop": "/xNJZ4LdQlKpkWFBaV4kEZhn9nJ6.jpg",
-        "date": "2026-03-15",
-        "year": "2026",
-        "rating": 8.6,
-        "votes": 9515,
-        "popularity": 102.8688,
-        "genreIds": [
-          878,
-          12,
-          35
-        ],
-        "lang": "en"
-      },
-      {
-        "id": 1421903,
-        "type": "movie",
-        "title": "Werwulf",
-        "originalTitle": "Werwulf",
-        "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
-        "poster": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
-        "backdrop": "/1FJ1T657TcQFqavlf4blZayajOr.jpg",
-        "date": "2026-12-24",
-        "year": "2026",
-        "rating": 7.6,
-        "votes": 45,
-        "popularity": 121.263,
-        "genreIds": [
-          27
-        ],
-        "lang": "en"
-      },
-      {
-        "id": 656908,
-        "type": "movie",
-        "title": "Ramayana: Rise of a Legend",
-        "originalTitle": "रामायणम्",
-        "overview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
-        "poster": "/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
-        "backdrop": "/ks72NqTPhpupk207NXiqmZIQQVI.jpg",
-        "date": "2026-11-05",
-        "year": "2026",
-        "rating": 7.5,
-        "votes": 133,
-        "popularity": 85.0578,
-        "genreIds": [
-          28,
-          12,
-          14
-        ],
-        "lang": "hi"
-      },
-      {
-        "id": 1322273,
-        "type": "movie",
-        "title": "Aakasamlo Oka Tara",
-        "originalTitle": "ఆకాశం లో ఒక తార",
-        "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
-        "poster": "/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
-        "backdrop": "/7lprnGJoCmYKaD0Bk5ujodb6YDB.jpg",
-        "date": "2026-11-20",
-        "year": "2026",
-        "rating": 8.2,
-        "votes": 13,
-        "popularity": 94.9465,
-        "genreIds": [
-          18,
-          10749
-        ],
-        "lang": "te"
-      },
-      {
-        "id": 1318314,
-        "type": "movie",
-        "title": "Irandu Vaanam",
-        "originalTitle": "இரண்டு வானம்",
-        "overview": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love.",
-        "poster": "/19F2dNaN0eE41OGT5h8eUtM528l.jpg",
-        "backdrop": "/e6IUTN7wH8CyrChYNpSzmHy8lZR.jpg",
-        "date": "2026-12-25",
-        "year": "2026",
-        "rating": 10,
-        "votes": 7,
-        "popularity": 76.8892,
-        "genreIds": [
-          14,
-          10749,
-          18
-        ],
-        "lang": "ta"
-      },
-      {
-        "id": 1400940,
-        "type": "movie",
-        "title": "Clayface",
-        "originalTitle": "Clayface",
-        "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
-        "poster": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-        "backdrop": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
-        "date": "2026-10-19",
-        "year": "2026",
-        "rating": 7.7,
-        "votes": 1366,
-        "popularity": 73.0312,
-        "genreIds": [
-          27,
-          53,
-          878
-        ],
-        "lang": "en"
-      }
-    ],
-    "upcoming": [
-      {
-        "id": 1003596,
-        "type": "movie",
-        "title": "Avengers: Doomsday",
-        "originalTitle": "Avengers: Doomsday",
-        "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-        "poster": "/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
-        "backdrop": "/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
-        "date": "2026-12-16",
-        "year": "2026",
-        "rating": 6.5,
-        "votes": 1607,
-        "popularity": 942.7313,
-        "genreIds": [
-          878,
-          28,
-          12
-        ],
-        "lang": "en"
-      },
-      {
-        "id": 969681,
-        "type": "movie",
-        "title": "Spider-Man: Brand New Day",
-        "originalTitle": "Spider-Man: Brand New Day",
-        "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
-        "poster": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-        "backdrop": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-        "date": "2026-07-29",
-        "year": "2026",
-        "rating": 8.4,
-        "votes": 7964,
-        "popularity": 245.411,
-        "genreIds": [
-          878,
-          28,
-          12
-        ],
-        "lang": "en"
-      },
-      {
-        "id": 1260649,
-        "type": "movie",
-        "title": "Jumanji: Open World",
-        "originalTitle": "Jumanji: Open World",
-        "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-        "poster": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-        "backdrop": "/a8xudyesPoFALJ7l56MY27MJivu.jpg",
-        "date": "2026-12-23",
-        "year": "2026",
-        "rating": 6.8,
-        "votes": 115,
+        "votes": 119,
         "popularity": 205.5269,
         "genreIds": [
           12,
@@ -1852,22 +1533,80 @@
         "lang": "hi"
       },
       {
-        "id": 687163,
+        "id": 1562642,
         "type": "movie",
-        "title": "Project Hail Mary",
-        "originalTitle": "Project Hail Mary",
-        "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
-        "poster": "/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
-        "backdrop": "/xNJZ4LdQlKpkWFBaV4kEZhn9nJ6.jpg",
-        "date": "2026-03-15",
+        "title": "Ghost Soldier",
+        "originalTitle": "Ghost Soldier",
+        "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+        "poster": "/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+        "backdrop": "/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+        "date": "2026-11-04",
         "year": "2026",
-        "rating": 8.6,
-        "votes": 9516,
-        "popularity": 102.8688,
+        "rating": 7.6,
+        "votes": 190,
+        "popularity": 192.755,
+        "genreIds": [
+          28,
+          53
+        ],
+        "lang": "en"
+      },
+      {
+        "id": 1567605,
+        "type": "movie",
+        "title": "Ebenezer",
+        "originalTitle": "Ebenezer",
+        "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
+        "poster": "/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+        "backdrop": "/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+        "date": "2026-11-11",
+        "year": "2026",
+        "rating": 7.5,
+        "votes": 452,
+        "popularity": 166.9741,
+        "genreIds": [
+          14,
+          35
+        ],
+        "lang": "en"
+      },
+      {
+        "id": 940009,
+        "type": "movie",
+        "title": "Ray Gunn",
+        "originalTitle": "Ray Gunn",
+        "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+        "poster": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+        "backdrop": "/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
+        "date": "2026-12-02",
+        "year": "2026",
+        "rating": 7.9,
+        "votes": 516,
+        "popularity": 154.2884,
+        "genreIds": [
+          16,
+          878,
+          80,
+          9648
+        ],
+        "lang": "en"
+      },
+      {
+        "id": 693134,
+        "type": "movie",
+        "title": "Dune: Part Two",
+        "originalTitle": "Dune: Part Two",
+        "overview": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
+        "poster": "/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
+        "backdrop": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
+        "date": "2024-02-27",
+        "year": "2024",
+        "rating": 8.1,
+        "votes": 9545,
+        "popularity": 137.59,
         "genreIds": [
           878,
-          12,
-          35
+          12
         ],
         "lang": "en"
       },
@@ -1882,10 +1621,268 @@
         "date": "2026-12-24",
         "year": "2026",
         "rating": 7.6,
-        "votes": 45,
+        "votes": 46,
         "popularity": 121.263,
         "genreIds": [
           27
+        ],
+        "lang": "en"
+      },
+      {
+        "id": 1623160,
+        "type": "movie",
+        "title": "Proxies",
+        "originalTitle": "En nombre de otro",
+        "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+        "poster": "/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+        "backdrop": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+        "date": "2026-12-11",
+        "year": "2026",
+        "rating": 7.8,
+        "votes": 455,
+        "popularity": 120.7627,
+        "genreIds": [
+          9648,
+          53,
+          80
+        ],
+        "lang": "es"
+      },
+      {
+        "id": 438631,
+        "type": "movie",
+        "title": "Dune",
+        "originalTitle": "Dune",
+        "overview": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
+        "poster": "/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
+        "backdrop": "/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
+        "date": "2021-09-15",
+        "year": "2021",
+        "rating": 7.8,
+        "votes": 16530,
+        "popularity": 117.8137,
+        "genreIds": [
+          878,
+          12
+        ],
+        "lang": "en"
+      },
+      {
+        "id": 687163,
+        "type": "movie",
+        "title": "Project Hail Mary",
+        "originalTitle": "Project Hail Mary",
+        "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
+        "poster": "/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
+        "backdrop": "/xNJZ4LdQlKpkWFBaV4kEZhn9nJ6.jpg",
+        "date": "2026-03-15",
+        "year": "2026",
+        "rating": 8.6,
+        "votes": 9520,
+        "popularity": 102.8688,
+        "genreIds": [
+          878,
+          12,
+          35
+        ],
+        "lang": "en"
+      },
+      {
+        "id": 1322273,
+        "type": "movie",
+        "title": "Aakasamlo Oka Tara",
+        "originalTitle": "ఆకాశం లో ఒక తార",
+        "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
+        "poster": "/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
+        "backdrop": "/7lprnGJoCmYKaD0Bk5ujodb6YDB.jpg",
+        "date": "2026-11-20",
+        "year": "2026",
+        "rating": 8.1,
+        "votes": 14,
+        "popularity": 94.9465,
+        "genreIds": [
+          18,
+          10749
+        ],
+        "lang": "te"
+      },
+      {
+        "id": 656908,
+        "type": "movie",
+        "title": "Ramayana: Rise of a Legend",
+        "originalTitle": "रामायणम्",
+        "overview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+        "poster": "/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
+        "backdrop": "/ks72NqTPhpupk207NXiqmZIQQVI.jpg",
+        "date": "2026-11-05",
+        "year": "2026",
+        "rating": 7.5,
+        "votes": 133,
+        "popularity": 85.0578,
+        "genreIds": [
+          28,
+          12,
+          14
+        ],
+        "lang": "hi"
+      },
+      {
+        "id": 1318314,
+        "type": "movie",
+        "title": "Irandu Vaanam",
+        "originalTitle": "இரண்டு வானம்",
+        "overview": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love.",
+        "poster": "/19F2dNaN0eE41OGT5h8eUtM528l.jpg",
+        "backdrop": "/nk8aBmkVxE4ALlmM7uvh7GjNMAb.jpg",
+        "date": "2026-12-25",
+        "year": "2026",
+        "rating": 10,
+        "votes": 8,
+        "popularity": 76.8892,
+        "genreIds": [
+          10749,
+          18,
+          878
+        ],
+        "lang": "ta"
+      },
+      {
+        "id": 1400940,
+        "type": "movie",
+        "title": "Clayface",
+        "originalTitle": "Clayface",
+        "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+        "poster": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+        "backdrop": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
+        "date": "2026-10-19",
+        "year": "2026",
+        "rating": 7.7,
+        "votes": 1370,
+        "popularity": 73.0312,
+        "genreIds": [
+          27,
+          53,
+          878
+        ],
+        "lang": "en"
+      }
+    ],
+    "upcoming": [
+      {
+        "id": 1003596,
+        "type": "movie",
+        "title": "Avengers: Doomsday",
+        "originalTitle": "Avengers: Doomsday",
+        "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+        "poster": "/hMotqODyfCeyKCgZSrjAskZ10zt.jpg",
+        "backdrop": "/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
+        "date": "2026-12-16",
+        "year": "2026",
+        "rating": 6.5,
+        "votes": 1627,
+        "popularity": 942.7313,
+        "genreIds": [
+          878,
+          28,
+          12
+        ],
+        "lang": "en"
+      },
+      {
+        "id": 969681,
+        "type": "movie",
+        "title": "Spider-Man: Brand New Day",
+        "originalTitle": "Spider-Man: Brand New Day",
+        "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+        "poster": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+        "backdrop": "/2Es8HvjgIoNxYbsQnVa8OJVz2Wk.jpg",
+        "date": "2026-07-29",
+        "year": "2026",
+        "rating": 8.4,
+        "votes": 7969,
+        "popularity": 245.411,
+        "genreIds": [
+          878,
+          28,
+          12
+        ],
+        "lang": "en"
+      },
+      {
+        "id": 1260649,
+        "type": "movie",
+        "title": "Jumanji: Open World",
+        "originalTitle": "Jumanji: Open World",
+        "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+        "poster": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+        "backdrop": "/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+        "date": "2026-12-23",
+        "year": "2026",
+        "rating": 6.8,
+        "votes": 119,
+        "popularity": 205.5269,
+        "genreIds": [
+          12,
+          35,
+          14,
+          28
+        ],
+        "lang": "en"
+      },
+      {
+        "id": 1145110,
+        "type": "movie",
+        "title": "King",
+        "originalTitle": "किंग",
+        "overview": "A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal murder of her family. As he takes her under his wing and helps her prepare for a dangerous pursuit of justice, the two find themselves drawn into a violent world of crime, buried secrets and shifting loyalties.",
+        "poster": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+        "backdrop": "/tInyP783MTHruydmJMSo7mfag1U.jpg",
+        "date": "2026-12-23",
+        "year": "2026",
+        "rating": 5.7,
+        "votes": 21,
+        "popularity": 199.9718,
+        "genreIds": [
+          28,
+          53
+        ],
+        "lang": "hi"
+      },
+      {
+        "id": 1421903,
+        "type": "movie",
+        "title": "Werwulf",
+        "originalTitle": "Werwulf",
+        "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
+        "poster": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+        "backdrop": "/1FJ1T657TcQFqavlf4blZayajOr.jpg",
+        "date": "2026-12-24",
+        "year": "2026",
+        "rating": 7.6,
+        "votes": 46,
+        "popularity": 121.263,
+        "genreIds": [
+          27
+        ],
+        "lang": "en"
+      },
+      {
+        "id": 687163,
+        "type": "movie",
+        "title": "Project Hail Mary",
+        "originalTitle": "Project Hail Mary",
+        "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
+        "poster": "/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
+        "backdrop": "/xNJZ4LdQlKpkWFBaV4kEZhn9nJ6.jpg",
+        "date": "2026-03-15",
+        "year": "2026",
+        "rating": 8.6,
+        "votes": 9520,
+        "popularity": 102.8688,
+        "genreIds": [
+          878,
+          12,
+          35
         ],
         "lang": "en"
       },
@@ -1910,26 +1907,6 @@
         "lang": "hi"
       },
       {
-        "id": 1480276,
-        "type": "movie",
-        "title": "Inherit",
-        "originalTitle": "คุณยายวรนาฏ",
-        "overview": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
-        "poster": "/mcHtO8g68IESEsoAwg4kJzztMlV.jpg",
-        "backdrop": "/hLVFiEzMDsYk6CW5kpPE1T7f4WL.jpg",
-        "date": "2026-11-19",
-        "year": "2026",
-        "rating": 8,
-        "votes": 4,
-        "popularity": 64.2253,
-        "genreIds": [
-          27,
-          53,
-          9648
-        ],
-        "lang": "th"
-      },
-      {
         "id": 791523,
         "type": "movie",
         "title": "Wildwood",
@@ -1951,25 +1928,6 @@
         "lang": "en"
       },
       {
-        "id": 1286656,
-        "type": "movie",
-        "title": "I Play Rocky",
-        "originalTitle": "I Play Rocky",
-        "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
-        "poster": "/dvIH9e3WyiyRwFaZF6D8k3FBJgp.jpg",
-        "backdrop": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
-        "date": "2026-11-06",
-        "year": "2026",
-        "rating": 8.1,
-        "votes": 357,
-        "popularity": 66.5897,
-        "genreIds": [
-          18,
-          36
-        ],
-        "lang": "en"
-      },
-      {
         "id": 1765072,
         "type": "movie",
         "title": "You Can See Everything",
@@ -1986,6 +1944,45 @@
           99
         ],
         "lang": "en"
+      },
+      {
+        "id": 1286656,
+        "type": "movie",
+        "title": "I Play Rocky",
+        "originalTitle": "I Play Rocky",
+        "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+        "poster": "/dvIH9e3WyiyRwFaZF6D8k3FBJgp.jpg",
+        "backdrop": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+        "date": "2026-11-06",
+        "year": "2026",
+        "rating": 8.2,
+        "votes": 363,
+        "popularity": 66.5897,
+        "genreIds": [
+          18,
+          36
+        ],
+        "lang": "en"
+      },
+      {
+        "id": 1480276,
+        "type": "movie",
+        "title": "Inherit",
+        "originalTitle": "คุณยายวรนาฏ",
+        "overview": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
+        "poster": "/mcHtO8g68IESEsoAwg4kJzztMlV.jpg",
+        "backdrop": "/hLVFiEzMDsYk6CW5kpPE1T7f4WL.jpg",
+        "date": "2026-11-19",
+        "year": "2026",
+        "rating": 7.8,
+        "votes": 5,
+        "popularity": 64.2253,
+        "genreIds": [
+          27,
+          53,
+          9648
+        ],
+        "lang": "th"
       },
       {
         "id": 1117898,
@@ -2038,8 +2035,8 @@
         "backdrop": "/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
         "date": "2026-12-23",
         "year": "2026",
-        "rating": 7,
-        "votes": 14,
+        "rating": 7.1,
+        "votes": 17,
         "popularity": 51.1861,
         "genreIds": [
           12,
@@ -2061,7 +2058,7 @@
         "date": "2026-09-25",
         "year": "2026",
         "rating": 7.8,
-        "votes": 450,
+        "votes": 452,
         "popularity": 49.3908,
         "genreIds": [
           18,
@@ -2080,7 +2077,7 @@
         "date": "2026-08-20",
         "year": "2026",
         "rating": 8,
-        "votes": 1814,
+        "votes": 1816,
         "popularity": 42.8626,
         "genreIds": [
           35,
@@ -2097,7 +2094,7 @@
         "originalTitle": "Focker In-Law",
         "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
         "poster": "/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
-        "backdrop": "/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+        "backdrop": "/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
         "date": "2026-11-21",
         "year": "2026",
         "rating": 6.9,
@@ -2120,7 +2117,7 @@
         "date": "2026-11-13",
         "year": "2026",
         "rating": 7.1,
-        "votes": 222,
+        "votes": 224,
         "popularity": 36.3393,
         "genreIds": [
           80,
@@ -2130,21 +2127,22 @@
         "lang": "en"
       },
       {
-        "id": 1437696,
+        "id": 1391239,
         "type": "movie",
-        "title": "Fatherland",
-        "originalTitle": "Fatherland",
-        "overview": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
-        "poster": "/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
-        "backdrop": "/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
-        "date": "2026-06-19",
+        "title": "The Debut",
+        "originalTitle": "The Debut",
+        "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
+        "poster": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
+        "backdrop": "/7Isf0F9S7wilM37jOB51g5DHEjz.jpg",
+        "date": "2026-12-10",
         "year": "2026",
-        "rating": 7.1,
-        "votes": 154,
-        "popularity": 31.6034,
+        "rating": 7.2,
+        "votes": 32,
+        "popularity": 35.0456,
         "genreIds": [
-          18,
-          36
+          10402,
+          35,
+          18
         ],
         "lang": "en"
       },
@@ -2181,7 +2179,7 @@
         "date": "2026-12-15",
         "year": "2026",
         "rating": 9,
-        "votes": 58,
+        "votes": 59,
         "popularity": 1482.5907,
         "genreIds": [
           18
@@ -2199,7 +2197,7 @@
         "date": "2026-12-25",
         "year": "2026",
         "rating": 7.9,
-        "votes": 362,
+        "votes": 374,
         "popularity": 666.3437,
         "genreIds": [
           10765,
@@ -2231,82 +2229,6 @@
         "lang": "ja"
       },
       {
-        "id": 33238,
-        "type": "tv",
-        "title": "Running Man",
-        "originalTitle": "런닝맨",
-        "overview": "These days, as variety shows are gradually disappearing, this is one of Korea’s representative variety shows that has been responsible for Sunday evenings for over 10 years. This program features numerous stars and members going around various places, playing games, and completing missions. In particular, among the many fun elements of variety shows, this one focuses solely on laughter.\n\nOpen your eyes! Big fun is coming in!\n\nOpen your mouth! Big laughter is coming in!\n\nOpen your heart! Useful lessons are coming in!",
-        "poster": "/2Wmmu1MkqxJ48J7aySET9EKEjXz.jpg",
-        "backdrop": "/wsHj4oHQJoe7DMYaqNFwVoyLiAh.jpg",
-        "date": "2010-07-11",
-        "year": "2010",
-        "rating": 8.1,
-        "votes": 236,
-        "popularity": 476.7158,
-        "genreIds": [
-          35,
-          10764
-        ],
-        "lang": "ko"
-      },
-      {
-        "id": 94722,
-        "type": "tv",
-        "title": "Tagesschau",
-        "originalTitle": "Tagesschau",
-        "overview": "German daily news program, the oldest still existing program on German television.",
-        "poster": "/7dFZJ2ZJJdcmkp05B9NWlqTJ5tq.jpg",
-        "backdrop": "/jWXrQstj7p3Wl5MfYWY6IHqRpDb.jpg",
-        "date": "1952-12-26",
-        "year": "1952",
-        "rating": 6.7,
-        "votes": 257,
-        "popularity": 357.5142,
-        "genreIds": [
-          10763
-        ],
-        "lang": "de"
-      },
-      {
-        "id": 2734,
-        "type": "tv",
-        "title": "Law & Order: Special Victims Unit",
-        "originalTitle": "Law & Order: Special Victims Unit",
-        "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
-        "poster": "/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
-        "backdrop": "/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
-        "date": "1999-09-20",
-        "year": "1999",
-        "rating": 8,
-        "votes": 4460,
-        "popularity": 338.574,
-        "genreIds": [
-          80,
-          18,
-          9648
-        ],
-        "lang": "en"
-      },
-      {
-        "id": 549,
-        "type": "tv",
-        "title": "Law & Order",
-        "originalTitle": "Law & Order",
-        "overview": "In cases ripped from the headlines, police investigate serious and often deadly crimes, weighing the evidence and questioning the suspects until someone is taken into custody. The district attorney's office then builds a case to convict the perpetrator by proving the person guilty beyond a reasonable doubt. Working together, these expert teams navigate all sides of the complex criminal justice system to make New York a safer place.",
-        "poster": "/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
-        "backdrop": "/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg",
-        "date": "1990-09-13",
-        "year": "1990",
-        "rating": 7.3,
-        "votes": 755,
-        "popularity": 313.9198,
-        "genreIds": [
-          80,
-          18
-        ],
-        "lang": "en"
-      },
-      {
         "id": 57775,
         "type": "tv",
         "title": "Chibi Maruko-chan",
@@ -2326,42 +2248,23 @@
         "lang": "ja"
       },
       {
-        "id": 11890,
+        "id": 33238,
         "type": "tv",
-        "title": "Goede Tijden, Slechte Tijden",
-        "originalTitle": "Goede Tijden, Slechte Tijden",
-        "overview": "Goede tijden, slechte tijden, also known as GTST, is the longest-running Dutch soap opera,  revolving around the lives of the families Alberts, Sanders, De Jong, Van Houten and Bouwhuis. It all takes place in the fictional town of Meerdijk.",
-        "poster": "/p1oXgtJ0q0wAcEp3tHA5DpiynxL.jpg",
-        "backdrop": "/zODSh29kHeo4CFzD2JWqlVmYU3K.jpg",
-        "date": "1990-10-01",
-        "year": "1990",
-        "rating": 4.8,
-        "votes": 27,
-        "popularity": 284.0077,
+        "title": "Running Man",
+        "originalTitle": "런닝맨",
+        "overview": "These days, as variety shows are gradually disappearing, this is one of Korea’s representative variety shows that has been responsible for Sunday evenings for over 10 years. This program features numerous stars and members going around various places, playing games, and completing missions. In particular, among the many fun elements of variety shows, this one focuses solely on laughter.\n\nOpen your eyes! Big fun is coming in!\n\nOpen your mouth! Big laughter is coming in!\n\nOpen your heart! Useful lessons are coming in!",
+        "poster": "/2Wmmu1MkqxJ48J7aySET9EKEjXz.jpg",
+        "backdrop": "/wsHj4oHQJoe7DMYaqNFwVoyLiAh.jpg",
+        "date": "2010-07-11",
+        "year": "2010",
+        "rating": 8.1,
+        "votes": 236,
+        "popularity": 476.7158,
         "genreIds": [
-          10766
+          35,
+          10764
         ],
-        "lang": "nl"
-      },
-      {
-        "id": 2661,
-        "type": "tv",
-        "title": "Kamen Rider",
-        "originalTitle": "仮面ライダー",
-        "overview": "Takeshi Hongo is a promising young man with a passion for motorcycle racing. However, his dreams are suddenly ruined when he gets kidnapped by Shocker, the evil secret organization planning to dominate the world. After being remodeled into a cyborg, Takeshi escapes and swears to protect the world from the inhuman monsters.",
-        "poster": "/lv3OlrXyTNg4Dz0JrtopOmMziNs.jpg",
-        "backdrop": "/usLRh1bcbL0Q9X8zf6rL4OV1qrA.jpg",
-        "date": "1971-04-03",
-        "year": "1971",
-        "rating": 6.4,
-        "votes": 113,
-        "popularity": 327.5166,
-        "genreIds": [
-          10759,
-          10765,
-          18
-        ],
-        "lang": "ja"
+        "lang": "ko"
       },
       {
         "id": 34860,
@@ -2386,177 +2289,274 @@
         "lang": "ja"
       },
       {
-        "id": 22980,
+        "id": 94722,
         "type": "tv",
-        "title": "Watch What Happens Live with Andy Cohen",
-        "originalTitle": "Watch What Happens Live with Andy Cohen",
-        "overview": "Bravo network executive Andy Cohen discusses pop culture topics with celebrities and reality show personalities.",
-        "poster": "/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg",
-        "backdrop": "/hINekSpbcBxjnjGqmIm6I4bz2ab.jpg",
-        "date": "2009-07-16",
-        "year": "2009",
-        "rating": 4.9,
-        "votes": 107,
-        "popularity": 257.4786,
+        "title": "Tagesschau",
+        "originalTitle": "Tagesschau",
+        "overview": "German daily news program, the oldest still existing program on German television.",
+        "poster": "/7dFZJ2ZJJdcmkp05B9NWlqTJ5tq.jpg",
+        "backdrop": "/jWXrQstj7p3Wl5MfYWY6IHqRpDb.jpg",
+        "date": "1952-12-26",
+        "year": "1952",
+        "rating": 6.7,
+        "votes": 257,
+        "popularity": 357.5142,
         "genreIds": [
-          10767,
-          35
-        ],
-        "lang": "en"
-      },
-      {
-        "id": 59941,
-        "type": "tv",
-        "title": "The Tonight Show Starring Jimmy Fallon",
-        "originalTitle": "The Tonight Show Starring Jimmy Fallon",
-        "overview": "After Jay Leno's second retirement from the program, Jimmy Fallon stepped in as his permanent replacement. After 42 years in Los Angeles the program was brought back to New York.",
-        "poster": "/1N4o5PmmqhlVDrcdJ2RlCFWbLGX.jpg",
-        "backdrop": "/i4OYRb5V13BrOnTPJGdyXWg4r0J.jpg",
-        "date": "2014-02-17",
-        "year": "2014",
-        "rating": 5.8,
-        "votes": 416,
-        "popularity": 258.0236,
-        "genreIds": [
-          35,
-          10767
-        ],
-        "lang": "en"
-      },
-      {
-        "id": 13945,
-        "type": "tv",
-        "title": "Gute Zeiten, schlechte Zeiten",
-        "originalTitle": "Gute Zeiten, schlechte Zeiten",
-        "overview": "Gute Zeiten, schlechte Zeiten is a long-running German television soap opera, first broadcast on RTL in 1992. The programme concerns the lives of a fictional neighborhood in Germany's capital city Berlin. Over the years the soap opera tends to have an overhaul of young people in their late teens and early twenties; targeting a young viewership.",
-        "poster": "/qujVFLAlBnPU9mZElV4NZgL8iXT.jpg",
-        "backdrop": "/ottT2Yt0OfHiHp3PHJTLNVV8JPE.jpg",
-        "date": "1992-05-11",
-        "year": "1992",
-        "rating": 5.4,
-        "votes": 52,
-        "popularity": 229.7833,
-        "genreIds": [
-          18,
-          10766
+          10763
         ],
         "lang": "de"
       },
       {
-        "id": 72879,
+        "id": 15844,
         "type": "tv",
-        "title": "Tomorrow Is Ours",
-        "originalTitle": "Demain nous appartient",
-        "overview": "The story revolves around the people of Sète, France. Their lives are punctuated by family rivalries, romance and scenes from daily life, but also by plots involving police investigations, secrets and betrayals.",
-        "poster": "/n6LIjlzlTFbowOik0EghVJUTysA.jpg",
-        "backdrop": "/c6nAwZgiMobI3HrmZR78wpIjSnr.jpg",
-        "date": "2017-07-17",
-        "year": "2017",
-        "rating": 6.1,
-        "votes": 79,
-        "popularity": 231.3278,
+        "title": "A Kindred Spirit",
+        "originalTitle": "真情",
+        "overview": "A Kindred Spirit was a television drama series that was broadcast on TVB Jade in Hong Kong from 15 May 1995 to 13 November 1999. It is one of the longest running drama shows in Hong Kong television history. Its exceptional longevity still amazes people in a city where scripted TV drama programs typically only last around 20 episodes. The total number of episodes is 1,128. Each episode airs a few days in each week.\n\nThe show centres on a family who operates a barbecue pork restaurant in Happy Valley, Hong Kong, and their life.",
+        "poster": "/fpOAhBePSowxPsRUUT0ov9tMXwc.jpg",
+        "backdrop": "/w6SFPNZJScvO47QjGyFlaUvriKX.jpg",
+        "date": "1995-05-15",
+        "year": "1995",
+        "rating": null,
+        "votes": 0,
+        "popularity": 342.9112,
         "genreIds": [
-          80,
           18,
-          10766
-        ],
-        "lang": "fr"
-      },
-      {
-        "id": 4614,
-        "type": "tv",
-        "title": "NCIS",
-        "originalTitle": "NCIS",
-        "overview": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
-        "poster": "/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
-        "backdrop": "/c1aBrG5s5xFa6Tbnihu2Hhj4t2q.jpg",
-        "date": "2003-09-23",
-        "year": "2003",
-        "rating": 7.6,
-        "votes": 2649,
-        "popularity": 253.388,
-        "genreIds": [
-          80,
-          18,
-          10759
-        ],
-        "lang": "en"
-      },
-      {
-        "id": 1399,
-        "type": "tv",
-        "title": "Game of Thrones",
-        "originalTitle": "Game of Thrones",
-        "overview": "Seven noble families fight for control of the mythical land of Westeros. Friction between the houses leads to full-scale war. All while a very ancient evil awakens in the farthest north. Amidst the war, a neglected military order of misfits, the Night's Watch, is all that stands between the realms of men and icy horrors beyond.",
-        "poster": "/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg",
-        "backdrop": "/zZqpAXxVSBtxV9qPBcscfXBcL2w.jpg",
-        "date": "2011-04-17",
-        "year": "2011",
-        "rating": 8.5,
-        "votes": 28449,
-        "popularity": 202.1876,
-        "genreIds": [
-          10765,
-          18,
-          10759
-        ],
-        "lang": "en"
-      },
-      {
-        "id": 456,
-        "type": "tv",
-        "title": "The Simpsons",
-        "originalTitle": "The Simpsons",
-        "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
-        "poster": "/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
-        "backdrop": "/8HHJUncPJ30rmYAuSRYjHpz2B3R.jpg",
-        "date": "1989-12-17",
-        "year": "1989",
-        "rating": 8,
-        "votes": 11292,
-        "popularity": 255.5852,
-        "genreIds": [
-          16,
           35
         ],
-        "lang": "en"
+        "lang": "cn"
       },
       {
-        "id": 1434,
+        "id": 2734,
         "type": "tv",
-        "title": "Family Guy",
-        "originalTitle": "Family Guy",
-        "overview": "Sick, twisted, politically incorrect and Freakin' Sweet animated series featuring the adventures of the dysfunctional Griffin family. Bumbling Peter and long-suffering Lois have three kids. Stewie (a brilliant but sadistic baby bent on killing his mother and taking over the world), Meg (the oldest, and is the most unpopular girl in town) and Chris (the middle kid, he's not very bright but has a passion for movies). The final member of the family is Brian - a talking dog and much more than a pet, he keeps Stewie in check whilst sipping Martinis and sorting through his own life issues.",
-        "poster": "/3PFsEuAiyLkWsP4GG6dIV37Q6gu.jpg",
-        "backdrop": "/jbTqU6BJMufoMnPSlO4ThrcXs3Y.jpg",
-        "date": "1999-01-31",
+        "title": "Law & Order: Special Victims Unit",
+        "originalTitle": "Law & Order: Special Victims Unit",
+        "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
+        "poster": "/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
+        "backdrop": "/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
+        "date": "1999-09-20",
         "year": "1999",
-        "rating": 7.4,
-        "votes": 5292,
-        "popularity": 253.1605,
+        "rating": 8,
+        "votes": 4461,
+        "popularity": 338.574,
         "genreIds": [
-          16,
-          35
+          80,
+          18,
+          9648
         ],
         "lang": "en"
       },
       {
-        "id": 1416,
+        "id": 2661,
         "type": "tv",
-        "title": "Grey's Anatomy",
-        "originalTitle": "Grey's Anatomy",
-        "overview": "Follows the personal and professional lives of a group of doctors at Seattle's Grey Sloan Memorial Hospital.",
-        "poster": "/gO8Fo47KV1opiutRDdBS5jclTQB.jpg",
-        "backdrop": "/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg",
-        "date": "2005-03-27",
-        "year": "2005",
-        "rating": 8.2,
-        "votes": 11188,
-        "popularity": 242.3522,
+        "title": "Kamen Rider",
+        "originalTitle": "仮面ライダー",
+        "overview": "Takeshi Hongo is a promising young man with a passion for motorcycle racing. However, his dreams are suddenly ruined when he gets kidnapped by Shocker, the evil secret organization planning to dominate the world. After being remodeled into a cyborg, Takeshi escapes and swears to protect the world from the inhuman monsters.",
+        "poster": "/lv3OlrXyTNg4Dz0JrtopOmMziNs.jpg",
+        "backdrop": "/usLRh1bcbL0Q9X8zf6rL4OV1qrA.jpg",
+        "date": "1971-04-03",
+        "year": "1971",
+        "rating": 6.4,
+        "votes": 113,
+        "popularity": 327.5166,
         "genreIds": [
+          10759,
+          10765,
+          18
+        ],
+        "lang": "ja"
+      },
+      {
+        "id": 549,
+        "type": "tv",
+        "title": "Law & Order",
+        "originalTitle": "Law & Order",
+        "overview": "In cases ripped from the headlines, police investigate serious and often deadly crimes, weighing the evidence and questioning the suspects until someone is taken into custody. The district attorney's office then builds a case to convict the perpetrator by proving the person guilty beyond a reasonable doubt. Working together, these expert teams navigate all sides of the complex criminal justice system to make New York a safer place.",
+        "poster": "/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
+        "backdrop": "/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg",
+        "date": "1990-09-13",
+        "year": "1990",
+        "rating": 7.3,
+        "votes": 756,
+        "popularity": 313.9198,
+        "genreIds": [
+          80,
           18
         ],
         "lang": "en"
+      },
+      {
+        "id": 18495,
+        "type": "tv",
+        "title": "Nonstop",
+        "originalTitle": "논스톱",
+        "overview": "Nonstop is a South Korean slice-of-life sitcom that broadcast its first season in 2000 on MBC. It continued with 5 more seasons. The series was popular for its cast of teen idols, many who debuted through the show..",
+        "poster": "/elXJzhz1dM0lO7fK2BfO2pVtC7l.jpg",
+        "backdrop": "/6HBi1vfb70PfeTx78BKv2md42mm.jpg",
+        "date": "2000-05-15",
+        "year": "2000",
+        "rating": 5.3,
+        "votes": 6,
+        "popularity": 312.3265,
+        "genreIds": [
+          18,
+          35
+        ],
+        "lang": "ko"
+      },
+      {
+        "id": 72974,
+        "type": "tv",
+        "title": "Downtown no Gaki no Tsukai ya Arahende!!",
+        "originalTitle": "ダウンタウンのガキの使いやあらへんで！",
+        "overview": "A Japanese variety show hosted by popular Japanese owarai duo, Downtown, with comedian Hōsei Tsukitei (formerly known as Hōsei Yamasaki) and owarai duo Cocorico co-hosting.",
+        "poster": "/59IPwylg1xLeYigjH9bDauN7MCq.jpg",
+        "backdrop": "/5jmvqIDEecXaHFII3NRSuKfkQyx.jpg",
+        "date": "1989-10-03",
+        "year": "1989",
+        "rating": 9.3,
+        "votes": 11,
+        "popularity": 289.6482,
+        "genreIds": [
+          35,
+          10767
+        ],
+        "lang": "ja"
+      },
+      {
+        "id": 37606,
+        "type": "tv",
+        "title": "The Amazing World of Gumball",
+        "originalTitle": "The Amazing World of Gumball",
+        "overview": "The life of Gumball Watterson, a 12-year old cat who attends middle school in Elmore. Accompanied by his pet, adoptive brother, and best friend Darwin Watterson, he frequently finds himself involved in various shenanigans around the city, during which he interacts with various family members: Anais, Richard, and Nicole Watterson, and other various citizens.",
+        "poster": "/VYnnyA2hyxi3VUPgCA71mMtt69.jpg",
+        "backdrop": "/gmO3aezFgDcrhcymhNSJLGZ3CT.jpg",
+        "date": "2011-05-03",
+        "year": "2011",
+        "rating": 8.5,
+        "votes": 1848,
+        "popularity": 289.0708,
+        "genreIds": [
+          16,
+          10751,
+          10765,
+          35
+        ],
+        "lang": "en"
+      },
+      {
+        "id": 11890,
+        "type": "tv",
+        "title": "Goede Tijden, Slechte Tijden",
+        "originalTitle": "Goede Tijden, Slechte Tijden",
+        "overview": "Goede tijden, slechte tijden, also known as GTST, is the longest-running Dutch soap opera,  revolving around the lives of the families Alberts, Sanders, De Jong, Van Houten and Bouwhuis. It all takes place in the fictional town of Meerdijk.",
+        "poster": "/p1oXgtJ0q0wAcEp3tHA5DpiynxL.jpg",
+        "backdrop": "/zODSh29kHeo4CFzD2JWqlVmYU3K.jpg",
+        "date": "1990-10-01",
+        "year": "1990",
+        "rating": 4.8,
+        "votes": 27,
+        "popularity": 284.0077,
+        "genreIds": [
+          10766
+        ],
+        "lang": "nl"
+      },
+      {
+        "id": 15226,
+        "type": "tv",
+        "title": "C.I.D.",
+        "originalTitle": "सीआईडी",
+        "overview": "A team of dedicated men and women in the Crime Investigation Department will risk everything to solve Mumbai's toughest, most complicated crimes.",
+        "poster": "/3UymnlLfLMKxG8OcFhSnAlnhQfZ.jpg",
+        "backdrop": "/1gZrOa2E9DOohEvSLLBJqus2zGu.jpg",
+        "date": "1998-01-21",
+        "year": "1998",
+        "rating": 5.4,
+        "votes": 36,
+        "popularity": 282.7688,
+        "genreIds": [
+          10759,
+          80,
+          18,
+          9648
+        ],
+        "lang": "hi"
+      },
+      {
+        "id": 30623,
+        "type": "tv",
+        "title": "Crayon Shin-chan",
+        "originalTitle": "クレヨンしんちゃん",
+        "overview": "Shin-chan, the boy next door, is a walking disaster, creating chaos wherever he goes. With the body of a child and the mind of an adult, Shinchan is wreaking more havoc than any child before. Shin-chan is carefree, optimistic and gets excited about everything. This 5 year-old likes to do things his way.",
+        "poster": "/zg19Paur3lVVSh8J4LJVO1wgBIg.jpg",
+        "backdrop": "/2vEu810kBAgeyEvIYsCbNpPl4mf.jpg",
+        "date": "1992-04-13",
+        "year": "1992",
+        "rating": 7.7,
+        "votes": 123,
+        "popularity": 280.2546,
+        "genreIds": [
+          16,
+          35
+        ],
+        "lang": "ja"
+      },
+      {
+        "id": 153485,
+        "type": "tv",
+        "title": "Sazae-san",
+        "originalTitle": "サザエさん",
+        "overview": "The adventures of Sazae Fuguta and her family and friends in their Tokyo suburb.",
+        "poster": "/ovOdOiGr0xHxB8rCwLSXAchCrta.jpg",
+        "backdrop": "/tsCAhbrs3RIsHz5sdURsWxqTNAK.jpg",
+        "date": "1969-10-05",
+        "year": "1969",
+        "rating": 7,
+        "votes": 7,
+        "popularity": 270.815,
+        "genreIds": [
+          16,
+          35,
+          10751
+        ],
+        "lang": "ja"
+      },
+      {
+        "id": 82596,
+        "type": "tv",
+        "title": "Emily in Paris",
+        "originalTitle": "Emily in Paris",
+        "overview": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
+        "poster": "/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
+        "backdrop": "/xkKIruOg4NoADdPjJJrvfiJHRdZ.jpg",
+        "date": "2020-10-02",
+        "year": "2020",
+        "rating": 7.5,
+        "votes": 1646,
+        "popularity": 264.0486,
+        "genreIds": [
+          18,
+          35
+        ],
+        "lang": "en"
+      },
+      {
+        "id": 65270,
+        "type": "tv",
+        "title": "Radio Star",
+        "originalTitle": "라디오스타",
+        "overview": "“Radio Star” is a South Korean music talk show where the guests and hosts talk openly and intimately about their lives, their pasts and their work. It is part of Munhwa Broadcasting Corporation's \"Golden Fishery\" programming block.",
+        "poster": "/uRUZDsvUfIP3JUEgOC8ReBlQQUU.jpg",
+        "backdrop": "/kCd0rmnNwCd3sgupO9DqSi9aHa0.jpg",
+        "date": "2007-05-30",
+        "year": "2007",
+        "rating": 5.3,
+        "votes": 7,
+        "popularity": 263.4977,
+        "genreIds": [
+          10767
+        ],
+        "lang": "ko"
       }
     ],
     "topTv": [
@@ -2630,7 +2630,7 @@
         "date": "2008-01-20",
         "year": "2008",
         "rating": 9,
-        "votes": 19430,
+        "votes": 19435,
         "popularity": 148.6707,
         "genreIds": [
           18,
@@ -2692,8 +2692,6 @@
         "votes": 1121,
         "popularity": 78.809,
         "genreIds": [
-          10759,
-          10751,
           18
         ],
         "lang": "en"
@@ -2903,7 +2901,7 @@
         "date": "1999-10-20",
         "year": "1999",
         "rating": 8.8,
-        "votes": 5705,
+        "votes": 5706,
         "popularity": 98.2006,
         "genreIds": [
           10759,
@@ -2923,7 +2921,7 @@
         "date": "2021-11-06",
         "year": "2021",
         "rating": 8.7,
-        "votes": 6438,
+        "votes": 6440,
         "popularity": 51.1778,
         "genreIds": [
           16,
@@ -2943,7 +2941,7 @@
         "date": "2019-05-06",
         "year": "2019",
         "rating": 8.7,
-        "votes": 8727,
+        "votes": 8730,
         "popularity": 46.4459,
         "genreIds": [
           18
@@ -2963,7 +2961,7 @@
         "date": "2026-12-15",
         "year": "2026",
         "rating": 9,
-        "votes": 58,
+        "votes": 59,
         "popularity": 1482.5907,
         "genreIds": [
           18
@@ -2981,7 +2979,7 @@
         "date": "2026-12-25",
         "year": "2026",
         "rating": 7.9,
-        "votes": 360,
+        "votes": 369,
         "popularity": 666.3437,
         "genreIds": [
           10765,
@@ -3009,24 +3007,6 @@
         "lang": "ko"
       },
       {
-        "id": 11890,
-        "type": "tv",
-        "title": "Goede Tijden, Slechte Tijden",
-        "originalTitle": "Goede Tijden, Slechte Tijden",
-        "overview": "Goede tijden, slechte tijden, also known as GTST, is the longest-running Dutch soap opera,  revolving around the lives of the families Alberts, Sanders, De Jong, Van Houten and Bouwhuis. It all takes place in the fictional town of Meerdijk.",
-        "poster": "/p1oXgtJ0q0wAcEp3tHA5DpiynxL.jpg",
-        "backdrop": "/zODSh29kHeo4CFzD2JWqlVmYU3K.jpg",
-        "date": "1990-10-01",
-        "year": "1990",
-        "rating": 4.8,
-        "votes": 27,
-        "popularity": 284.0077,
-        "genreIds": [
-          10766
-        ],
-        "lang": "nl"
-      },
-      {
         "id": 2661,
         "type": "tv",
         "title": "Kamen Rider",
@@ -3047,6 +3027,42 @@
         "lang": "ja"
       },
       {
+        "id": 11890,
+        "type": "tv",
+        "title": "Goede Tijden, Slechte Tijden",
+        "originalTitle": "Goede Tijden, Slechte Tijden",
+        "overview": "Goede tijden, slechte tijden, also known as GTST, is the longest-running Dutch soap opera,  revolving around the lives of the families Alberts, Sanders, De Jong, Van Houten and Bouwhuis. It all takes place in the fictional town of Meerdijk.",
+        "poster": "/p1oXgtJ0q0wAcEp3tHA5DpiynxL.jpg",
+        "backdrop": "/zODSh29kHeo4CFzD2JWqlVmYU3K.jpg",
+        "date": "1990-10-01",
+        "year": "1990",
+        "rating": 4.8,
+        "votes": 27,
+        "popularity": 284.0077,
+        "genreIds": [
+          10766
+        ],
+        "lang": "nl"
+      },
+      {
+        "id": 65270,
+        "type": "tv",
+        "title": "Radio Star",
+        "originalTitle": "라디오스타",
+        "overview": "“Radio Star” is a South Korean music talk show where the guests and hosts talk openly and intimately about their lives, their pasts and their work. It is part of Munhwa Broadcasting Corporation's \"Golden Fishery\" programming block.",
+        "poster": "/uRUZDsvUfIP3JUEgOC8ReBlQQUU.jpg",
+        "backdrop": "/kCd0rmnNwCd3sgupO9DqSi9aHa0.jpg",
+        "date": "2007-05-30",
+        "year": "2007",
+        "rating": 5.3,
+        "votes": 7,
+        "popularity": 263.4977,
+        "genreIds": [
+          10767
+        ],
+        "lang": "ko"
+      },
+      {
         "id": 22980,
         "type": "tv",
         "title": "Watch What Happens Live with Andy Cohen",
@@ -3064,6 +3080,24 @@
           35
         ],
         "lang": "en"
+      },
+      {
+        "id": 65282,
+        "type": "tv",
+        "title": "Home Alone",
+        "originalTitle": "나 혼자 산다",
+        "overview": "It can be a badge of honor to be “single.” “I Live Alone” is a documentary-style South Korean reality series that follows the members of a self-formed club called Rainbow, which is comprised of  celebrities who are single and live alone.",
+        "poster": "/1hqGagr94soBq70Lq7tPHvNmmxy.jpg",
+        "backdrop": "/sztoil0XfQ0cSHy4PXmYW6uAdfQ.jpg",
+        "date": "2013-03-22",
+        "year": "2013",
+        "rating": 7.2,
+        "votes": 19,
+        "popularity": 239.4325,
+        "genreIds": [
+          10764
+        ],
+        "lang": "ko"
       },
       {
         "id": 72879,
@@ -3086,25 +3120,6 @@
         "lang": "fr"
       },
       {
-        "id": 2224,
-        "type": "tv",
-        "title": "The Daily Show",
-        "originalTitle": "The Daily Show",
-        "overview": "The World's Fakest News Team tackle the biggest stories in news, politics and pop culture.",
-        "poster": "/ixcfyK7it6FjRM36Te4OdblAq4X.jpg",
-        "backdrop": "/qLMfcvdCcCGD2BNLH8b6ZCBuO7D.jpg",
-        "date": "1996-07-22",
-        "year": "1996",
-        "rating": 6.4,
-        "votes": 695,
-        "popularity": 212.9009,
-        "genreIds": [
-          10763,
-          35
-        ],
-        "lang": "en"
-      },
-      {
         "id": 107113,
         "type": "tv",
         "title": "Only Murders in the Building",
@@ -3125,131 +3140,40 @@
         "lang": "en"
       },
       {
-        "id": 206559,
+        "id": 61818,
         "type": "tv",
-        "title": "Binnelanders",
-        "originalTitle": "Binnelanders",
-        "overview": "A South African Afrikaans soap opera. It is set in and around the fictional private hospital, Binneland Kliniek, in Pretoria, and the storyline follows the trials, trauma and tribulations of the staff and patients of the hospital.",
-        "poster": "/3bzECfllho8PphdYujLUIuhncJD.jpg",
-        "backdrop": "/s1dTt4M31q2HwD5Fkl1tf5tQzJg.jpg",
-        "date": "2005-10-13",
-        "year": "2005",
-        "rating": 5.5,
-        "votes": 117,
-        "popularity": 188.8125,
-        "genreIds": [
-          10766
-        ],
-        "lang": "af"
-      },
-      {
-        "id": 3034,
-        "type": "tv",
-        "title": "Scene of the Crime",
-        "originalTitle": "Tatort",
-        "overview": "Tatort is a long-running German/Austrian/Swiss crime television series set in various parts of these countries. The show is broadcast on the channels of ARD in Germany, ORF in Austria and SF1 in Switzerland.",
-        "poster": "/yh43TKi9himQWhzrlWBxV8WjsFn.jpg",
-        "backdrop": "/A4iwF1mpDq8HScQ3MZMhMJuT93k.jpg",
-        "date": "1970-11-29",
-        "year": "1970",
-        "rating": 6.2,
-        "votes": 130,
-        "popularity": 153.6135,
-        "genreIds": [
-          18,
-          80
-        ],
-        "lang": "de"
-      },
-      {
-        "id": 65282,
-        "type": "tv",
-        "title": "Home Alone",
-        "originalTitle": "나 혼자 산다",
-        "overview": "It can be a badge of honor to be “single.” “I Live Alone” is a documentary-style South Korean reality series that follows the members of a self-formed club called Rainbow, which is comprised of  celebrities who are single and live alone.",
-        "poster": "/1hqGagr94soBq70Lq7tPHvNmmxy.jpg",
-        "backdrop": "/sztoil0XfQ0cSHy4PXmYW6uAdfQ.jpg",
-        "date": "2013-03-22",
-        "year": "2013",
-        "rating": 7.2,
-        "votes": 19,
-        "popularity": 239.4325,
-        "genreIds": [
-          10764
-        ],
-        "lang": "ko"
-      },
-      {
-        "id": 71026,
-        "type": "tv",
-        "title": "Super Wings",
-        "originalTitle": "출동! 슈퍼윙스",
-        "overview": "An action-packed preschool series about an adorable jet plane named Jett who travels the world delivering packages to children. On every delivery, Jett encounters a new problem that the he and his friends the Super Wings must work together to solve!",
-        "poster": "/lu2DNsIQgn1Jb6djHvrqJSUQXXl.jpg",
-        "backdrop": "/vwgC68MFTgrLaTBaXFnsVAb6y1W.jpg",
-        "date": "2014-09-01",
+        "title": "Late Night with Seth Meyers",
+        "originalTitle": "Late Night with Seth Meyers",
+        "overview": "Seth Meyers, who is \"Saturday Night Live's\" longest serving anchor on the show's wildly popular \"Weekend Update,\" takes over as host of NBC's \"Late Night\" — home to A-list celebrity guests, memorable comedy and the best in musical talent. As the Emmy Award-winning head writer for \"SNL,\" Meyers has established a reputation for sharp wit and perfectly timed comedy, and has gained fame for his spot-on jokes and satire. Meyers takes his departure from \"SNL\" to his new post at \"Late Night,\" as Jimmy Fallon moves to \"The Tonight Show\".",
+        "poster": "/u0ttHM5ZQCvnfL0lkueEgS4h2nI.jpg",
+        "backdrop": "/dfX2UaHVE5c7kLBFbgmEZJuy4Ev.jpg",
+        "date": "2014-02-25",
         "year": "2014",
-        "rating": 6.3,
-        "votes": 21,
-        "popularity": 166.7853,
+        "rating": 5.1,
+        "votes": 146,
+        "popularity": 216.1893,
         "genreIds": [
-          16,
-          10762
+          10767,
+          35
         ],
-        "lang": "ko"
+        "lang": "en"
       },
       {
-        "id": 112470,
+        "id": 2224,
         "type": "tv",
-        "title": "Ici tout commence",
-        "originalTitle": "Ici tout commence",
-        "overview": "This television drama series is centered around the prestigious culinary school of renowned chef Auguste Armand. The show follows the lives of students and staff as they navigate the challenges and pressures of the culinary world—delving into their personal and professional lives, revealing secrets, rivalries, and complex relationships.",
-        "poster": "/umIMGX0BucQ0AFFd3NYrOaV1lMY.jpg",
-        "backdrop": "/vgeDRVpSUa4Hvovg4C6dgm4dfUW.jpg",
-        "date": "2020-11-02",
-        "year": "2020",
-        "rating": 6.7,
-        "votes": 94,
-        "popularity": 161.5782,
+        "title": "The Daily Show",
+        "originalTitle": "The Daily Show",
+        "overview": "The World's Fakest News Team tackle the biggest stories in news, politics and pop culture.",
+        "poster": "/ixcfyK7it6FjRM36Te4OdblAq4X.jpg",
+        "backdrop": "/qLMfcvdCcCGD2BNLH8b6ZCBuO7D.jpg",
+        "date": "1996-07-22",
+        "year": "1996",
+        "rating": 6.4,
+        "votes": 695,
+        "popularity": 212.9009,
         "genreIds": [
-          10766,
-          18
-        ],
-        "lang": "fr"
-      },
-      {
-        "id": 65270,
-        "type": "tv",
-        "title": "Radio Star",
-        "originalTitle": "라디오스타",
-        "overview": "“Radio Star” is a South Korean music talk show where the guests and hosts talk openly and intimately about their lives, their pasts and their work. It is part of Munhwa Broadcasting Corporation's \"Golden Fishery\" programming block.",
-        "poster": "/uRUZDsvUfIP3JUEgOC8ReBlQQUU.jpg",
-        "backdrop": "/kCd0rmnNwCd3sgupO9DqSi9aHa0.jpg",
-        "date": "2007-05-30",
-        "year": "2007",
-        "rating": 5.3,
-        "votes": 7,
-        "popularity": 263.4977,
-        "genreIds": [
-          10767
-        ],
-        "lang": "ko"
-      },
-      {
-        "id": 4656,
-        "type": "tv",
-        "title": "Raw",
-        "originalTitle": "Raw",
-        "overview": "A regularly scheduled, live, year-round program featuring some of the biggest WWE Superstars.",
-        "poster": "/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
-        "backdrop": "/ykWWT8FAChBffNxcDzoJMCK9LBb.jpg",
-        "date": "1993-01-11",
-        "year": "1993",
-        "rating": 6.7,
-        "votes": 396,
-        "popularity": 155.0703,
-        "genreIds": [
-          10764
+          10763,
+          35
         ],
         "lang": "en"
       },
@@ -3273,6 +3197,43 @@
         "lang": "ko"
       },
       {
+        "id": 72896,
+        "type": "tv",
+        "title": "My Little Old Boy",
+        "originalTitle": "미운 우리 새끼",
+        "overview": "How much do you know about your grown up son? In Mom’s Diary, the daily lives of the grown up celebrity sons are closely observed by their mothers. Do you know why your son drinks so much these days? How much do you know about your son’s philosophy in his life style? Heart-warming moments of observational communication between a mother and a son can be seen on Mom’s Diary.",
+        "poster": "/fgeWRIiigNHLxy3qEzM0HqNcFHT.jpg",
+        "backdrop": "/vrLDuQ5L45f7vFWpMT17WopdWx0.jpg",
+        "date": "2016-08-26",
+        "year": "2016",
+        "rating": 7.3,
+        "votes": 11,
+        "popularity": 199.0218,
+        "genreIds": [
+          10764,
+          10767
+        ],
+        "lang": "ko"
+      },
+      {
+        "id": 206559,
+        "type": "tv",
+        "title": "Binnelanders",
+        "originalTitle": "Binnelanders",
+        "overview": "A South African Afrikaans soap opera. It is set in and around the fictional private hospital, Binneland Kliniek, in Pretoria, and the storyline follows the trials, trauma and tribulations of the staff and patients of the hospital.",
+        "poster": "/3bzECfllho8PphdYujLUIuhncJD.jpg",
+        "backdrop": "/s1dTt4M31q2HwD5Fkl1tf5tQzJg.jpg",
+        "date": "2005-10-13",
+        "year": "2005",
+        "rating": 5.5,
+        "votes": 117,
+        "popularity": 188.8125,
+        "genreIds": [
+          10766
+        ],
+        "lang": "af"
+      },
+      {
         "id": 40663,
         "type": "tv",
         "title": "AIBOU: Tokyo Detective Duo",
@@ -3293,43 +3254,78 @@
         "lang": "ja"
       },
       {
-        "id": 259909,
+        "id": 154770,
         "type": "tv",
-        "title": "Dexter: Resurrection",
-        "originalTitle": "Dexter: Resurrection",
-        "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
-        "poster": "/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
-        "backdrop": "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-        "date": "2025-07-13",
-        "year": "2025",
-        "rating": 8.6,
-        "votes": 863,
-        "popularity": 139.2291,
+        "title": "Hello Saturday",
+        "originalTitle": "你好，星期六",
+        "overview": "\"Hello, Saturday\" is the rebranding of the popular Chinese show \"Happy Camp\", hosted by He Jiong and with a fixed group of regular celebrity members.\n\nThe program showcases the talent of various stars as well as social topics through creative and diverse content and games. It aims to spread positive energy while keeping up with the current trends and leading youth culture.",
+        "poster": "/wsTjWy6NE2s3h0neChr0D92ddwI.jpg",
+        "backdrop": "/pvOI0jUuBVigqNTXClGGhIK2dSk.jpg",
+        "date": "2022-01-01",
+        "year": "2022",
+        "rating": 6.2,
+        "votes": 12,
+        "popularity": 178.6752,
         "genreIds": [
-          80,
-          18,
-          9648
+          10764
         ],
-        "lang": "en"
+        "lang": "zh"
       },
       {
-        "id": 72896,
+        "id": 78648,
         "type": "tv",
-        "title": "My Little Old Boy",
-        "originalTitle": "미운 우리 새끼",
-        "overview": "How much do you know about your grown up son? In Mom’s Diary, the daily lives of the grown up celebrity sons are closely observed by their mothers. Do you know why your son drinks so much these days? How much do you know about your son’s philosophy in his life style? Heart-warming moments of observational communication between a mother and a son can be seen on Mom’s Diary.",
-        "poster": "/fgeWRIiigNHLxy3qEzM0HqNcFHT.jpg",
-        "backdrop": "/vrLDuQ5L45f7vFWpMT17WopdWx0.jpg",
-        "date": "2016-08-26",
-        "year": "2016",
-        "rating": 7.3,
-        "votes": 11,
-        "popularity": 199.0218,
+        "title": "Amazing Saturday",
+        "originalTitle": "놀라운 토요일",
+        "overview": "A group of hungry celebrities listen to poppin’ tunes, from recent hits to all-time-favorites, to correctly dictate a part of the lyrics.\n\nThe songs may sound familiar, but the part they must dictate are unclear to the naked ear, as the lyrics are slurred, muffled by strong beats, etc.\n\nIf they get the lyrics right, they get to share exquisite regional dishes. But if they get them wrong, a professional eater gobbles it up instead.",
+        "poster": "/nEwybsfZBSPjcZamPpKDTaTI5g.jpg",
+        "backdrop": "/pNdUVPm6RwvG9Ycd2cuYpLbM7lk.jpg",
+        "date": "2018-04-07",
+        "year": "2018",
+        "rating": 7.6,
+        "votes": 10,
+        "popularity": 172.7268,
         "genreIds": [
-          10764,
-          10767
+          35,
+          10764
         ],
         "lang": "ko"
+      },
+      {
+        "id": 112470,
+        "type": "tv",
+        "title": "Ici tout commence",
+        "originalTitle": "Ici tout commence",
+        "overview": "This television drama series is centered around the prestigious culinary school of renowned chef Auguste Armand. The show follows the lives of students and staff as they navigate the challenges and pressures of the culinary world—delving into their personal and professional lives, revealing secrets, rivalries, and complex relationships.",
+        "poster": "/umIMGX0BucQ0AFFd3NYrOaV1lMY.jpg",
+        "backdrop": "/vgeDRVpSUa4Hvovg4C6dgm4dfUW.jpg",
+        "date": "2020-11-02",
+        "year": "2020",
+        "rating": 6.7,
+        "votes": 94,
+        "popularity": 161.5782,
+        "genreIds": [
+          10766,
+          18
+        ],
+        "lang": "fr"
+      },
+      {
+        "id": 4656,
+        "type": "tv",
+        "title": "Raw",
+        "originalTitle": "Raw",
+        "overview": "A regularly scheduled, live, year-round program featuring some of the biggest WWE Superstars.",
+        "poster": "/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
+        "backdrop": "/ykWWT8FAChBffNxcDzoJMCK9LBb.jpg",
+        "date": "1993-01-11",
+        "year": "1993",
+        "rating": 6.7,
+        "votes": 396,
+        "popularity": 155.0703,
+        "genreIds": [
+          10764
+        ],
+        "lang": "en"
       }
     ],
     "animeTv": [
