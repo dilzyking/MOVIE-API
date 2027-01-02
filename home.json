@@ -13,8 +13,8 @@
         "date": "2026-12-16",
         "year": "2026",
         "rating": 6.5,
-        "votes": 1837,
-        "popularity": 864.0735,
+        "votes": 1867,
+        "popularity": 1109.6706,
         "genreIds": [
           878,
           28,
@@ -33,8 +33,8 @@
         "backdrop": "/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
         "date": "2026-12-25",
         "year": "2026",
-        "rating": 7.8,
-        "votes": 436,
+        "rating": 7.9,
+        "votes": 440,
         "popularity": 616.4397,
         "genreIds": [
           10765,
@@ -54,8 +54,8 @@
         "date": "2026-12-15",
         "year": "2026",
         "rating": 7.4,
-        "votes": 1165,
-        "popularity": 386.5211,
+        "votes": 1174,
+        "popularity": 428.3903,
         "genreIds": [
           878,
           18,
@@ -75,8 +75,8 @@
         "date": "2026-11-18",
         "year": "2026",
         "rating": 7.6,
-        "votes": 1045,
-        "popularity": 273.0866,
+        "votes": 1055,
+        "popularity": 291.3911,
         "genreIds": [
           878,
           28,
@@ -96,54 +96,14 @@
         "date": "2026-09-28",
         "year": "2026",
         "rating": 7.3,
-        "votes": 755,
-        "popularity": 161.221,
+        "votes": 760,
+        "popularity": 170.8956,
         "genreIds": [
           35,
           18
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/movie/1248832?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 1457866,
-        "type": "movie",
-        "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-        "originalTitle": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-        "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
-        "poster": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
-        "backdrop": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
-        "date": "2026-11-24",
-        "year": "2026",
-        "rating": 7.2,
-        "votes": 607,
-        "popularity": 196.8536,
-        "genreIds": [
-          35,
-          80
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1457866?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 1567605,
-        "type": "movie",
-        "title": "Ebenezer",
-        "originalTitle": "Ebenezer",
-        "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
-        "poster": "/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
-        "backdrop": "/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-        "date": "2026-11-11",
-        "year": "2026",
-        "rating": 7.4,
-        "votes": 537,
-        "popularity": 154.9799,
-        "genreIds": [
-          14,
-          35
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1567605?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 969681,
@@ -156,8 +116,8 @@
         "date": "2026-07-29",
         "year": "2026",
         "rating": 8.4,
-        "votes": 8072,
-        "popularity": 265.8043,
+        "votes": 8083,
+        "popularity": 280.5897,
         "genreIds": [
           878,
           28,
@@ -165,6 +125,47 @@
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/movie/969681?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 1567605,
+        "type": "movie",
+        "title": "Ebenezer",
+        "originalTitle": "Ebenezer",
+        "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
+        "poster": "/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+        "backdrop": "/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+        "date": "2026-11-11",
+        "year": "2026",
+        "rating": 7.4,
+        "votes": 542,
+        "popularity": 157.5059,
+        "genreIds": [
+          14,
+          35
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/1567605?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 1368337,
+        "type": "movie",
+        "title": "The Odyssey",
+        "originalTitle": "The Odyssey",
+        "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+        "poster": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+        "backdrop": "/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
+        "date": "2026-07-15",
+        "year": "2026",
+        "rating": 8,
+        "votes": 6541,
+        "popularity": 186.6385,
+        "genreIds": [
+          12,
+          28,
+          14
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/1368337?accent=7c5cff&dub=Hindi&quality=1080"
       }
     ],
     "trending": [
@@ -179,7 +180,7 @@
         "date": "2026-12-16",
         "year": "2026",
         "rating": 6.5,
-        "votes": 1843,
+        "votes": 1866,
         "popularity": 1109.6706,
         "genreIds": [
           878,
@@ -200,7 +201,7 @@
         "date": "2026-12-15",
         "year": "2026",
         "rating": 7.4,
-        "votes": 1166,
+        "votes": 1173,
         "popularity": 428.3903,
         "genreIds": [
           878,
@@ -220,8 +221,8 @@
         "backdrop": "/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
         "date": "2026-12-25",
         "year": "2026",
-        "rating": 7.8,
-        "votes": 436,
+        "rating": 7.9,
+        "votes": 440,
         "popularity": 616.4397,
         "genreIds": [
           10765,
@@ -240,8 +241,8 @@
         "backdrop": "/jVngpjvlTHJBCIejlGCPjkRZGA4.jpg",
         "date": "2027-01-01",
         "year": "2027",
-        "rating": 7.6,
-        "votes": 10,
+        "rating": 7.4,
+        "votes": 15,
         "popularity": 60.927,
         "genreIds": [
           80,
@@ -249,6 +250,27 @@
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/tv/249037?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 1300968,
+        "type": "movie",
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "originalTitle": "The Hunger Games: Sunrise on the Reaping",
+        "overview": "24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebellion that will change Panem forever.",
+        "poster": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+        "backdrop": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+        "date": "2026-11-18",
+        "year": "2026",
+        "rating": 7.6,
+        "votes": 1054,
+        "popularity": 291.3911,
+        "genreIds": [
+          878,
+          28,
+          12
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/1300968?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 969681,
@@ -261,7 +283,7 @@
         "date": "2026-07-29",
         "year": "2026",
         "rating": 8.4,
-        "votes": 8075,
+        "votes": 8082,
         "popularity": 280.5897,
         "genreIds": [
           878,
@@ -282,7 +304,7 @@
         "date": "2026-09-28",
         "year": "2026",
         "rating": 7.3,
-        "votes": 757,
+        "votes": 759,
         "popularity": 170.8956,
         "genreIds": [
           35,
@@ -290,46 +312,6 @@
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/movie/1248832?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 1300968,
-        "type": "movie",
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "originalTitle": "The Hunger Games: Sunrise on the Reaping",
-        "overview": "24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebellion that will change Panem forever.",
-        "poster": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-        "backdrop": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-        "date": "2026-11-18",
-        "year": "2026",
-        "rating": 7.6,
-        "votes": 1047,
-        "popularity": 291.3911,
-        "genreIds": [
-          878,
-          28,
-          12
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1300968?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 1421903,
-        "type": "movie",
-        "title": "Werwulf",
-        "originalTitle": "Werwulf",
-        "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
-        "poster": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
-        "backdrop": "/1FJ1T657TcQFqavlf4blZayajOr.jpg",
-        "date": "2026-12-24",
-        "year": "2026",
-        "rating": 7.5,
-        "votes": 96,
-        "popularity": 149.1811,
-        "genreIds": [
-          27
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1421903?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 259909,
@@ -353,6 +335,25 @@
         "iframe": "https://peachify.top/embed/tv/259909?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
+        "id": 1421903,
+        "type": "movie",
+        "title": "Werwulf",
+        "originalTitle": "Werwulf",
+        "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
+        "poster": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+        "backdrop": "/1FJ1T657TcQFqavlf4blZayajOr.jpg",
+        "date": "2026-12-24",
+        "year": "2026",
+        "rating": 7.4,
+        "votes": 101,
+        "popularity": 149.1811,
+        "genreIds": [
+          27
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/1421903?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
         "id": 1368337,
         "type": "movie",
         "title": "The Odyssey",
@@ -363,7 +364,7 @@
         "date": "2026-07-15",
         "year": "2026",
         "rating": 8,
-        "votes": 6528,
+        "votes": 6540,
         "popularity": 186.6385,
         "genreIds": [
           12,
@@ -383,8 +384,8 @@
         "backdrop": "/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
         "date": "2026-11-11",
         "year": "2026",
-        "rating": 7.4,
-        "votes": 537,
+        "rating": 7.5,
+        "votes": 541,
         "popularity": 157.5059,
         "genreIds": [
           14,
@@ -392,6 +393,89 @@
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/movie/1567605?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 1339713,
+        "type": "movie",
+        "title": "Obsession",
+        "originalTitle": "Obsession",
+        "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+        "poster": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+        "backdrop": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
+        "date": "2026-05-13",
+        "year": "2026",
+        "rating": 8.1,
+        "votes": 7253,
+        "popularity": 107.8537,
+        "genreIds": [
+          27,
+          53
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/1339713?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 1260649,
+        "type": "movie",
+        "title": "Jumanji: Open World",
+        "originalTitle": "Jumanji: Open World",
+        "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+        "poster": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+        "backdrop": "/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+        "date": "2026-12-23",
+        "year": "2026",
+        "rating": 6.9,
+        "votes": 176,
+        "popularity": 243.7521,
+        "genreIds": [
+          12,
+          35,
+          14,
+          28
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/1260649?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 1400336,
+        "type": "movie",
+        "title": "Focker In-Law",
+        "originalTitle": "Focker In-Law",
+        "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+        "poster": "/3WtMvpa21veH78hTvXATpuyA2N.jpg",
+        "backdrop": "/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+        "date": "2026-11-21",
+        "year": "2026",
+        "rating": 6.7,
+        "votes": 278,
+        "popularity": 103.3529,
+        "genreIds": [
+          35,
+          10749
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/1400336?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 791523,
+        "type": "movie",
+        "title": "Wildwood",
+        "originalTitle": "Wildwood",
+        "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+        "poster": "/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+        "backdrop": "/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
+        "date": "2026-10-22",
+        "year": "2026",
+        "rating": 8.2,
+        "votes": 651,
+        "popularity": 71.308,
+        "genreIds": [
+          16,
+          14,
+          12
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/791523?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 339650,
@@ -413,89 +497,6 @@
         "iframe": "https://peachify.top/embed/tv/339650?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
-        "id": 1339713,
-        "type": "movie",
-        "title": "Obsession",
-        "originalTitle": "Obsession",
-        "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
-        "poster": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
-        "backdrop": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
-        "date": "2026-05-13",
-        "year": "2026",
-        "rating": 8.1,
-        "votes": 7249,
-        "popularity": 107.8537,
-        "genreIds": [
-          27,
-          53
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1339713?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 1400336,
-        "type": "movie",
-        "title": "Focker In-Law",
-        "originalTitle": "Focker In-Law",
-        "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
-        "poster": "/3WtMvpa21veH78hTvXATpuyA2N.jpg",
-        "backdrop": "/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
-        "date": "2026-11-21",
-        "year": "2026",
-        "rating": 6.7,
-        "votes": 273,
-        "popularity": 103.3529,
-        "genreIds": [
-          35,
-          10749
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1400336?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 1260649,
-        "type": "movie",
-        "title": "Jumanji: Open World",
-        "originalTitle": "Jumanji: Open World",
-        "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-        "poster": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-        "backdrop": "/a8xudyesPoFALJ7l56MY27MJivu.jpg",
-        "date": "2026-12-23",
-        "year": "2026",
-        "rating": 6.9,
-        "votes": 173,
-        "popularity": 243.7521,
-        "genreIds": [
-          12,
-          35,
-          14,
-          28
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1260649?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 791523,
-        "type": "movie",
-        "title": "Wildwood",
-        "originalTitle": "Wildwood",
-        "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
-        "poster": "/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
-        "backdrop": "/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
-        "date": "2026-10-22",
-        "year": "2026",
-        "rating": 8.2,
-        "votes": 648,
-        "popularity": 71.308,
-        "genreIds": [
-          16,
-          14,
-          12
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/791523?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
         "id": 1585239,
         "type": "movie",
         "title": "Club Kid",
@@ -514,6 +515,28 @@
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/movie/1585239?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 940009,
+        "type": "movie",
+        "title": "Ray Gunn",
+        "originalTitle": "Ray Gunn",
+        "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+        "poster": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+        "backdrop": "/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
+        "date": "2026-12-02",
+        "year": "2026",
+        "rating": 7.8,
+        "votes": 613,
+        "popularity": 109.3924,
+        "genreIds": [
+          16,
+          878,
+          80,
+          9648
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/940009?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 46195,
@@ -538,45 +561,25 @@
         "iframe": "https://peachify.top/embed/tv/46195?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
-        "id": 1562642,
-        "type": "movie",
-        "title": "Ghost Soldier",
-        "originalTitle": "Ghost Soldier",
-        "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
-        "poster": "/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-        "backdrop": "/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
-        "date": "2026-11-04",
+        "id": 296244,
+        "type": "tv",
+        "title": "Frisco King",
+        "originalTitle": "Frisco King",
+        "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+        "poster": "/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+        "backdrop": "/6XqgGafxytktuDAdVBmDpJxzEnT.jpg",
+        "date": "2026-12-18",
         "year": "2026",
-        "rating": 7.4,
-        "votes": 231,
-        "popularity": 184.6802,
+        "rating": 8,
+        "votes": 40,
+        "popularity": 72.4535,
         "genreIds": [
-          28,
-          53
+          80,
+          18,
+          35
         ],
         "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1562642?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 1423191,
-        "type": "movie",
-        "title": "Resident Evil",
-        "originalTitle": "Resident Evil",
-        "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
-        "poster": "/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
-        "backdrop": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
-        "date": "2026-09-16",
-        "year": "2026",
-        "rating": 7.5,
-        "votes": 3230,
-        "popularity": 87.8582,
-        "genreIds": [
-          27,
-          878,
-          12
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1423191?accent=7c5cff&dub=Hindi&quality=1080"
+        "iframe": "https://peachify.top/embed/tv/296244?accent=7c5cff&dub=Hindi&quality=1080"
       }
     ],
     "popularMovies": [
@@ -586,13 +589,13 @@
         "title": "Avengers: Doomsday",
         "originalTitle": "Avengers: Doomsday",
         "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-        "poster": "/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
+        "poster": "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
         "backdrop": "/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
         "date": "2026-12-16",
         "year": "2026",
         "rating": 6.5,
-        "votes": 1800,
-        "popularity": 864.0735,
+        "votes": 1844,
+        "popularity": 1109.6706,
         "genreIds": [
           878,
           28,
@@ -611,8 +614,8 @@
         "date": "2026-12-15",
         "year": "2026",
         "rating": 7.4,
-        "votes": 1146,
-        "popularity": 386.5211,
+        "votes": 1167,
+        "popularity": 428.3903,
         "genreIds": [
           878,
           18,
@@ -632,7 +635,7 @@
         "year": "2026",
         "rating": 5.9,
         "votes": 22,
-        "popularity": 293.3868,
+        "popularity": 368.3195,
         "genreIds": [
           35,
           53,
@@ -651,8 +654,8 @@
         "date": "2026-11-18",
         "year": "2026",
         "rating": 7.6,
-        "votes": 1029,
-        "popularity": 273.0866,
+        "votes": 1050,
+        "popularity": 291.3911,
         "genreIds": [
           878,
           28,
@@ -671,8 +674,8 @@
         "date": "2026-07-29",
         "year": "2026",
         "rating": 8.4,
-        "votes": 8060,
-        "popularity": 265.8043,
+        "votes": 8074,
+        "popularity": 280.5897,
         "genreIds": [
           878,
           28,
@@ -691,8 +694,8 @@
         "date": "2026-12-23",
         "year": "2026",
         "rating": 6.9,
-        "votes": 165,
-        "popularity": 233.5088,
+        "votes": 173,
+        "popularity": 243.7521,
         "genreIds": [
           12,
           35,
@@ -711,9 +714,9 @@
         "backdrop": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
         "date": "2026-11-24",
         "year": "2026",
-        "rating": 7.3,
-        "votes": 596,
-        "popularity": 196.8536,
+        "rating": 7.2,
+        "votes": 609,
+        "popularity": 187.7709,
         "genreIds": [
           35,
           80
@@ -730,9 +733,9 @@
         "backdrop": "/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
         "date": "2026-11-04",
         "year": "2026",
-        "rating": 7.5,
-        "votes": 224,
-        "popularity": 185.493,
+        "rating": 7.4,
+        "votes": 231,
+        "popularity": 184.6802,
         "genreIds": [
           28,
           53
@@ -750,8 +753,8 @@
         "date": "2026-07-15",
         "year": "2026",
         "rating": 8,
-        "votes": 6514,
-        "popularity": 183.9745,
+        "votes": 6528,
+        "popularity": 186.6385,
         "genreIds": [
           12,
           28,
@@ -770,8 +773,8 @@
         "date": "2026-12-11",
         "year": "2026",
         "rating": 7.8,
-        "votes": 515,
-        "popularity": 182.1344,
+        "votes": 534,
+        "popularity": 198.9265,
         "genreIds": [
           9648,
           53,
@@ -790,8 +793,8 @@
         "date": "2024-02-27",
         "year": "2024",
         "rating": 8.1,
-        "votes": 9590,
-        "popularity": 170.6432,
+        "votes": 9603,
+        "popularity": 176.3483,
         "genreIds": [
           878,
           12
@@ -809,8 +812,8 @@
         "date": "2026-09-28",
         "year": "2026",
         "rating": 7.3,
-        "votes": 739,
-        "popularity": 161.221,
+        "votes": 757,
+        "popularity": 170.8956,
         "genreIds": [
           35,
           18
@@ -828,8 +831,8 @@
         "date": "1990-11-16",
         "year": "1990",
         "rating": 7.5,
-        "votes": 13584,
-        "popularity": 156.4565,
+        "votes": 13591,
+        "popularity": 135.3134,
         "genreIds": [
           35,
           10751
@@ -848,7 +851,7 @@
         "year": "2026",
         "rating": 6,
         "votes": 21,
-        "popularity": 156.3896,
+        "popularity": 134.0841,
         "genreIds": [
           28,
           53
@@ -866,8 +869,8 @@
         "date": "2001-11-16",
         "year": "2001",
         "rating": 7.9,
-        "votes": 30998,
-        "popularity": 155.5573,
+        "votes": 31005,
+        "popularity": 160.0709,
         "genreIds": [
           12,
           14
@@ -885,8 +888,8 @@
         "date": "2026-11-11",
         "year": "2026",
         "rating": 7.4,
-        "votes": 531,
-        "popularity": 154.9799,
+        "votes": 539,
+        "popularity": 157.5059,
         "genreIds": [
           14,
           35
@@ -904,8 +907,8 @@
         "date": "2026-12-24",
         "year": "2026",
         "rating": 7.5,
-        "votes": 71,
-        "popularity": 135.4325,
+        "votes": 96,
+        "popularity": 149.1811,
         "genreIds": [
           27
         ],
@@ -918,12 +921,12 @@
         "originalTitle": "Project Hail Mary",
         "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
         "poster": "/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
-        "backdrop": "/o8d54pvtPMYQdR5uPSYaMzKZJdB.jpg",
+        "backdrop": "/umtXaHDmICqfgoQGghx11Y3sSCW.jpg",
         "date": "2026-03-15",
         "year": "2026",
         "rating": 8.6,
-        "votes": 9582,
-        "popularity": 119.5452,
+        "votes": 9593,
+        "popularity": 118.8905,
         "genreIds": [
           878,
           12,
@@ -942,8 +945,8 @@
         "date": "2026-12-02",
         "year": "2026",
         "rating": 7.8,
-        "votes": 592,
-        "popularity": 117.2168,
+        "votes": 607,
+        "popularity": 109.3924,
         "genreIds": [
           16,
           878,
@@ -963,8 +966,8 @@
         "date": "2021-09-15",
         "year": "2021",
         "rating": 7.8,
-        "votes": 16593,
-        "popularity": 107.7893,
+        "votes": 16608,
+        "popularity": 107.5492,
         "genreIds": [
           878,
           12
@@ -985,7 +988,7 @@
         "year": "2026",
         "rating": 8.9,
         "votes": 581,
-        "popularity": 34.6071,
+        "popularity": 32.5356,
         "genreIds": [
           16,
           28,
@@ -1005,8 +1008,8 @@
         "date": "2026-07-24",
         "year": "2026",
         "rating": 8.9,
-        "votes": 1560,
-        "popularity": 43.0213,
+        "votes": 1559,
+        "popularity": 46.0093,
         "genreIds": [
           16,
           12,
@@ -1026,8 +1029,8 @@
         "date": "2026-05-01",
         "year": "2026",
         "rating": 8.8,
-        "votes": 2375,
-        "popularity": 25.8707,
+        "votes": 2376,
+        "popularity": 25.556,
         "genreIds": [
           12,
           16,
@@ -1048,7 +1051,7 @@
         "year": "2026",
         "rating": 8.8,
         "votes": 413,
-        "popularity": 8.2304,
+        "popularity": 8.2418,
         "genreIds": [
           35,
           10749
@@ -1067,7 +1070,7 @@
         "year": "2025",
         "rating": 8.8,
         "votes": 2463,
-        "popularity": 31.0421,
+        "popularity": 30.1509,
         "genreIds": [
           16,
           28,
@@ -1087,8 +1090,8 @@
         "date": "1994-09-23",
         "year": "1994",
         "rating": 8.7,
-        "votes": 32277,
-        "popularity": 58.4146,
+        "votes": 32280,
+        "popularity": 58.2052,
         "genreIds": [
           18,
           80
@@ -1107,7 +1110,7 @@
         "year": "2026",
         "rating": 8.7,
         "votes": 1032,
-        "popularity": 17.6386,
+        "popularity": 17.3989,
         "genreIds": [
           80,
           28,
@@ -1126,8 +1129,8 @@
         "date": "1972-03-14",
         "year": "1972",
         "rating": 8.7,
-        "votes": 24321,
-        "popularity": 56.1215,
+        "votes": 24325,
+        "popularity": 56.5981,
         "genreIds": [
           18,
           80
@@ -1145,8 +1148,8 @@
         "date": "2026-03-15",
         "year": "2026",
         "rating": 8.6,
-        "votes": 9587,
-        "popularity": 119.5452,
+        "votes": 9597,
+        "popularity": 118.8905,
         "genreIds": [
           878,
           12,
@@ -1165,8 +1168,8 @@
         "date": "1957-04-10",
         "year": "1957",
         "rating": 8.6,
-        "votes": 10822,
-        "popularity": 30.7136,
+        "votes": 10825,
+        "popularity": 32.1584,
         "genreIds": [
           18
         ],
@@ -1183,8 +1186,8 @@
         "date": "1974-12-20",
         "year": "1974",
         "rating": 8.6,
-        "votes": 14851,
-        "popularity": 31.8201,
+        "votes": 14853,
+        "popularity": 31.209,
         "genreIds": [
           18,
           80
@@ -1202,8 +1205,8 @@
         "date": "1993-12-15",
         "year": "1993",
         "rating": 8.6,
-        "votes": 18427,
-        "popularity": 28.6782,
+        "votes": 18429,
+        "popularity": 28.59,
         "genreIds": [
           18,
           36,
@@ -1218,12 +1221,12 @@
         "originalTitle": "劇場版 チェンソーマン レゼ篇",
         "overview": "In a world where devils are born from humanity’s fears, Denji has only ever dreamed of living a simple life, eating good food, finding happiness, and experiencing the warmth of being loved. Then, one rainy afternoon, fate leads him to Reze, a mysterious girl working at a small café. With her disarming smile, playful charm, and unexpected kindness, she offers Denji something he has rarely known—a glimpse of an ordinary life beyond bloodshed and chaos.",
         "poster": "/crBfxNvvsQV3rATX12EuX4W9ECo.jpg",
-        "backdrop": "/k3QoAzDTRECEqON0835nzl6CKM1.jpg",
+        "backdrop": "/gqTz24ZRsCP6AKjARmEivY7m0cK.jpg",
         "date": "2025-09-19",
         "year": "2025",
         "rating": 8.6,
         "votes": 1407,
-        "popularity": 23.8916,
+        "popularity": 23.5906,
         "genreIds": [
           16,
           28,
@@ -1243,8 +1246,8 @@
         "date": "2008-07-16",
         "year": "2008",
         "rating": 8.5,
-        "votes": 37870,
-        "popularity": 59.173,
+        "votes": 37875,
+        "popularity": 60.0664,
         "genreIds": [
           28,
           53,
@@ -1263,8 +1266,8 @@
         "date": "2001-07-20",
         "year": "2001",
         "rating": 8.5,
-        "votes": 19525,
-        "popularity": 46.391,
+        "votes": 19528,
+        "popularity": 44.8036,
         "genreIds": [
           16,
           10751,
@@ -1284,8 +1287,8 @@
         "date": "2024-10-26",
         "year": "2024",
         "rating": 8.5,
-        "votes": 355,
-        "popularity": 17.15,
+        "votes": 356,
+        "popularity": 16.4481,
         "genreIds": [
           18,
           10749
@@ -1303,8 +1306,8 @@
         "date": "2003-12-17",
         "year": "2003",
         "rating": 8.5,
-        "votes": 28247,
-        "popularity": 40.966,
+        "votes": 28252,
+        "popularity": 42.0968,
         "genreIds": [
           12,
           14,
@@ -1323,8 +1326,8 @@
         "date": "1999-12-10",
         "year": "1999",
         "rating": 8.5,
-        "votes": 20423,
-        "popularity": 28.1277,
+        "votes": 20426,
+        "popularity": 28.7258,
         "genreIds": [
           14,
           18,
@@ -1343,8 +1346,8 @@
         "date": "2026-05-06",
         "year": "2026",
         "rating": 8.5,
-        "votes": 331,
-        "popularity": 10.4484,
+        "votes": 332,
+        "popularity": 10.2226,
         "genreIds": [
           28,
           18,
@@ -1363,8 +1366,8 @@
         "date": "2026-04-22",
         "year": "2026",
         "rating": 8.5,
-        "votes": 5019,
-        "popularity": 52.9249,
+        "votes": 5021,
+        "popularity": 53.9508,
         "genreIds": [
           10402,
           18
@@ -1384,8 +1387,8 @@
         "date": "2026-12-16",
         "year": "2026",
         "rating": 6.5,
-        "votes": 1823,
-        "popularity": 864.0735,
+        "votes": 1851,
+        "popularity": 1109.6706,
         "genreIds": [
           878,
           28,
@@ -1404,8 +1407,8 @@
         "date": "2026-12-15",
         "year": "2026",
         "rating": 7.4,
-        "votes": 1160,
-        "popularity": 386.5211,
+        "votes": 1170,
+        "popularity": 428.3903,
         "genreIds": [
           878,
           18,
@@ -1423,9 +1426,9 @@
         "backdrop": "/cKXBKO9H18tOB7L4WBnj29gH0tO.jpg",
         "date": "2026-12-23",
         "year": "2026",
-        "rating": 5.9,
-        "votes": 22,
-        "popularity": 293.3868,
+        "rating": 5.7,
+        "votes": 23,
+        "popularity": 368.3195,
         "genreIds": [
           35,
           53,
@@ -1444,8 +1447,8 @@
         "date": "2026-11-18",
         "year": "2026",
         "rating": 7.6,
-        "votes": 1042,
-        "popularity": 273.0866,
+        "votes": 1054,
+        "popularity": 291.3911,
         "genreIds": [
           878,
           28,
@@ -1464,8 +1467,8 @@
         "date": "2026-07-29",
         "year": "2026",
         "rating": 8.4,
-        "votes": 8067,
-        "popularity": 265.8043,
+        "votes": 8080,
+        "popularity": 280.5897,
         "genreIds": [
           878,
           28,
@@ -1484,8 +1487,8 @@
         "date": "2026-12-23",
         "year": "2026",
         "rating": 6.9,
-        "votes": 170,
-        "popularity": 233.5088,
+        "votes": 175,
+        "popularity": 243.7521,
         "genreIds": [
           12,
           35,
@@ -1504,9 +1507,9 @@
         "backdrop": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
         "date": "2026-11-24",
         "year": "2026",
-        "rating": 7.2,
-        "votes": 603,
-        "popularity": 196.8536,
+        "rating": 7.3,
+        "votes": 611,
+        "popularity": 187.7709,
         "genreIds": [
           35,
           80
@@ -1523,9 +1526,9 @@
         "backdrop": "/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
         "date": "2026-11-04",
         "year": "2026",
-        "rating": 7.4,
-        "votes": 227,
-        "popularity": 185.493,
+        "rating": 7.5,
+        "votes": 232,
+        "popularity": 184.6802,
         "genreIds": [
           28,
           53
@@ -1543,8 +1546,8 @@
         "date": "2026-12-11",
         "year": "2026",
         "rating": 7.8,
-        "votes": 528,
-        "popularity": 182.1344,
+        "votes": 534,
+        "popularity": 198.9265,
         "genreIds": [
           9648,
           53,
@@ -1563,8 +1566,8 @@
         "date": "2024-02-27",
         "year": "2024",
         "rating": 8.1,
-        "votes": 9594,
-        "popularity": 170.6432,
+        "votes": 9604,
+        "popularity": 176.3483,
         "genreIds": [
           878,
           12
@@ -1583,7 +1586,7 @@
         "year": "2026",
         "rating": 6,
         "votes": 21,
-        "popularity": 156.3896,
+        "popularity": 134.0841,
         "genreIds": [
           28,
           53
@@ -1601,8 +1604,8 @@
         "date": "2026-11-11",
         "year": "2026",
         "rating": 7.5,
-        "votes": 534,
-        "popularity": 154.9799,
+        "votes": 540,
+        "popularity": 157.5059,
         "genreIds": [
           14,
           35
@@ -1620,8 +1623,8 @@
         "date": "2026-12-24",
         "year": "2026",
         "rating": 7.5,
-        "votes": 85,
-        "popularity": 135.4325,
+        "votes": 99,
+        "popularity": 149.1811,
         "genreIds": [
           27
         ],
@@ -1638,8 +1641,8 @@
         "date": "2026-03-15",
         "year": "2026",
         "rating": 8.6,
-        "votes": 9587,
-        "popularity": 119.5452,
+        "votes": 9595,
+        "popularity": 118.8905,
         "genreIds": [
           878,
           12,
@@ -1658,8 +1661,8 @@
         "date": "2026-12-02",
         "year": "2026",
         "rating": 7.8,
-        "votes": 603,
-        "popularity": 117.2168,
+        "votes": 611,
+        "popularity": 109.3924,
         "genreIds": [
           16,
           878,
@@ -1679,8 +1682,8 @@
         "date": "2021-09-15",
         "year": "2021",
         "rating": 7.8,
-        "votes": 16599,
-        "popularity": 107.7893,
+        "votes": 16608,
+        "popularity": 107.5492,
         "genreIds": [
           878,
           12
@@ -1698,8 +1701,8 @@
         "date": "2026-12-24",
         "year": "2026",
         "rating": 9.4,
-        "votes": 17,
-        "popularity": 106.1333,
+        "votes": 18,
+        "popularity": 93.0886,
         "genreIds": [
           10749,
           18,
@@ -1718,8 +1721,8 @@
         "date": "2026-11-21",
         "year": "2026",
         "rating": 6.7,
-        "votes": 272,
-        "popularity": 92.5578,
+        "votes": 277,
+        "popularity": 103.3529,
         "genreIds": [
           35,
           10749
@@ -1737,8 +1740,8 @@
         "date": "2026-11-05",
         "year": "2026",
         "rating": 7.3,
-        "votes": 140,
-        "popularity": 92.0407,
+        "votes": 141,
+        "popularity": 94.8944,
         "genreIds": [
           28,
           12,
@@ -1757,8 +1760,8 @@
         "date": "2026-10-16",
         "year": "2026",
         "rating": 8.2,
-        "votes": 717,
-        "popularity": 80.1888,
+        "votes": 720,
+        "popularity": 79.4798,
         "genreIds": [
           99
         ],
@@ -1777,8 +1780,8 @@
         "date": "2026-12-16",
         "year": "2026",
         "rating": 6.5,
-        "votes": 1832,
-        "popularity": 864.0735,
+        "votes": 1851,
+        "popularity": 1109.6706,
         "genreIds": [
           878,
           28,
@@ -1797,8 +1800,8 @@
         "date": "2026-07-29",
         "year": "2026",
         "rating": 8.4,
-        "votes": 8070,
-        "popularity": 265.8043,
+        "votes": 8080,
+        "popularity": 280.5897,
         "genreIds": [
           878,
           28,
@@ -1817,8 +1820,8 @@
         "date": "2026-12-23",
         "year": "2026",
         "rating": 6.9,
-        "votes": 171,
-        "popularity": 233.5088,
+        "votes": 175,
+        "popularity": 243.7521,
         "genreIds": [
           12,
           35,
@@ -1838,8 +1841,8 @@
         "date": "2026-12-24",
         "year": "2026",
         "rating": 7.5,
-        "votes": 85,
-        "popularity": 135.4325,
+        "votes": 99,
+        "popularity": 149.1811,
         "genreIds": [
           27
         ],
@@ -1856,8 +1859,8 @@
         "date": "2026-03-15",
         "year": "2026",
         "rating": 8.6,
-        "votes": 9588,
-        "popularity": 119.5452,
+        "votes": 9595,
+        "popularity": 118.8905,
         "genreIds": [
           878,
           12,
@@ -1876,8 +1879,8 @@
         "date": "2026-11-21",
         "year": "2026",
         "rating": 6.7,
-        "votes": 273,
-        "popularity": 92.5578,
+        "votes": 277,
+        "popularity": 103.3529,
         "genreIds": [
           35,
           10749
@@ -1896,7 +1899,7 @@
         "year": "2026",
         "rating": 7.3,
         "votes": 141,
-        "popularity": 92.0407,
+        "popularity": 94.8944,
         "genreIds": [
           28,
           12,
@@ -1915,8 +1918,8 @@
         "date": "2026-10-16",
         "year": "2026",
         "rating": 8.2,
-        "votes": 717,
-        "popularity": 80.1888,
+        "votes": 720,
+        "popularity": 79.4798,
         "genreIds": [
           99
         ],
@@ -1934,7 +1937,7 @@
         "year": "2026",
         "rating": 7.8,
         "votes": 5,
-        "popularity": 72.0267,
+        "popularity": 75.6206,
         "genreIds": [
           27,
           53,
@@ -1953,13 +1956,12 @@
         "date": "2026-10-22",
         "year": "2026",
         "rating": 8.2,
-        "votes": 647,
-        "popularity": 69.737,
+        "votes": 650,
+        "popularity": 71.308,
         "genreIds": [
           16,
           14,
-          12,
-          10751
+          12
         ],
         "lang": "en"
       },
@@ -1974,8 +1976,8 @@
         "date": "2026-11-06",
         "year": "2026",
         "rating": 8.2,
-        "votes": 432,
-        "popularity": 59.7556,
+        "votes": 442,
+        "popularity": 60.5779,
         "genreIds": [
           18,
           36
@@ -1993,8 +1995,8 @@
         "date": "2026-09-25",
         "year": "2026",
         "rating": 7.8,
-        "votes": 470,
-        "popularity": 55.1041,
+        "votes": 474,
+        "popularity": 55.8864,
         "genreIds": [
           18,
           10752
@@ -2012,8 +2014,8 @@
         "date": "2026-11-04",
         "year": "2026",
         "rating": 7.6,
-        "votes": 194,
-        "popularity": 53.3036,
+        "votes": 195,
+        "popularity": 50.9308,
         "genreIds": [
           18,
           35
@@ -2030,9 +2032,9 @@
         "backdrop": "/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
         "date": "2026-12-23",
         "year": "2026",
-        "rating": 6.9,
-        "votes": 26,
-        "popularity": 52.2797,
+        "rating": 6.8,
+        "votes": 27,
+        "popularity": 53.7385,
         "genreIds": [
           16,
           12,
@@ -2053,8 +2055,8 @@
         "date": "2026-09-23",
         "year": "2026",
         "rating": 6.6,
-        "votes": 678,
-        "popularity": 48.6539,
+        "votes": 681,
+        "popularity": 47.936,
         "genreIds": [
           53,
           18,
@@ -2073,8 +2075,8 @@
         "date": "2026-08-20",
         "year": "2026",
         "rating": 8,
-        "votes": 1848,
-        "popularity": 46.9787,
+        "votes": 1853,
+        "popularity": 49.2435,
         "genreIds": [
           35,
           12,
@@ -2095,7 +2097,7 @@
         "year": "2026",
         "rating": 7.6,
         "votes": 398,
-        "popularity": 45.965,
+        "popularity": 47.9539,
         "genreIds": [
           878,
           27,
@@ -2115,11 +2117,30 @@
         "year": "2026",
         "rating": 7.4,
         "votes": 50,
-        "popularity": 38.1802,
+        "popularity": 40.2678,
         "genreIds": [
           10402,
           35,
           18
+        ],
+        "lang": "en"
+      },
+      {
+        "id": 1437696,
+        "type": "movie",
+        "title": "Fatherland",
+        "originalTitle": "Fatherland",
+        "overview": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
+        "poster": "/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
+        "backdrop": "/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
+        "date": "2026-06-19",
+        "year": "2026",
+        "rating": 7.2,
+        "votes": 170,
+        "popularity": 35.6004,
+        "genreIds": [
+          18,
+          36
         ],
         "lang": "en"
       },
@@ -2134,31 +2155,12 @@
         "date": "1966-12-23",
         "year": "1966",
         "rating": 8.5,
-        "votes": 10338,
-        "popularity": 35.0441,
+        "votes": 10341,
+        "popularity": 32.3709,
         "genreIds": [
           37
         ],
         "lang": "it"
-      },
-      {
-        "id": 1437696,
-        "type": "movie",
-        "title": "Fatherland",
-        "originalTitle": "Fatherland",
-        "overview": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
-        "poster": "/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
-        "backdrop": "/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
-        "date": "2026-06-19",
-        "year": "2026",
-        "rating": 7.2,
-        "votes": 170,
-        "popularity": 33.5981,
-        "genreIds": [
-          18,
-          36
-        ],
-        "lang": "en"
       }
     ],
     "popularTv": [
@@ -2174,7 +2176,7 @@
         "year": "2026",
         "rating": 8.9,
         "votes": 60,
-        "popularity": 891.6631,
+        "popularity": 798.2608,
         "genreIds": [
           18
         ],
@@ -2191,8 +2193,8 @@
         "date": "2026-12-25",
         "year": "2026",
         "rating": 7.8,
-        "votes": 432,
-        "popularity": 668.136,
+        "votes": 436,
+        "popularity": 616.4397,
         "genreIds": [
           10765,
           10759
@@ -2211,7 +2213,7 @@
         "year": "2005",
         "rating": 8.1,
         "votes": 282,
-        "popularity": 471.278,
+        "popularity": 413.9334,
         "genreIds": [
           10759,
           16,
@@ -2234,7 +2236,7 @@
         "year": "1969",
         "rating": 7,
         "votes": 7,
-        "popularity": 385.4671,
+        "popularity": 343.3015,
         "genreIds": [
           16,
           35,
@@ -2254,7 +2256,7 @@
         "year": "1990",
         "rating": 7.7,
         "votes": 29,
-        "popularity": 381.1654,
+        "popularity": 328.3163,
         "genreIds": [
           16,
           35
@@ -2273,7 +2275,7 @@
         "year": "2010",
         "rating": 8.1,
         "votes": 236,
-        "popularity": 349.7971,
+        "popularity": 277.1992,
         "genreIds": [
           35,
           10764
@@ -2292,7 +2294,7 @@
         "year": "1993",
         "rating": 6.9,
         "votes": 25,
-        "popularity": 328.4227,
+        "popularity": 279.8471,
         "genreIds": [
           35,
           10759,
@@ -2313,8 +2315,8 @@
         "date": "2016-10-13",
         "year": "2016",
         "rating": 7.6,
-        "votes": 538,
-        "popularity": 323.9736,
+        "votes": 540,
+        "popularity": 357.2099,
         "genreIds": [
           80,
           18
@@ -2331,9 +2333,9 @@
         "backdrop": "/usLRh1bcbL0Q9X8zf6rL4OV1qrA.jpg",
         "date": "1971-04-03",
         "year": "1971",
-        "rating": 6.4,
-        "votes": 113,
-        "popularity": 323.2784,
+        "rating": 6.5,
+        "votes": 114,
+        "popularity": 284.1958,
         "genreIds": [
           10759,
           10765,
@@ -2353,7 +2355,7 @@
         "year": "1999",
         "rating": 8,
         "votes": 4464,
-        "popularity": 271.7284,
+        "popularity": 256.0574,
         "genreIds": [
           80,
           18,
@@ -2372,8 +2374,8 @@
         "date": "2018-10-16",
         "year": "2018",
         "rating": 8.5,
-        "votes": 3715,
-        "popularity": 262.4951,
+        "votes": 3716,
+        "popularity": 265.8604,
         "genreIds": [
           80,
           18,
@@ -2393,31 +2395,12 @@
         "year": "2000",
         "rating": 5.3,
         "votes": 6,
-        "popularity": 260.5907,
+        "popularity": 225.4505,
         "genreIds": [
           18,
           35
         ],
         "lang": "ko"
-      },
-      {
-        "id": 9537,
-        "type": "tv",
-        "title": "Atashin'chi",
-        "originalTitle": "あたしンち",
-        "overview": "A light hearted comedy based on the about the daily life of a \"normal\" Japanese family. The Tachibana family consists of a housewife mom, a salary-man dad, and teenager Mikan and Yuzuhiko.",
-        "poster": "/bQCZvbyTJFWt3majCn37ykJBpIf.jpg",
-        "backdrop": "/j6jHIjnyCT5YwxEKu7c8e7DS57V.jpg",
-        "date": "2002-04-19",
-        "year": "2002",
-        "rating": 8.4,
-        "votes": 15,
-        "popularity": 260.0439,
-        "genreIds": [
-          16,
-          35
-        ],
-        "lang": "ja"
       },
       {
         "id": 5092,
@@ -2431,7 +2414,7 @@
         "year": "2005",
         "rating": 7.6,
         "votes": 22,
-        "popularity": 254.4525,
+        "popularity": 220.4131,
         "genreIds": [
           10764,
           35
@@ -2449,8 +2432,8 @@
         "date": "1997-04-01",
         "year": "1997",
         "rating": 8,
-        "votes": 2358,
-        "popularity": 253.0441,
+        "votes": 2359,
+        "popularity": 232.2826,
         "genreIds": [
           16,
           10759,
@@ -2469,8 +2452,8 @@
         "date": "2021-08-31",
         "year": "2021",
         "rating": 8.4,
-        "votes": 2423,
-        "popularity": 248.4589,
+        "votes": 2427,
+        "popularity": 258.1034,
         "genreIds": [
           35,
           9648,
@@ -2490,7 +2473,7 @@
         "year": "1992",
         "rating": 7.7,
         "votes": 124,
-        "popularity": 248.1174,
+        "popularity": 227.586,
         "genreIds": [
           16,
           35
@@ -2509,7 +2492,7 @@
         "year": "1990",
         "rating": 7.3,
         "votes": 757,
-        "popularity": 239.171,
+        "popularity": 272.7399,
         "genreIds": [
           80,
           18
@@ -2527,8 +2510,8 @@
         "date": "2008-09-23",
         "year": "2008",
         "rating": 8.4,
-        "votes": 5145,
-        "popularity": 231.9559,
+        "votes": 5146,
+        "popularity": 232.7115,
         "genreIds": [
           80,
           18,
@@ -2537,21 +2520,41 @@
         "lang": "en"
       },
       {
-        "id": 1434,
+        "id": 15844,
         "type": "tv",
-        "title": "Family Guy",
-        "originalTitle": "Family Guy",
-        "overview": "Sick, twisted, politically incorrect and Freakin' Sweet animated series featuring the adventures of the dysfunctional Griffin family. Bumbling Peter and long-suffering Lois have three kids. Stewie (a brilliant but sadistic baby bent on killing his mother and taking over the world), Meg (the oldest, and is the most unpopular girl in town) and Chris (the middle kid, he's not very bright but has a passion for movies). The final member of the family is Brian - a talking dog and much more than a pet, he keeps Stewie in check whilst sipping Martinis and sorting through his own life issues.",
-        "poster": "/3PFsEuAiyLkWsP4GG6dIV37Q6gu.jpg",
-        "backdrop": "/jbTqU6BJMufoMnPSlO4ThrcXs3Y.jpg",
-        "date": "1999-01-31",
-        "year": "1999",
-        "rating": 7.4,
-        "votes": 5301,
-        "popularity": 229.4866,
+        "title": "A Kindred Spirit",
+        "originalTitle": "真情",
+        "overview": "A Kindred Spirit was a television drama series that was broadcast on TVB Jade in Hong Kong from 15 May 1995 to 13 November 1999. It is one of the longest running drama shows in Hong Kong television history. Its exceptional longevity still amazes people in a city where scripted TV drama programs typically only last around 20 episodes. The total number of episodes is 1,128. Each episode airs a few days in each week.\n\nThe show centres on a family who operates a barbecue pork restaurant in Happy Valley, Hong Kong, and their life.",
+        "poster": "/fpOAhBePSowxPsRUUT0ov9tMXwc.jpg",
+        "backdrop": "/w6SFPNZJScvO47QjGyFlaUvriKX.jpg",
+        "date": "1995-05-15",
+        "year": "1995",
+        "rating": null,
+        "votes": 0,
+        "popularity": 200.5065,
         "genreIds": [
-          16,
+          18,
           35
+        ],
+        "lang": "cn"
+      },
+      {
+        "id": 4614,
+        "type": "tv",
+        "title": "NCIS",
+        "originalTitle": "NCIS",
+        "overview": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
+        "poster": "/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
+        "backdrop": "/c1aBrG5s5xFa6Tbnihu2Hhj4t2q.jpg",
+        "date": "2003-09-23",
+        "year": "2003",
+        "rating": 7.6,
+        "votes": 2654,
+        "popularity": 213.3094,
+        "genreIds": [
+          80,
+          18,
+          10759
         ],
         "lang": "en"
       }
@@ -2569,7 +2572,7 @@
         "year": "2026",
         "rating": 9.6,
         "votes": 453,
-        "popularity": 39.8308,
+        "popularity": 39.7538,
         "genreIds": [
           16,
           10759,
@@ -2588,8 +2591,8 @@
         "date": "2026-06-05",
         "year": "2026",
         "rating": 9.3,
-        "votes": 1062,
-        "popularity": 53.0255,
+        "votes": 1063,
+        "popularity": 52.6174,
         "genreIds": [
           10759,
           18,
@@ -2609,7 +2612,7 @@
         "year": "2026",
         "rating": 9.1,
         "votes": 691,
-        "popularity": 31.0569,
+        "popularity": 31.6487,
         "genreIds": [
           37,
           18
@@ -2627,8 +2630,8 @@
         "date": "2008-01-20",
         "year": "2008",
         "rating": 9,
-        "votes": 19457,
-        "popularity": 145.2318,
+        "votes": 19461,
+        "popularity": 147.3414,
         "genreIds": [
           18,
           80
@@ -2647,7 +2650,7 @@
         "year": "2026",
         "rating": 8.9,
         "votes": 250,
-        "popularity": 23.5786,
+        "popularity": 25.7644,
         "genreIds": [
           35,
           18
@@ -2666,7 +2669,7 @@
         "year": "2026",
         "rating": 8.9,
         "votes": 226,
-        "popularity": 10.3517,
+        "popularity": 10.5198,
         "genreIds": [
           16,
           35,
@@ -2686,8 +2689,8 @@
         "date": "2019-04-21",
         "year": "2019",
         "rating": 8.9,
-        "votes": 1122,
-        "popularity": 66.8417,
+        "votes": 1125,
+        "popularity": 69.1276,
         "genreIds": [
           18
         ],
@@ -2705,7 +2708,7 @@
         "year": "2023",
         "rating": 8.9,
         "votes": 206,
-        "popularity": 20.0885,
+        "popularity": 18.3139,
         "genreIds": [
           18,
           35
@@ -2724,7 +2727,7 @@
         "year": "2026",
         "rating": 8.8,
         "votes": 224,
-        "popularity": 34.8203,
+        "popularity": 35.2023,
         "genreIds": [
           18,
           10765
@@ -2742,8 +2745,8 @@
         "date": "2023-09-29",
         "year": "2023",
         "rating": 8.8,
-        "votes": 1076,
-        "popularity": 130.7522,
+        "votes": 1077,
+        "popularity": 133.1883,
         "genreIds": [
           16,
           10759,
@@ -2764,7 +2767,7 @@
         "year": "2026",
         "rating": 8.8,
         "votes": 954,
-        "popularity": 48.53,
+        "popularity": 51.1642,
         "genreIds": [
           18
         ],
@@ -2782,7 +2785,7 @@
         "year": "2024",
         "rating": 8.8,
         "votes": 404,
-        "popularity": 5.4813,
+        "popularity": 5.3949,
         "genreIds": [
           18,
           35
@@ -2801,7 +2804,7 @@
         "year": "2025",
         "rating": 8.8,
         "votes": 644,
-        "popularity": 35.5997,
+        "popularity": 33.1152,
         "genreIds": [
           18
         ],
@@ -2819,7 +2822,7 @@
         "year": "2005",
         "rating": 8.8,
         "votes": 5326,
-        "popularity": 29.6805,
+        "popularity": 28.6805,
         "genreIds": [
           16,
           10759,
@@ -2839,7 +2842,7 @@
         "year": "2024",
         "rating": 8.8,
         "votes": 218,
-        "popularity": 18.9672,
+        "popularity": 18.5574,
         "genreIds": [
           35,
           10765,
@@ -2859,7 +2862,7 @@
         "year": "2026",
         "rating": 8.8,
         "votes": 222,
-        "popularity": 16.4855,
+        "popularity": 16.6404,
         "genreIds": [
           18,
           10766
@@ -2877,8 +2880,8 @@
         "date": "2026-10-09",
         "year": "2026",
         "rating": 8.8,
-        "votes": 234,
-        "popularity": 27.459,
+        "votes": 233,
+        "popularity": 25.6367,
         "genreIds": [
           16,
           10759,
@@ -2898,8 +2901,8 @@
         "date": "1999-10-20",
         "year": "1999",
         "rating": 8.8,
-        "votes": 5711,
-        "popularity": 90.4278,
+        "votes": 5713,
+        "popularity": 90.6042,
         "genreIds": [
           10759,
           35,
@@ -2918,8 +2921,8 @@
         "date": "2021-11-06",
         "year": "2021",
         "rating": 8.7,
-        "votes": 6449,
-        "popularity": 44.8896,
+        "votes": 6450,
+        "popularity": 42.301,
         "genreIds": [
           16,
           10759,
@@ -2938,8 +2941,8 @@
         "date": "2019-05-06",
         "year": "2019",
         "rating": 8.7,
-        "votes": 8745,
-        "popularity": 39.5411,
+        "votes": 8748,
+        "popularity": 43.2323,
         "genreIds": [
           18
         ],
@@ -2959,7 +2962,7 @@
         "year": "2026",
         "rating": 8.9,
         "votes": 60,
-        "popularity": 891.6631,
+        "popularity": 798.2608,
         "genreIds": [
           18
         ],
@@ -2976,8 +2979,8 @@
         "date": "2026-12-25",
         "year": "2026",
         "rating": 7.8,
-        "votes": 429,
-        "popularity": 668.136,
+        "votes": 437,
+        "popularity": 616.4397,
         "genreIds": [
           10765,
           10759
@@ -2996,7 +2999,7 @@
         "year": "2010",
         "rating": 8.1,
         "votes": 236,
-        "popularity": 349.7971,
+        "popularity": 277.1992,
         "genreIds": [
           35,
           10764
@@ -3013,9 +3016,9 @@
         "backdrop": "/usLRh1bcbL0Q9X8zf6rL4OV1qrA.jpg",
         "date": "1971-04-03",
         "year": "1971",
-        "rating": 6.4,
-        "votes": 113,
-        "popularity": 323.2784,
+        "rating": 6.5,
+        "votes": 114,
+        "popularity": 284.1958,
         "genreIds": [
           10759,
           10765,
@@ -3035,7 +3038,7 @@
         "year": "1999",
         "rating": 8,
         "votes": 4464,
-        "popularity": 271.7284,
+        "popularity": 256.0574,
         "genreIds": [
           80,
           18,
@@ -3054,8 +3057,8 @@
         "date": "2018-10-16",
         "year": "2018",
         "rating": 8.5,
-        "votes": 3713,
-        "popularity": 262.4951,
+        "votes": 3716,
+        "popularity": 265.8604,
         "genreIds": [
           80,
           18,
@@ -3074,8 +3077,8 @@
         "date": "2021-08-31",
         "year": "2021",
         "rating": 8.4,
-        "votes": 2422,
-        "popularity": 248.4589,
+        "votes": 2427,
+        "popularity": 258.1034,
         "genreIds": [
           35,
           9648,
@@ -3095,7 +3098,7 @@
         "year": "1990",
         "rating": 7.3,
         "votes": 757,
-        "popularity": 239.171,
+        "popularity": 272.7399,
         "genreIds": [
           80,
           18
@@ -3113,8 +3116,8 @@
         "date": "2005-03-27",
         "year": "2005",
         "rating": 8.2,
-        "votes": 11190,
-        "popularity": 205.9566,
+        "votes": 11191,
+        "popularity": 197.859,
         "genreIds": [
           18
         ],
@@ -3132,29 +3135,32 @@
         "year": "2007",
         "rating": 5.3,
         "votes": 7,
-        "popularity": 196.5769,
+        "popularity": 172.7535,
         "genreIds": [
           10767
         ],
         "lang": "ko"
       },
       {
-        "id": 65282,
+        "id": 30983,
         "type": "tv",
-        "title": "Home Alone",
-        "originalTitle": "나 혼자 산다",
-        "overview": "It can be a badge of honor to be “single.” “I Live Alone” is a documentary-style South Korean reality series that follows the members of a self-formed club called Rainbow, which is comprised of  celebrities who are single and live alone.",
-        "poster": "/1hqGagr94soBq70Lq7tPHvNmmxy.jpg",
-        "backdrop": "/sztoil0XfQ0cSHy4PXmYW6uAdfQ.jpg",
-        "date": "2013-03-22",
-        "year": "2013",
-        "rating": 7.2,
-        "votes": 19,
-        "popularity": 176.8386,
+        "title": "Detective Conan",
+        "originalTitle": "名探偵コナン",
+        "overview": "The son of a world famous mystery writer, Jimmy Kudo, has achieved his own notoriety by assisting the local police as a student detective. He has always been able to solve the most difficult of criminal cases using his wits and power of reason.",
+        "poster": "/iHfA63x7rFaWbP2C832uCe2r0zy.jpg",
+        "backdrop": "/z67lpMtm8YGykJO4p89meuNMvj8.jpg",
+        "date": "1996-01-08",
+        "year": "1996",
+        "rating": 8,
+        "votes": 814,
+        "popularity": 164.1276,
         "genreIds": [
-          10764
+          16,
+          80,
+          9648,
+          35
         ],
-        "lang": "ko"
+        "lang": "ja"
       },
       {
         "id": 22980,
@@ -3168,7 +3174,7 @@
         "year": "2009",
         "rating": 4.9,
         "votes": 107,
-        "popularity": 167.0981,
+        "popularity": 155.2577,
         "genreIds": [
           10767,
           35
@@ -3187,7 +3193,7 @@
         "year": "2026",
         "rating": 8,
         "votes": 1,
-        "popularity": 164.8533,
+        "popularity": 204.0292,
         "genreIds": [
           18,
           10751
@@ -3206,32 +3212,12 @@
         "year": "2015",
         "rating": 7.1,
         "votes": 46,
-        "popularity": 160.4423,
+        "popularity": 141.3719,
         "genreIds": [
           10764,
           35
         ],
         "lang": "ko"
-      },
-      {
-        "id": 40663,
-        "type": "tv",
-        "title": "AIBOU: Tokyo Detective Duo",
-        "originalTitle": "相棒",
-        "overview": "Detective Ukyo Sugishita confronts crime on the basis of his own convictions. He has a partner that works for him in the Special Task Unit. For the first 7 seasons, Ukyo’s first partner is Kaoru Kameyama. He is a good-natured, hot-tempered, straightforward and somewhat scattered detective. Beginning in Season 8, Takeru Kanbe replaces Kameyama. Contrary to his predecessor, Takeru is a lanky, cool, conceited and confident detective. From Season 11 to Season 13, Ukyo’s partner is a young detective Toru Kai. Toru is a son of Deputy Director-General of The National Police Agency. But he became a detective by his own effort. And starting with Season 14, Ukyo’s current partner is Wataru Kaburagi, an elite bureaucrat who came to the Metropolitan Police Department on temporary assignment. As the first partner without any career of a police officer, he will face challenging cases together with Ukyo.",
-        "poster": "/8u8rCCeuBufMQ1VlGX0lruhDaPR.jpg",
-        "backdrop": "/xkRI8RfjnMTDn8d9otLYneMzsJx.jpg",
-        "date": "2002-10-09",
-        "year": "2002",
-        "rating": 7.5,
-        "votes": 24,
-        "popularity": 157.8054,
-        "genreIds": [
-          18,
-          80,
-          9648
-        ],
-        "lang": "ja"
       },
       {
         "id": 154770,
@@ -3245,11 +3231,29 @@
         "year": "2022",
         "rating": 6.2,
         "votes": 12,
-        "popularity": 157.4609,
+        "popularity": 143.756,
         "genreIds": [
           10764
         ],
         "lang": "zh"
+      },
+      {
+        "id": 65282,
+        "type": "tv",
+        "title": "Home Alone",
+        "originalTitle": "나 혼자 산다",
+        "overview": "It can be a badge of honor to be “single.” “I Live Alone” is a documentary-style South Korean reality series that follows the members of a self-formed club called Rainbow, which is comprised of  celebrities who are single and live alone.",
+        "poster": "/1hqGagr94soBq70Lq7tPHvNmmxy.jpg",
+        "backdrop": "/sztoil0XfQ0cSHy4PXmYW6uAdfQ.jpg",
+        "date": "2013-03-22",
+        "year": "2013",
+        "rating": 7.2,
+        "votes": 19,
+        "popularity": 154.8898,
+        "genreIds": [
+          10764
+        ],
+        "lang": "ko"
       },
       {
         "id": 130853,
@@ -3263,7 +3267,7 @@
         "year": "2024",
         "rating": 7.2,
         "votes": 264,
-        "popularity": 154.694,
+        "popularity": 144.0009,
         "genreIds": [
           35,
           80
@@ -3282,7 +3286,7 @@
         "year": "2016",
         "rating": 7.3,
         "votes": 11,
-        "popularity": 153.328,
+        "popularity": 136.4419,
         "genreIds": [
           10764,
           10767
@@ -3301,7 +3305,7 @@
         "year": "1990",
         "rating": 4.8,
         "votes": 27,
-        "popularity": 145.5095,
+        "popularity": 126.4077,
         "genreIds": [
           10766
         ],
@@ -3319,7 +3323,7 @@
         "year": "2026",
         "rating": 9,
         "votes": 2,
-        "popularity": 144.8265,
+        "popularity": 161.6893,
         "genreIds": [
           10764
         ],
@@ -3339,7 +3343,7 @@
         "year": "2005",
         "rating": 8.1,
         "votes": 282,
-        "popularity": 471.278,
+        "popularity": 413.9334,
         "genreIds": [
           10759,
           16,
@@ -3362,10 +3366,32 @@
         "year": "1969",
         "rating": 7,
         "votes": 7,
-        "popularity": 385.4671,
+        "popularity": 343.3015,
         "genreIds": [
           16,
           35,
+          10751
+        ],
+        "lang": "ja"
+      },
+      {
+        "id": 34860,
+        "type": "tv",
+        "title": "Ninja Boy Rantaro",
+        "originalTitle": "忍たま乱太郎",
+        "overview": "Rantarō, Shinbei and Kirimaru are ninja  apprentices in the Ninja Gakuen, where first grade ones are called  \"Nintamas\". They must learn  everything a ninja must know, but as for our heroes, money, food or  playing are more interesting. The series show the everyday adventures of  our heroes.",
+        "poster": "/fzNiSp0HhCthOTYu9IYWlPPa7fU.jpg",
+        "backdrop": "/4fVwc77cov2q9i0szzYhlkAaqza.jpg",
+        "date": "1993-04-10",
+        "year": "1993",
+        "rating": 6.9,
+        "votes": 25,
+        "popularity": 279.8471,
+        "genreIds": [
+          35,
+          10759,
+          10762,
+          16,
           10751
         ],
         "lang": "ja"
@@ -3382,48 +3408,7 @@
         "year": "1990",
         "rating": 7.7,
         "votes": 29,
-        "popularity": 381.1654,
-        "genreIds": [
-          16,
-          35
-        ],
-        "lang": "ja"
-      },
-      {
-        "id": 34860,
-        "type": "tv",
-        "title": "Ninja Boy Rantaro",
-        "originalTitle": "忍たま乱太郎",
-        "overview": "Rantarō, Shinbei and Kirimaru are ninja  apprentices in the Ninja Gakuen, where first grade ones are called  \"Nintamas\". They must learn  everything a ninja must know, but as for our heroes, money, food or  playing are more interesting. The series show the everyday adventures of  our heroes.",
-        "poster": "/fzNiSp0HhCthOTYu9IYWlPPa7fU.jpg",
-        "backdrop": "/4fVwc77cov2q9i0szzYhlkAaqza.jpg",
-        "date": "1993-04-10",
-        "year": "1993",
-        "rating": 6.9,
-        "votes": 25,
-        "popularity": 328.4227,
-        "genreIds": [
-          35,
-          10759,
-          10762,
-          16,
-          10751
-        ],
-        "lang": "ja"
-      },
-      {
-        "id": 9537,
-        "type": "tv",
-        "title": "Atashin'chi",
-        "originalTitle": "あたしンち",
-        "overview": "A light hearted comedy based on the about the daily life of a \"normal\" Japanese family. The Tachibana family consists of a housewife mom, a salary-man dad, and teenager Mikan and Yuzuhiko.",
-        "poster": "/bQCZvbyTJFWt3majCn37ykJBpIf.jpg",
-        "backdrop": "/j6jHIjnyCT5YwxEKu7c8e7DS57V.jpg",
-        "date": "2002-04-19",
-        "year": "2002",
-        "rating": 8.4,
-        "votes": 15,
-        "popularity": 260.0439,
+        "popularity": 328.3163,
         "genreIds": [
           16,
           35
@@ -3441,8 +3426,8 @@
         "date": "1997-04-01",
         "year": "1997",
         "rating": 8,
-        "votes": 2358,
-        "popularity": 253.0441,
+        "votes": 2359,
+        "popularity": 232.2826,
         "genreIds": [
           16,
           10759,
@@ -3462,7 +3447,26 @@
         "year": "1992",
         "rating": 7.7,
         "votes": 124,
-        "popularity": 248.1174,
+        "popularity": 227.586,
+        "genreIds": [
+          16,
+          35
+        ],
+        "lang": "ja"
+      },
+      {
+        "id": 9537,
+        "type": "tv",
+        "title": "Atashin'chi",
+        "originalTitle": "あたしンち",
+        "overview": "A light hearted comedy based on the about the daily life of a \"normal\" Japanese family. The Tachibana family consists of a housewife mom, a salary-man dad, and teenager Mikan and Yuzuhiko.",
+        "poster": "/bQCZvbyTJFWt3majCn37ykJBpIf.jpg",
+        "backdrop": "/j6jHIjnyCT5YwxEKu7c8e7DS57V.jpg",
+        "date": "2002-04-19",
+        "year": "2002",
+        "rating": 8.4,
+        "votes": 15,
+        "popularity": 224.5383,
         "genreIds": [
           16,
           35
@@ -3481,7 +3485,7 @@
         "year": "1979",
         "rating": 7.7,
         "votes": 630,
-        "popularity": 194.5028,
+        "popularity": 169,
         "genreIds": [
           10759,
           16,
@@ -3504,7 +3508,7 @@
         "year": "1996",
         "rating": 8,
         "votes": 814,
-        "popularity": 183.5055,
+        "popularity": 164.1276,
         "genreIds": [
           16,
           80,
@@ -3524,8 +3528,8 @@
         "date": "1989-04-26",
         "year": "1989",
         "rating": 8.4,
-        "votes": 5111,
-        "popularity": 162.3635,
+        "votes": 5112,
+        "popularity": 147.5592,
         "genreIds": [
           16,
           10765,
@@ -3545,7 +3549,7 @@
         "year": "2016",
         "rating": 8.3,
         "votes": 349,
-        "popularity": 144.7827,
+        "popularity": 125.3376,
         "genreIds": [
           10759,
           16,
@@ -3568,7 +3572,7 @@
         "year": "1971",
         "rating": 8,
         "votes": 141,
-        "popularity": 142.2033,
+        "popularity": 125.2187,
         "genreIds": [
           16,
           10759,
@@ -3587,8 +3591,8 @@
         "date": "2012-10-06",
         "year": "2012",
         "rating": 8.5,
-        "votes": 1741,
-        "popularity": 141.4245,
+        "votes": 1742,
+        "popularity": 133.2032,
         "genreIds": [
           16,
           10759,
@@ -3607,8 +3611,8 @@
         "date": "2020-10-03",
         "year": "2020",
         "rating": 8.6,
-        "votes": 4795,
-        "popularity": 141.0268,
+        "votes": 4796,
+        "popularity": 139.8605,
         "genreIds": [
           16,
           10765,
@@ -3628,7 +3632,7 @@
         "year": "2002",
         "rating": 6.2,
         "votes": 21,
-        "popularity": 135.8643,
+        "popularity": 116.8225,
         "genreIds": [
           10759,
           16,
@@ -3649,7 +3653,7 @@
         "year": "1981",
         "rating": 6.5,
         "votes": 38,
-        "popularity": 135.0867,
+        "popularity": 117.1669,
         "genreIds": [
           16,
           10759,
@@ -3671,7 +3675,7 @@
         "year": "2023",
         "rating": 8.8,
         "votes": 1077,
-        "popularity": 130.7522,
+        "popularity": 133.1883,
         "genreIds": [
           16,
           10759,
@@ -3691,8 +3695,28 @@
         "date": "2002-10-03",
         "year": "2002",
         "rating": 8.4,
-        "votes": 6234,
-        "popularity": 116.2602,
+        "votes": 6235,
+        "popularity": 112.6466,
+        "genreIds": [
+          16,
+          10759,
+          10765
+        ],
+        "lang": "ja"
+      },
+      {
+        "id": 31910,
+        "type": "tv",
+        "title": "Naruto Shippūden",
+        "originalTitle": "ナルト 疾風伝",
+        "overview": "After 2 and a half years Naruto finally returns to his village of Konoha, and sets about putting his ambitions to work. It will not be easy though as he has amassed a few more dangerous enemies, in the likes of the shinobi organization; Akatsuki.",
+        "poster": "/kV27j3Nz4d5z8u6mN3EJw9RiLg2.jpg",
+        "backdrop": "/z0YhJvomqedHF85bplUJEotkN5l.jpg",
+        "date": "2007-02-15",
+        "year": "2007",
+        "rating": 8.5,
+        "votes": 8905,
+        "popularity": 115.6032,
         "genreIds": [
           16,
           10759,
@@ -3712,32 +3736,12 @@
         "year": "2009",
         "rating": 8.1,
         "votes": 546,
-        "popularity": 113.3313,
+        "popularity": 107.7898,
         "genreIds": [
           16,
           35,
           18,
           9648
-        ],
-        "lang": "ja"
-      },
-      {
-        "id": 31910,
-        "type": "tv",
-        "title": "Naruto Shippūden",
-        "originalTitle": "ナルト 疾風伝",
-        "overview": "After 2 and a half years Naruto finally returns to his village of Konoha, and sets about putting his ambitions to work. It will not be easy though as he has amassed a few more dangerous enemies, in the likes of the shinobi organization; Akatsuki.",
-        "poster": "/kV27j3Nz4d5z8u6mN3EJw9RiLg2.jpg",
-        "backdrop": "/z0YhJvomqedHF85bplUJEotkN5l.jpg",
-        "date": "2007-02-15",
-        "year": "2007",
-        "rating": 8.5,
-        "votes": 8904,
-        "popularity": 111.9542,
-        "genreIds": [
-          16,
-          10759,
-          10765
         ],
         "lang": "ja"
       }
@@ -3754,8 +3758,8 @@
         "date": "2001-07-20",
         "year": "2001",
         "rating": 8.5,
-        "votes": 19525,
-        "popularity": 46.391,
+        "votes": 19528,
+        "popularity": 44.8036,
         "genreIds": [
           16,
           10751,
@@ -3775,8 +3779,8 @@
         "date": "2016-07-01",
         "year": "2016",
         "rating": 8.5,
-        "votes": 13377,
-        "popularity": 33.8057,
+        "votes": 13378,
+        "popularity": 33.6756,
         "genreIds": [
           16,
           10749,
@@ -3796,7 +3800,7 @@
         "year": "2025",
         "rating": 8.8,
         "votes": 2463,
-        "popularity": 31.0421,
+        "popularity": 30.1509,
         "genreIds": [
           16,
           28,
@@ -3817,7 +3821,7 @@
         "year": "2004",
         "rating": 8.4,
         "votes": 11863,
-        "popularity": 30.6858,
+        "popularity": 30.4623,
         "genreIds": [
           14,
           16,
@@ -3832,12 +3836,12 @@
         "originalTitle": "劇場版 チェンソーマン レゼ篇",
         "overview": "In a world where devils are born from humanity’s fears, Denji has only ever dreamed of living a simple life, eating good food, finding happiness, and experiencing the warmth of being loved. Then, one rainy afternoon, fate leads him to Reze, a mysterious girl working at a small café. With her disarming smile, playful charm, and unexpected kindness, she offers Denji something he has rarely known—a glimpse of an ordinary life beyond bloodshed and chaos.",
         "poster": "/crBfxNvvsQV3rATX12EuX4W9ECo.jpg",
-        "backdrop": "/k3QoAzDTRECEqON0835nzl6CKM1.jpg",
+        "backdrop": "/gqTz24ZRsCP6AKjARmEivY7m0cK.jpg",
         "date": "2025-09-19",
         "year": "2025",
         "rating": 8.6,
         "votes": 1407,
-        "popularity": 23.8916,
+        "popularity": 23.5906,
         "genreIds": [
           16,
           28,
@@ -3857,8 +3861,8 @@
         "date": "1988-04-16",
         "year": "1988",
         "rating": 8.1,
-        "votes": 9420,
-        "popularity": 23.5235,
+        "votes": 9421,
+        "popularity": 23.6556,
         "genreIds": [
           14,
           16,
@@ -3877,12 +3881,34 @@
         "date": "1997-07-12",
         "year": "1997",
         "rating": 8.3,
-        "votes": 9639,
-        "popularity": 23.0135,
+        "votes": 9640,
+        "popularity": 23.141,
         "genreIds": [
           12,
           14,
           16
+        ],
+        "lang": "ja"
+      },
+      {
+        "id": 1598766,
+        "type": "movie",
+        "title": "Crayon Shinchan the Movie: Spooky! My Yokai Vacation",
+        "originalTitle": "クレヨンしんちゃん 奇々怪々！オラの妖怪バケ～ション",
+        "overview": "One summer, strange phenomena are reported across Japan. The Nohara family travels to Hiroshi's hometown in Akita for a visit. While preparing for the trip, a mysterious shadow secretly watches Shin-chan playing monster pretend games. After arriving, Shin-chan finds flyers for \"Yokai Village\" with \"Chocobi All-You-Can-Eat!\" and begs the family to go. On the way, they wander deep into remote mountains and accidentally stumble into a strange space — the entrance to the \"Land of Yokai,\" a realm forbidden to humans.Can Shin-chan and his family survive their biggest crisis ever and make it back to the human world?",
+        "poster": "/zoT6Rx57gS5zUjIymUrU5RZLMUz.jpg",
+        "backdrop": "/j2WBCmEEhPFQ27uqKppy0vE0LNw.jpg",
+        "date": "2026-07-31",
+        "year": "2026",
+        "rating": 8.7,
+        "votes": 3,
+        "popularity": 17.1496,
+        "genreIds": [
+          12,
+          16,
+          35,
+          10751,
+          14
         ],
         "lang": "ja"
       },
@@ -3898,7 +3924,7 @@
         "year": "1989",
         "rating": 7.8,
         "votes": 4935,
-        "popularity": 16.7878,
+        "popularity": 17.6499,
         "genreIds": [
           16,
           10751,
@@ -3917,8 +3943,8 @@
         "date": "1998-02-28",
         "year": "1998",
         "rating": 8.3,
-        "votes": 3534,
-        "popularity": 16.2801,
+        "votes": 3535,
+        "popularity": 16,
         "genreIds": [
           16,
           53
@@ -3937,7 +3963,7 @@
         "year": "1984",
         "rating": 7.9,
         "votes": 4349,
-        "popularity": 16.1985,
+        "popularity": 14.4493,
         "genreIds": [
           12,
           16,
@@ -3957,7 +3983,7 @@
         "year": "2016",
         "rating": 8.4,
         "votes": 4871,
-        "popularity": 16.1122,
+        "popularity": 17.4613,
         "genreIds": [
           16,
           18,
@@ -3977,7 +4003,7 @@
         "year": "2026",
         "rating": 6.9,
         "votes": 20,
-        "popularity": 15.5724,
+        "popularity": 23.9574,
         "genreIds": [
           16,
           12,
@@ -3998,34 +4024,12 @@
         "year": "2026",
         "rating": 7.2,
         "votes": 12,
-        "popularity": 15.5296,
+        "popularity": 14.1566,
         "genreIds": [
           16,
           878,
           28,
           18
-        ],
-        "lang": "ja"
-      },
-      {
-        "id": 1598766,
-        "type": "movie",
-        "title": "Crayon Shinchan the Movie: Spooky! My Yokai Vacation",
-        "originalTitle": "クレヨンしんちゃん 奇々怪々！オラの妖怪バケ～ション",
-        "overview": "One summer, strange phenomena are reported across Japan. The Nohara family travels to Hiroshi's hometown in Akita for a visit. While preparing for the trip, a mysterious shadow secretly watches Shin-chan playing monster pretend games. After arriving, Shin-chan finds flyers for \"Yokai Village\" with \"Chocobi All-You-Can-Eat!\" and begs the family to go. On the way, they wander deep into remote mountains and accidentally stumble into a strange space — the entrance to the \"Land of Yokai,\" a realm forbidden to humans.Can Shin-chan and his family survive their biggest crisis ever and make it back to the human world?",
-        "poster": "/zoT6Rx57gS5zUjIymUrU5RZLMUz.jpg",
-        "backdrop": "/j2WBCmEEhPFQ27uqKppy0vE0LNw.jpg",
-        "date": "2026-07-31",
-        "year": "2026",
-        "rating": 8.7,
-        "votes": 3,
-        "popularity": 15.294,
-        "genreIds": [
-          12,
-          16,
-          35,
-          10751,
-          14
         ],
         "lang": "ja"
       },
@@ -4041,7 +4045,7 @@
         "year": "2023",
         "rating": 7.4,
         "votes": 2989,
-        "popularity": 15.0198,
+        "popularity": 15.6748,
         "genreIds": [
           16,
           14,
@@ -4060,8 +4064,8 @@
         "date": "1988-07-16",
         "year": "1988",
         "rating": 7.9,
-        "votes": 5236,
-        "popularity": 14.6986,
+        "votes": 5237,
+        "popularity": 15.079,
         "genreIds": [
           16,
           878,
@@ -4081,7 +4085,7 @@
         "year": "2020",
         "rating": 8.2,
         "votes": 4790,
-        "popularity": 14.5206,
+        "popularity": 13.9879,
         "genreIds": [
           16,
           28,
@@ -4101,7 +4105,7 @@
         "year": "2003",
         "rating": 7.9,
         "votes": 1654,
-        "popularity": 14.2981,
+        "popularity": 13.1772,
         "genreIds": [
           16,
           18,
@@ -4120,8 +4124,8 @@
         "date": "2026-04-10",
         "year": "2026",
         "rating": 6.8,
-        "votes": 33,
-        "popularity": 13.6628,
+        "votes": 34,
+        "popularity": 14.2554,
         "genreIds": [
           28,
           16,
@@ -4142,7 +4146,7 @@
         "year": "2019",
         "rating": 8,
         "votes": 2814,
-        "popularity": 13.4467,
+        "popularity": 13.2266,
         "genreIds": [
           16,
           18,
